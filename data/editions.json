@@ -1,128 +1,127 @@
 [
   {
     "date": "2026-11-29",
-    "cutoffAt": "2026-11-29T03:29:00.579Z",
-    "calendar": [],
+    "cutoffAt": "2026-11-29T11:54:06.563Z",
     "stories": [
       {
-        "category": "domestic",
-        "headline": "国台办就台湾地区“九合一”选举结果答记者问",
-        "summary": "国台办发言人张晗29日回应台湾地区“九合一”选举，称要和平、要发展、要交流、要合作是岛内主流民意，将继续坚持一个中国原则和“九二共识”。",
-        "detail": "张晗表示，无论岛内政治格局怎么变化，都改变不了两岸关系向前发展的方向和趋势；大陆方面将继续深化两岸交流合作、融合发展，坚决打击“台独”分裂势力，反对外部势力干涉。",
+        "category": "markets",
+        "headline": "融资保证金比例降至80%明起施行 券商已完成准备",
+        "summary": "沪深北交易所将融资保证金最低比例由100%调低至80%，11月30日正式施行，适度提高杠杆并释放融资空间。",
+        "detail": "规则由沪深北交易所在11月22日经证监会批准后发布，券商表示系统与流程已就绪。业内此前测算，此次下调理论上可带来数千亿元增量资金空间。",
         "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739476.shtml",
+        "sourceUrl": "https://www.chinanews.com.cn/cj/2026/11-29/10739620.shtml",
         "top": true,
-        "occurredAt": "2026-11-29T00:35:10+08:00"
+        "occurredAt": "2026-11-29T07:41:35+08:00"
       },
       {
-        "category": "domestic",
-        "headline": "有记录以来最强厄尔尼诺形成 多部门部署应对",
-        "summary": "气象部门确认当前厄尔尼诺已发展为有监测记录以来最强事件，将明显影响我国今冬明春气候，农业农村部等多部门出台针对性措施保农业、护民生。",
-        "detail": "世界气象组织报告称厄尔尼诺自8月以来持续增强，预计12月达到有记录以来最强水平，影响或持续至2027年。各部门措施聚焦农业生产、气候适应等领域。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739515.shtml",
+        "category": "world",
+        "headline": "泽连斯基称乌方愿沿当前战线停火并启动谈判",
+        "summary": "泽连斯基29日表示愿沿当前军事接触线停火并转向外交谈判，称这是乌方作出的重大妥协，俄方尚未回应。",
+        "detail": "同日多家乌媒报道了这一表态。泽连斯基此前多次强调领土问题不让步，此次以“沿当前战线停火”为条件提出谈判，后续取决于俄方回应及西方支持方态度。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIxMB0wCEHnSmdLInoxcrn261129.shtml",
         "top": true,
-        "occurredAt": "2026-11-29T02:53:48+08:00"
-      },
-      {
-        "category": "world",
-        "headline": "“非战·和平浮雕”和“日中永不再战之碑”在冲绳揭幕 呼吁珍爱和平、反对战争",
-        "summary": "28日，日本冲绳县举行“非战·和平浮雕”和“日中永不再战之碑”揭幕仪式。",
-        "detail": "28日，日本冲绳县举行“非战·和平浮雕”和“日中永不再战之碑”揭幕仪式。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIbtEVs6VvrdlRCMJ5kLPM261129.shtml",
-        "top": false,
-        "reportedAt": "2026-11-29T02:47:51.000Z"
+        "occurredAt": "2026-11-29T09:01:15+08:00"
       },
       {
         "category": "markets",
-        "headline": "大幅提升、高速增长！ “数”看中国经济肌体中稳稳生长的市场活力",
-        "summary": "一组亮眼数据，折射出我国经济稳中有进的良好态势。",
-        "detail": "一组亮眼数据，折射出我国经济稳中有进的良好态势。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTI3VB2JPZDwjl2lHgQSkLI261129.shtml",
-        "top": false,
-        "reportedAt": "2026-11-28T22:20:40.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "田野欢歌·非遗启新声",
-        "summary": "当非遗技艺遇见时代浪潮，当传统文化遇上新潮表达，一代代守艺人扎根乡土，守得住原汁原味的古韵本真，也能守正创新，玩…",
-        "detail": "当非遗技艺遇见时代浪潮，当传统文化遇上新潮表达，一代代守艺人扎根乡土，守得住原汁原味的古韵本真，也能守正创新，玩…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTI906KmU23rl9Nwy3hQ3hg261128.shtml",
-        "top": false,
-        "reportedAt": "2026-11-28T20:08:06.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "妇好鸮尊亮相殷墟博物馆特展",
-        "summary": "近日，“纪念妇好墓发掘和研究50周年特展”在河南安阳殷墟博物馆开展。",
-        "detail": "近日，“纪念妇好墓发掘和研究50周年特展”在河南安阳殷墟博物馆开展。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIAFJDqTv8kAX8mwELhuNp261128.shtml",
-        "top": false,
-        "reportedAt": "2026-11-28T19:40:16.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "三个维度透视前10个月规上工业利润走势",
-        "summary": "国家统计局11月27日发布数据显示，1至10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润…",
-        "detail": "国家统计局11月27日发布数据显示，1至10月份，全国工业生产总体平稳，新动能快速成长，带动规模以上工业企业利润…",
-        "source": "央视新闻",
-        "sourceUrl": "https://jingji.cctv.com/2026/11/29/ARTIEgTkDUUUYEMZ14yuivt8261128.shtml",
-        "top": false,
-        "reportedAt": "2026-11-28T20:22:24.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "日本前首相鸠山由纪夫：日本不应忘记历史、重蹈覆辙",
-        "summary": "在28日日本冲绳县举行的“非战·和平浮雕”和“日中永不再战之碑”揭幕仪式上，日本前首相鸠山由纪夫表示，日本对中国…",
-        "detail": "在28日日本冲绳县举行的“非战·和平浮雕”和“日中永不再战之碑”揭幕仪式上，日本前首相鸠山由纪夫表示，日本对中国…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIgFF2CMGhoAcg2U5wj0L4261129.shtml",
-        "top": false,
-        "reportedAt": "2026-11-29T02:46:57.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "美方被曝正施压以色列落实加沙停火协议",
-        "summary": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚…",
-        "detail": "据以色列方面28日消息，由美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺夫向以色列看守政府总理内塔尼亚…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIOMX7DloefuzKsQnnDnun261129.shtml",
-        "top": false,
-        "reportedAt": "2026-11-28T22:10:46.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "“南客北上”，“冰雪+”释放消费热动能",
-        "summary": "新雪季如期而至，全国多地雪场陆续开板，冰雪旅游进入旺季。",
-        "detail": "新雪季如期而至，全国多地雪场陆续开板，冰雪旅游进入旺季。",
-        "source": "央视新闻",
-        "sourceUrl": "https://jingji.cctv.com/2026/11/29/ARTIkQgzAy4LNo8tfabvcyVD261128.shtml",
-        "top": false,
-        "reportedAt": "2026-11-28T19:24:58.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "星火照亮征程 军旅舞剧《我是一个兵》南昌首演",
-        "summary": "28日晚，军旅舞剧《我是一个兵》在江西南昌首演，该剧以少共国际师英雄部队为创作蓝本，聚焦少年战士在烽火岁月中的淬…",
-        "detail": "28日晚，军旅舞剧《我是一个兵》在江西南昌首演，该剧以少共国际师英雄部队为创作蓝本，聚焦少年战士在烽火岁月中的淬…",
+        "headline": "核电领域首个自主可控三维工厂设计软件发布",
+        "summary": "中核集团与中国建研院联合研发的“核枢龙宸”29日发布，填补核电三维工厂设计软件国产化空白。",
+        "detail": "该软件由中核集团牵头、中国建研院联合研发，是核电设计“源头工具”的国产替代，标志自主可控范围从主设备、控制系统延伸至设计软件环节。",
         "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-29/10739517.shtml",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739672.shtml",
+        "top": true,
+        "occurredAt": "2026-11-29T11:35:02+08:00"
+      },
+      {
+        "category": "world",
+        "headline": "巴基斯坦宣布向沙特阿拉伯派遣陆军部队",
+        "summary": "巴基斯坦三军新闻局29日宣布派陆军部队赴沙特以增强其国防能力，28日已为部队举行欢送仪式。",
+        "detail": "巴国防部长阿西夫与沙特驻巴大使出席欢送仪式。此举发生在中东安全形势敏感期，巴沙军事合作的具体规模与部署地点尚未披露。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml",
         "top": false,
-        "reportedAt": "2026-11-29T02:59:24.000Z"
+        "occurredAt": "2026-11-29T11:27:03+08:00"
       },
       {
         "category": "domestic",
-        "headline": "超强厄尔尼诺影响正加强 各部门“多点发力”部署应对保安全护民生",
-        "summary": "据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。",
-        "detail": "据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIGNzdgeMHN2KzTWoGQ9aw261129.shtml",
+        "headline": "东风着陆场将首次迎回外籍航天员 准备工作就绪",
+        "summary": "酒泉卫星发射中心29日称东风着陆场准备就绪，将迎回神舟二十三号3名航天员，其中首次包含外籍航天员。",
+        "detail": "乘组为张志远、黎家盈、穆罕默德·齐尚·阿里，返回时间表述为“近日”。这将是东风着陆场首次执行外籍航天员返回搜救任务。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739716.shtml",
         "top": false,
-        "reportedAt": "2026-11-29T03:03:52.000Z"
+        "occurredAt": "2026-11-29T11:27:48+08:00"
+      },
+      {
+        "category": "domestic",
+        "headline": "中国海警在黄岩岛领海及周边开展执法巡查",
+        "summary": "中国海警29日在黄岩岛领海及周边区域开展执法巡查，11月以来持续加强该海域管控并处置非法侵权船只。",
+        "detail": "中国海警局称，行动旨在依法处置非法侵权船只、强化有关海域管控、维护国家领土主权和海洋权益。通报未披露巡查的具体兵力与持续时间。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739699.shtml",
+        "top": false,
+        "occurredAt": "2026-11-29T11:06:58+08:00"
+      },
+      {
+        "category": "markets",
+        "headline": "央视：A股融资保证金比例调整明起实施",
+        "summary": "央视29日提示融资保证金比例调整次日实施，明确该比例决定融资买入杠杆倍数，投资者需关注规则变化。",
+        "detail": "与R60报道的同一条规则相衔接：最低保证金比例由100%降至80%，11月30日生效。调整后同一保证金可支撑的融资规模相应提高。",
+        "source": "央视新闻",
+        "sourceUrl": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
+        "top": false,
+        "occurredAt": "2026-11-29T11:17:01+08:00"
+      },
+      {
+        "category": "domestic",
+        "headline": "2027年度“国考”公共科目笔试29日开考",
+        "summary": "中央机关及其直属机构2027年度考录公务员公共科目笔试29日在全国各考区举行。",
+        "detail": "新华网报道配发多地考点现场图片。招录规模、报名人数等具体数据未在该报道中披露。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html",
+        "top": false,
+        "occurredAt": "2026-11-29T08:34:57+08:00"
+      },
+      {
+        "category": "domestic",
+        "headline": "莫高义当选中共云南省委书记",
+        "summary": "中共云南省第十二届委员会第一次全体会议29日选举莫高义为省委书记，刘奇凡、刘洪建为副书记。",
+        "detail": "全会同时选出新一届省委常委班子，包括陈春平、赵月霞、曾艳、黄祎、李保俊、徐浩、袁方、王进健、李庆元。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTITX7N1awYJmSxsKxX6Vix261129.shtml",
+        "top": false,
+        "occurredAt": "2026-11-29T11:39:13+08:00"
+      },
+      {
+        "category": "domestic",
+        "headline": "王志军当选中共湖南省委书记",
+        "summary": "中共湖南省第十三届委员会第一次全体会议29日选举王志军为省委书记，谢卫江、靳伟为副书记。",
+        "detail": "全会同时产生新一届省委常委，包括魏建锋、王道席、刘红兵、郭灵计、王俊寿、陈竞、余红胜、胡贺波、刘涛。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIY0gU11sRysswyqXmEmiJ261129.shtml",
+        "top": false,
+        "occurredAt": "2026-11-29T11:37:44+08:00"
+      },
+      {
+        "category": "domestic",
+        "headline": "赵龙当选中共福建省委书记",
+        "summary": "中共福建省第十二届委员会第一次全体会议29日选举赵龙为省委书记，郭宁宁、林涛为副书记。",
+        "detail": "新一届福建省委常委还包括张彦、吴偕林、史文斌、石好勇、秦海翔、徐青森、赵世通、赵增连、陈岳峰。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739719.shtml",
+        "top": false,
+        "occurredAt": "2026-11-29T11:34:40+08:00"
+      },
+      {
+        "category": "world",
+        "headline": "美国大洛杉矶地区发生5级地震及数十次余震",
+        "summary": "美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。",
+        "detail": "美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1129/c1002-40842361.html",
+        "top": false,
+        "reportedAt": "2026-11-29T03:03:00.000Z"
       }
     ],
     "storyThreads": [
@@ -255,6 +254,138 @@
             "date": "2026-11-29",
             "title": "超强厄尔尼诺影响正加强 各部门“多点发力”部署应对保安全护民生",
             "summary": "据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/cj/2026/11-29/10739620.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cj/2026/11-29/10739620.shtml",
+            "date": "2026-11-29",
+            "title": "融资保证金比例降至80%明起施行 券商已完成准备",
+            "summary": "沪深北交易所将融资保证金最低比例由100%调低至80%，11月30日正式施行，适度提高杠杆并释放融资空间。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/11/29/ARTIxMB0wCEHnSmdLInoxcrn261129.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIxMB0wCEHnSmdLInoxcrn261129.shtml",
+            "date": "2026-11-29",
+            "title": "泽连斯基称乌方愿沿当前战线停火并启动谈判",
+            "summary": "泽连斯基29日表示愿沿当前军事接触线停火并转向外交谈判，称这是乌方作出的重大妥协，俄方尚未回应。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/gn/2026/11-29/10739672.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739672.shtml",
+            "date": "2026-11-29",
+            "title": "核电领域首个自主可控三维工厂设计软件发布",
+            "summary": "中核集团与中国建研院联合研发的“核枢龙宸”29日发布，填补核电三维工厂设计软件国产化空白。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml",
+            "date": "2026-11-29",
+            "title": "巴基斯坦宣布向沙特阿拉伯派遣陆军部队",
+            "summary": "巴基斯坦三军新闻局29日宣布派陆军部队赴沙特以增强其国防能力，28日已为部队举行欢送仪式。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/gn/2026/11-29/10739716.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739716.shtml",
+            "date": "2026-11-29",
+            "title": "东风着陆场将首次迎回外籍航天员 准备工作就绪",
+            "summary": "酒泉卫星发射中心29日称东风着陆场准备就绪，将迎回神舟二十三号3名航天员，其中首次包含外籍航天员。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/gn/2026/11-29/10739699.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739699.shtml",
+            "date": "2026-11-29",
+            "title": "中国海警在黄岩岛领海及周边开展执法巡查",
+            "summary": "中国海警29日在黄岩岛领海及周边区域开展执法巡查，11月以来持续加强该海域管控并处置非法侵权船只。"
+          }
+        ]
+      },
+      {
+        "id": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
+            "date": "2026-11-29",
+            "title": "央视：A股融资保证金比例调整明起实施",
+            "summary": "央视29日提示融资保证金比例调整次日实施，明确该比例决定融资买入杠杆倍数，投资者需关注规则变化。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html",
+            "date": "2026-11-29",
+            "title": "2027年度“国考”公共科目笔试29日开考",
+            "summary": "中央机关及其直属机构2027年度考录公务员公共科目笔试29日在全国各考区举行。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/11/29/ARTITX7N1awYJmSxsKxX6Vix261129.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/11/29/ARTITX7N1awYJmSxsKxX6Vix261129.shtml",
+            "date": "2026-11-29",
+            "title": "莫高义当选中共云南省委书记",
+            "summary": "中共云南省第十二届委员会第一次全体会议29日选举莫高义为省委书记，刘奇凡、刘洪建为副书记。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/11/29/ARTIY0gU11sRysswyqXmEmiJ261129.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIY0gU11sRysswyqXmEmiJ261129.shtml",
+            "date": "2026-11-29",
+            "title": "王志军当选中共湖南省委书记",
+            "summary": "中共湖南省第十三届委员会第一次全体会议29日选举王志军为省委书记，谢卫江、靳伟为副书记。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/gn/2026/11-29/10739719.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739719.shtml",
+            "date": "2026-11-29",
+            "title": "赵龙当选中共福建省委书记",
+            "summary": "中共福建省第十二届委员会第一次全体会议29日选举赵龙为省委书记，郭宁宁、林涛为副书记。"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1129/c1002-40842361.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1129/c1002-40842361.html",
+            "date": "2026-11-29",
+            "title": "美国大洛杉矶地区发生5级地震及数十次余震",
+            "summary": "美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。"
           }
         ]
       },
@@ -810,35 +941,110 @@
         ]
       }
     ],
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    "indices": [
+      {
+        "name": "上证指数",
+        "date": "2026-11-27",
+        "value": "3606.49",
+        "change": "+3.73%",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "date": "2026-11-27",
+        "value": "10814.02",
+        "change": "+7.24%",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "date": "2026-11-27",
+        "value": "2443.96",
+        "change": "+11.61%",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "marketRecap": {
+      "date": "2026-11-27",
+      "text": "A股午后放量拉升，沪指重返3600点，创业板指涨11.61%创2024年10月以来最大涨幅；芯片产业链、华为产业链、算力硬件领涨，高股息红利股逆势下挫，全市场超5300只个股上涨、超400只涨停。",
+      "sourceUrl": "https://www.cls.cn/detail/2546505"
     },
+    "offers": [
+      {
+        "brand": "武商 MALL",
+        "category": "mall",
+        "headline": "时装周专属折扣和观秀套券",
+        "summary": "11 月 27 日至 30 日，武商 MALL 联动商户推出专属折扣。观秀还可领零售、美食、超市等福利套券。",
+        "conditions": "观秀福利套券每个 ID 限领 1 份，领完即止。具体券面和参加品牌以现场为准。",
+        "sourceUrl": "https://sw.wuhan.gov.cn/xwdt/mtbd/202611/t20261126_2885209.shtml",
+        "certain": true,
+        "venue": "武汉武商 MALL",
+        "claim": "到武商 MALL 现场查看参促品牌；观秀可领套券",
+        "validity": {
+          "starts": "2026-11-27",
+          "ends": "2026-11-30",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      },
+      {
+        "brand": "麦当劳",
+        "category": "dining",
+        "headline": "随心配 1+1 ¥13.90 起",
+        "summary": "指定主食和小食或饮品各选一款。例如 5 块麦乐鸡搭配一份派，官网活动价为 ¥13.90。",
+        "conditions": "11 月 2 日至 12 月 1 日。部分门店在早餐结束后供应，可在麦当劳 App 或小程序切换武汉门店查看到店取餐菜单。",
+        "sourceUrl": "https://www.mcdonalds.com.cn/news/20261102-value/",
+        "certain": false,
+        "venue": "以麦当劳武汉门店到店取餐菜单为准",
+        "claim": "麦当劳 App 或小程序 → 到店取餐",
+        "validity": {
+          "starts": "2026-11-02",
+          "ends": "2026-12-01",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "publishedAt": "2026-11-29T11:54:26.668Z",
+    "aiUpdates": [],
+    "screenUpdates": [],
+    "calendar": [],
     "douyin": {
-      "updatedAt": "2026-11-29T03:00:08.834Z",
+      "updatedAt": "2026-11-29T11:20:06.872Z",
       "topics": [
+        {
+          "title": "湘超半决赛长沙vs永州",
+          "url": "https://www.douyin.com/video/7713419983786691866"
+        },
+        {
+          "title": "火箭131:93大胜76人",
+          "url": "https://www.douyin.com/video/7713434355246304538"
+        },
+        {
+          "title": "高交会意向成交额超1750亿元",
+          "url": "https://www.douyin.com/video/7713215388217052426"
+        },
         {
           "title": "曼联主场0:4不敌布伦特福德",
           "url": "https://www.douyin.com/video/7713384739377384714"
         },
         {
-          "title": "巴方官员同巴基斯坦航天员通话",
-          "url": "https://www.douyin.com/video/7713127789267897609"
-        },
-        {
-          "title": "我国智慧农业应用场景加速拓展",
-          "url": "https://www.douyin.com/video/7713242653961374995"
-        },
-        {
-          "title": "2026年成都混团抽签结果",
-          "url": "https://www.douyin.com/video/7713158492269333769"
-        },
-        {
-          "title": "张水华获2026仙马女子半马冠军",
-          "url": "https://www.douyin.com/video/7710888153385803432"
+          "title": "国考公共科目笔试今天开考",
+          "url": "https://www.douyin.com/video/7713372638462233899"
         }
       ]
     },
@@ -854,8 +1060,8 @@
       },
       "transit": [
         {
-          "title": "2号线中山公园站A出入口临时封闭",
-          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口。",
+          "title": "2号线中山公园A出入口临时封闭",
+          "detail": "因配合施工建设，中山公园站A出入口临时封闭，乘客需改走其他出入口。",
           "starts": "2026-11-10",
           "ends": "2026-12-10",
           "place": "2号线中山公园站A出入口",
@@ -864,10 +1070,19 @@
         },
         {
           "title": "4/7号线武昌火车站A出入口临时封闭",
-          "detail": "因配合施工建设，4/7号线武昌火车站A出入口临时封闭，进出站请留意现场指引。",
+          "detail": "武昌火车站A出入口施工封闭期间，请从其他出入口进出换乘。",
           "starts": "2026-11-12",
           "ends": "2026-12-10",
           "place": "4/7号线武昌火车站A出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2号线中山公园站A出入口临时封闭",
+          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口。",
+          "starts": "2026-11-10",
+          "ends": "2026-12-10",
+          "place": "2号线中山公园站A出入口",
           "source": "武汉地铁运营",
           "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
         },
@@ -881,21 +1096,13 @@
           "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
         },
         {
-          "title": "2号线广埠屯站K出入口临时封闭",
-          "detail": "因配合施工建设，2号线广埠屯K出入口临时封闭，请提前规划换乘出入路线。",
+          "title": "2号线广埠屯K出入口临时封闭",
+          "detail": "广埠屯站K出入口因施工临时封闭，进出站请留意现场指引。",
           "starts": "2026-11-20",
           "ends": "2026-12-20",
           "place": "2号线广埠屯站K出入口",
           "source": "武汉地铁运营",
           "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "4号线青鱼嘴站 A 口 11月28日起临时封闭",
-          "detail": "11月28日至12月25日配合施工封闭。进出站请走其他开放出入口。",
-          "starts": "2026-11-28",
-          "ends": "2026-12-25",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5368875798495525"
         }
       ],
       "outings": [
@@ -959,84 +1166,13 @@
       ],
       "notes": []
     },
-    "indices": [
-      {
-        "name": "上证指数",
-        "value": "3606.49",
-        "change": "+3.73%",
-        "date": "2026-11-27",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "value": "10814.02",
-        "change": "+7.24%",
-        "date": "2026-11-27",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "value": "2443.96",
-        "change": "+11.61%",
-        "date": "2026-11-27",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "marketRecap": {
-      "date": "2026-11-27",
-      "text": "A股午后放量拉升，沪指重返3600点，创业板指涨11.61%创2024年10月以来最大涨幅；芯片产业链、华为产业链、算力硬件领涨，高股息红利股逆势下挫，全市场超5300只个股上涨、超400只涨停。",
-      "sourceUrl": "https://www.cls.cn/detail/2546505"
-    },
-    "offers": [
-      {
-        "brand": "武商 MALL",
-        "category": "mall",
-        "headline": "时装周专属折扣和观秀套券",
-        "summary": "11 月 27 日至 30 日，武商 MALL 联动商户推出专属折扣。观秀还可领零售、美食、超市等福利套券。",
-        "conditions": "观秀福利套券每个 ID 限领 1 份，领完即止。具体券面和参加品牌以现场为准。",
-        "sourceUrl": "https://sw.wuhan.gov.cn/xwdt/mtbd/202611/t20261126_2885209.shtml",
-        "certain": true,
-        "venue": "武汉武商 MALL",
-        "claim": "到武商 MALL 现场查看参促品牌；观秀可领套券",
-        "validity": {
-          "starts": "2026-11-27",
-          "ends": "2026-11-30",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      },
-      {
-        "brand": "麦当劳",
-        "category": "dining",
-        "headline": "随心配 1+1 ¥13.90 起",
-        "summary": "指定主食和小食或饮品各选一款。例如 5 块麦乐鸡搭配一份派，官网活动价为 ¥13.90。",
-        "conditions": "11 月 2 日至 12 月 1 日。部分门店在早餐结束后供应，可在麦当劳 App 或小程序切换武汉门店查看到店取餐菜单。",
-        "sourceUrl": "https://www.mcdonalds.com.cn/news/20261102-value/",
-        "certain": false,
-        "venue": "以麦当劳武汉门店到店取餐菜单为准",
-        "claim": "麦当劳 App 或小程序 → 到店取餐",
-        "validity": {
-          "starts": "2026-11-02",
-          "ends": "2026-12-01",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ]
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    }
   },
   {
     "date": "2026-11-28",
