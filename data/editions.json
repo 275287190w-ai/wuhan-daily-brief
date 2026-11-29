@@ -1,117 +1,71 @@
 [
   {
     "date": "2026-11-29",
-    "cutoffAt": "2026-11-29T11:54:06.563Z",
+    "cutoffAt": "2026-11-29T11:57:14.571Z",
     "stories": [
       {
-        "category": "markets",
-        "headline": "融资保证金比例降至80%明起施行 券商已完成准备",
-        "summary": "沪深北交易所将融资保证金最低比例由100%调低至80%，11月30日正式施行，适度提高杠杆并释放融资空间。",
-        "detail": "规则由沪深北交易所在11月22日经证监会批准后发布，券商表示系统与流程已就绪。业内此前测算，此次下调理论上可带来数千亿元增量资金空间。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/cj/2026/11-29/10739620.shtml",
-        "top": true,
-        "occurredAt": "2026-11-29T07:41:35+08:00"
-      },
-      {
         "category": "world",
-        "headline": "泽连斯基称乌方愿沿当前战线停火并启动谈判",
-        "summary": "泽连斯基29日表示愿沿当前军事接触线停火并转向外交谈判，称这是乌方作出的重大妥协，俄方尚未回应。",
-        "detail": "同日多家乌媒报道了这一表态。泽连斯基此前多次强调领土问题不让步，此次以“沿当前战线停火”为条件提出谈判，后续取决于俄方回应及西方支持方态度。",
+        "headline": "泽连斯基称乌克兰愿沿当前战线停火并启动谈判",
+        "summary": "泽连斯基29日表示，乌方愿沿当前军事接触线停火并转向外交谈判，并称这是重大妥协，俄方尚未回应。",
+        "detail": "泽连斯基在接受采访时作出上述表态，称乌方已准备好沿当前战线停火并启动谈判。这一提议被其称为“非常大的妥协”，目前俄方未作公开回应。",
         "source": "央视新闻",
         "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIxMB0wCEHnSmdLInoxcrn261129.shtml",
         "top": true,
-        "occurredAt": "2026-11-29T09:01:15+08:00"
-      },
-      {
-        "category": "markets",
-        "headline": "核电领域首个自主可控三维工厂设计软件发布",
-        "summary": "中核集团与中国建研院联合研发的“核枢龙宸”29日发布，填补核电三维工厂设计软件国产化空白。",
-        "detail": "该软件由中核集团牵头、中国建研院联合研发，是核电设计“源头工具”的国产替代，标志自主可控范围从主设备、控制系统延伸至设计软件环节。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739672.shtml",
-        "top": true,
-        "occurredAt": "2026-11-29T11:35:02+08:00"
-      },
-      {
-        "category": "world",
-        "headline": "巴基斯坦宣布向沙特阿拉伯派遣陆军部队",
-        "summary": "巴基斯坦三军新闻局29日宣布派陆军部队赴沙特以增强其国防能力，28日已为部队举行欢送仪式。",
-        "detail": "巴国防部长阿西夫与沙特驻巴大使出席欢送仪式。此举发生在中东安全形势敏感期，巴沙军事合作的具体规模与部署地点尚未披露。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIdjEJ27HZUnX6lnF59w3g261129.shtml",
-        "top": false,
-        "occurredAt": "2026-11-29T11:27:03+08:00"
+        "occurredAt": "2026-11-29T09:01:15+08:00",
+        "reportedAt": "2026-11-29T09:01:15.000Z"
       },
       {
         "category": "domestic",
-        "headline": "东风着陆场将首次迎回外籍航天员 准备工作就绪",
-        "summary": "酒泉卫星发射中心29日称东风着陆场准备就绪，将迎回神舟二十三号3名航天员，其中首次包含外籍航天员。",
-        "detail": "乘组为张志远、黎家盈、穆罕默德·齐尚·阿里，返回时间表述为“近日”。这将是东风着陆场首次执行外籍航天员返回搜救任务。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739716.shtml",
-        "top": false,
-        "occurredAt": "2026-11-29T11:27:48+08:00"
-      },
-      {
-        "category": "domestic",
-        "headline": "中国海警在黄岩岛领海及周边开展执法巡查",
-        "summary": "中国海警29日在黄岩岛领海及周边区域开展执法巡查，11月以来持续加强该海域管控并处置非法侵权船只。",
-        "detail": "中国海警局称，行动旨在依法处置非法侵权船只、强化有关海域管控、维护国家领土主权和海洋权益。通报未披露巡查的具体兵力与持续时间。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739699.shtml",
-        "top": false,
-        "occurredAt": "2026-11-29T11:06:58+08:00"
-      },
-      {
-        "category": "markets",
-        "headline": "央视：A股融资保证金比例调整明起实施",
-        "summary": "央视29日提示融资保证金比例调整次日实施，明确该比例决定融资买入杠杆倍数，投资者需关注规则变化。",
-        "detail": "与R60报道的同一条规则相衔接：最低保证金比例由100%降至80%，11月30日生效。调整后同一保证金可支撑的融资规模相应提高。",
-        "source": "央视新闻",
-        "sourceUrl": "https://jingji.cctv.com/2026/11/29/ARTI5Dkg5uKWrY0rfBsE0pDD261129.shtml",
-        "top": false,
-        "occurredAt": "2026-11-29T11:17:01+08:00"
-      },
-      {
-        "category": "domestic",
-        "headline": "2027年度“国考”公共科目笔试29日开考",
+        "headline": "2027年度“国考”公共科目笔试开考",
         "summary": "中央机关及其直属机构2027年度考录公务员公共科目笔试29日在全国各考区举行。",
-        "detail": "新华网报道配发多地考点现场图片。招录规模、报名人数等具体数据未在该报道中披露。",
+        "detail": "新华网图文报道显示，11月29日公共科目笔试在全国各考区同步进行，考试组织工作按计划展开。",
         "source": "新华网",
         "sourceUrl": "https://www.news.cn/photo/20261129/9df17151d21246cc83d130675e791558/c.html",
         "top": false,
-        "occurredAt": "2026-11-29T08:34:57+08:00"
+        "occurredAt": "2026-11-29",
+        "reportedAt": "2026-11-29T08:34:57.000Z"
       },
       {
-        "category": "domestic",
-        "headline": "莫高义当选中共云南省委书记",
-        "summary": "中共云南省第十二届委员会第一次全体会议29日选举莫高义为省委书记，刘奇凡、刘洪建为副书记。",
-        "detail": "全会同时选出新一届省委常委班子，包括陈春平、赵月霞、曾艳、黄祎、李保俊、徐浩、袁方、王进健、李庆元。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTITX7N1awYJmSxsKxX6Vix261129.shtml",
+        "category": "markets",
+        "headline": "银河航天两颗智能SAR卫星发射成功 累计发射20颗",
+        "summary": "银河航天研制的两颗智能SAR卫星29日随长征六号丙入轨，公司SAR卫星累计发射达20颗。",
+        "detail": "两颗卫星均为X波段SAR卫星，整星最高分辨率达亚米级，具备重轨干涉测量能力，可实现毫米级地质形变监测，单星搭载超200Tops星载异构算力单元。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4090630311901574",
         "top": false,
-        "occurredAt": "2026-11-29T11:39:13+08:00"
+        "occurredAt": "2026-11-29T11:53:00+08:00",
+        "reportedAt": "2026-11-29T10:11:47.000Z"
       },
       {
-        "category": "domestic",
-        "headline": "王志军当选中共湖南省委书记",
-        "summary": "中共湖南省第十三届委员会第一次全体会议29日选举王志军为省委书记，谢卫江、靳伟为副书记。",
-        "detail": "全会同时产生新一届省委常委，包括魏建锋、王道席、刘红兵、郭灵计、王俊寿、陈竞、余红胜、胡贺波、刘涛。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIY0gU11sRysswyqXmEmiJ261129.shtml",
-        "top": false,
-        "occurredAt": "2026-11-29T11:37:44+08:00"
-      },
-      {
-        "category": "domestic",
-        "headline": "赵龙当选中共福建省委书记",
-        "summary": "中共福建省第十二届委员会第一次全体会议29日选举赵龙为省委书记，郭宁宁、林涛为副书记。",
-        "detail": "新一届福建省委常委还包括张彦、吴偕林、史文斌、石好勇、秦海翔、徐青森、赵世通、赵增连、陈岳峰。",
+        "category": "entertainment",
+        "headline": "刘震云《咸的玩笑》获评为2026花地文学榜“年度长篇小说”",
+        "summary": "2026花地文学榜年度盛典28日在位于广州荔湾区的“船台1914”举行，刘震云、鲁敏、刘年、谢冕、南帆、刘楚昕分…",
+        "detail": "2026花地文学榜年度盛典28日在位于广州荔湾区的“船台1914”举行，刘震云、鲁敏、刘年、谢冕、南帆、刘楚昕分…",
         "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739719.shtml",
+        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml",
         "top": false,
-        "occurredAt": "2026-11-29T11:34:40+08:00"
+        "reportedAt": "2026-11-29T05:17:27.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "深圳的\"鹏友圈\"不断壮大",
+        "summary": "“促进亚太共同繁荣，要搭建开放合作桥梁”“要拓展互利共赢路径”“以合作谋共享之福”“促进人文交流和民众相知相亲”…",
+        "detail": "“促进亚太共同繁荣，要搭建开放合作桥梁”“要拓展互利共赢路径”“以合作谋共享之福”“促进人文交流和民众相知相亲”…",
+        "source": "人民网",
+        "sourceUrl": "https://finance.people.com.cn/n1/2026/1129/c1004-40842185.html",
+        "top": false,
+        "reportedAt": "2026-11-28T21:48:00.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "核电领域首个自主可控三维工厂设计软件“核枢龙宸”发布",
+        "summary": "中核集团与中国建研院联合研发的“核枢龙宸”29日发布，填补核电三维工厂设计软件国产化空白。",
+        "detail": "该软件由中核集团牵头、中国建研院联合研发，是中国核电领域首个自主可控的三维工厂设计软件，标志核电站设计“源头工具”迈出国产化替代关键一步。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/11-29/10739672.shtml",
+        "top": false,
+        "occurredAt": "2026-11-29T11:35:02+08:00",
+        "reportedAt": "2026-11-29T11:35:02.000Z"
       },
       {
         "category": "world",
@@ -122,6 +76,57 @@
         "sourceUrl": "https://world.people.com.cn/n1/2026/1129/c1002-40842361.html",
         "top": false,
         "reportedAt": "2026-11-29T03:03:00.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "梨园传韵、民俗荟萃“好戏连台” 各地文化演出活动轮番上演、精彩不断",
+        "summary": "近期，各地文化演出活动轮番上演，经典戏曲、民俗展演、基层群众文艺活动接续登场。",
+        "detail": "近期，各地文化演出活动轮番上演，经典戏曲、民俗展演、基层群众文艺活动接续登场。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIDPv1Mi4hEFLTB4eVHbEC261129.shtml",
+        "top": false,
+        "reportedAt": "2026-11-29T06:40:45.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "摩尔线程拟5亿元至10亿元回购公司股份",
+        "summary": "摩尔线程29日公告拟以5亿至10亿元集中竞价回购股份，回购价不超511元/股，用于员工持股或股权激励。",
+        "detail": "回购资金总额不低于5亿元且不超过10亿元，回购价格不超过511元/股，回购期限为董事会审议通过之日起12个月内。公司已取得中国银行北京市分行不超过9亿元的贷款承诺函。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/newsflashes/4090530648619392?f=rss",
+        "top": false,
+        "occurredAt": "2026-11-29T16:54:00+08:00"
+      },
+      {
+        "category": "world",
+        "headline": "中韩日人士敦促日本正视生化战罪责",
+        "summary": "战争伤痛未消 历史不容遗忘——-。",
+        "detail": "战争伤痛未消 历史不容遗忘——-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/world/20261129/40d7c88b3ef3465ab925af61b9080251/c.html",
+        "top": false,
+        "reportedAt": "2026-11-29T10:46:23.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "央视推出法治宣传教育专题报道",
+        "summary": "央视29日推出“新思想引领新征程”专题，聚焦法治宣传教育作为全面依法治国长期基础性工作的进展。",
+        "detail": "报道以“厚植全民法治信仰 筑牢法治中国根基”为题，强调法治宣传教育是全面依法治国的长期基础性工作，内容涉及全民法治信仰培育。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIcyCohcqxKMhALowcHJwo261129.shtml",
+        "top": false,
+        "occurredAt": "2026-11-29",
+        "reportedAt": "2026-11-29T11:45:52.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "星火照亮征程 军旅舞剧《我是一个兵》南昌首演",
+        "summary": "28日晚，军旅舞剧《我是一个兵》在江西南昌首演，该剧以少共国际师英雄部队为创作蓝本，聚焦少年战士在烽火岁月中的淬…",
+        "detail": "28日晚，军旅舞剧《我是一个兵》在江西南昌首演，该剧以少共国际师英雄部队为创作蓝本，聚焦少年战士在烽火岁月中的淬…",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-29/10739517.shtml",
+        "top": false,
+        "reportedAt": "2026-11-29T02:59:24.000Z"
       }
     ],
     "storyThreads": [
@@ -386,6 +391,83 @@
             "date": "2026-11-29",
             "title": "美国大洛杉矶地区发生5级地震及数十次余震",
             "summary": "美国加利福尼亚州大洛杉矶地区28日发生5级地震及数十次余震，目前尚无重大建筑物损失及人员伤亡报告。"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/p/4090630311901574",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/p/4090630311901574",
+            "date": "2026-11-29",
+            "title": "银河航天两颗智能SAR卫星发射成功 累计发射20颗",
+            "summary": "银河航天研制的两颗智能SAR卫星29日随长征六号丙入轨，公司SAR卫星累计发射达20颗。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml",
+            "date": "2026-11-29",
+            "title": "刘震云《咸的玩笑》获评为2026花地文学榜“年度长篇小说”",
+            "summary": "2026花地文学榜年度盛典28日在位于广州荔湾区的“船台1914”举行，刘震云、鲁敏、刘年、谢冕、南帆、刘楚昕分…"
+          }
+        ]
+      },
+      {
+        "id": "https://finance.people.com.cn/n1/2026/1129/c1004-40842185.html",
+        "updates": [
+          {
+            "sourceUrl": "https://finance.people.com.cn/n1/2026/1129/c1004-40842185.html",
+            "date": "2026-11-29",
+            "title": "深圳的\"鹏友圈\"不断壮大",
+            "summary": "“促进亚太共同繁荣，要搭建开放合作桥梁”“要拓展互利共赢路径”“以合作谋共享之福”“促进人文交流和民众相知相亲”…"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/11/29/ARTIDPv1Mi4hEFLTB4eVHbEC261129.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIDPv1Mi4hEFLTB4eVHbEC261129.shtml",
+            "date": "2026-11-29",
+            "title": "梨园传韵、民俗荟萃“好戏连台” 各地文化演出活动轮番上演、精彩不断",
+            "summary": "近期，各地文化演出活动轮番上演，经典戏曲、民俗展演、基层群众文艺活动接续登场。"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/newsflashes/4090530648619392?f=rss",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/newsflashes/4090530648619392?f=rss",
+            "date": "2026-11-29",
+            "title": "摩尔线程拟5亿元至10亿元回购公司股份",
+            "summary": "摩尔线程29日公告拟以5亿至10亿元集中竞价回购股份，回购价不超511元/股，用于员工持股或股权激励。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/world/20261129/40d7c88b3ef3465ab925af61b9080251/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/world/20261129/40d7c88b3ef3465ab925af61b9080251/c.html",
+            "date": "2026-11-29",
+            "title": "中韩日人士敦促日本正视生化战罪责",
+            "summary": "战争伤痛未消 历史不容遗忘——-。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/11/29/ARTIcyCohcqxKMhALowcHJwo261129.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/11/29/ARTIcyCohcqxKMhALowcHJwo261129.shtml",
+            "date": "2026-11-29",
+            "title": "央视推出法治宣传教育专题报道",
+            "summary": "央视29日推出“新思想引领新征程”专题，聚焦法治宣传教育作为全面依法治国长期基础性工作的进展。"
           }
         ]
       },
@@ -1060,6 +1142,24 @@
       },
       "transit": [
         {
+          "title": "2号线中山公园站A出入口临时封闭",
+          "detail": "因配合施工建设，2号线中山公园站A出入口临时封闭，乘客需改走其他出入口进出站。",
+          "starts": "2026-11-10",
+          "ends": "2026-12-10",
+          "place": "2号线中山公园站A出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "4/7号线武昌火车站A出入口临时封闭",
+          "detail": "4/7号线武昌火车站A出入口因施工临时封闭，换乘及进出站请留意现场指引。",
+          "starts": "2026-11-12",
+          "ends": "2026-12-10",
+          "place": "4/7号线武昌火车站A出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
           "title": "2号线中山公园A出入口临时封闭",
           "detail": "因配合施工建设，中山公园站A出入口临时封闭，乘客需改走其他出入口。",
           "starts": "2026-11-10",
@@ -1069,26 +1169,8 @@
           "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
         },
         {
-          "title": "4/7号线武昌火车站A出入口临时封闭",
-          "detail": "武昌火车站A出入口施工封闭期间，请从其他出入口进出换乘。",
-          "starts": "2026-11-12",
-          "ends": "2026-12-10",
-          "place": "4/7号线武昌火车站A出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2号线中山公园站A出入口临时封闭",
-          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口。",
-          "starts": "2026-11-10",
-          "ends": "2026-12-10",
-          "place": "2号线中山公园站A出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
           "title": "2/7号线螃蟹岬站D1出入口临时封闭",
-          "detail": "因配合施工建设，2/7号线螃蟹岬D1出入口临时封闭，可改由其他出入口进出。",
+          "detail": "螃蟹岬站D1出入口临时封闭，2号线与7号线换乘乘客请提前规划进出站路线。",
           "starts": "2026-11-18",
           "ends": "2026-12-16",
           "place": "2/7号线螃蟹岬站D1出入口",
@@ -1096,8 +1178,8 @@
           "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
         },
         {
-          "title": "2号线广埠屯K出入口临时封闭",
-          "detail": "广埠屯站K出入口因施工临时封闭，进出站请留意现场指引。",
+          "title": "2号线广埠屯站K出入口临时封闭",
+          "detail": "广埠屯站K出入口临时封闭，周边高校及商圈出行乘客请改由其他出入口通行。",
           "starts": "2026-11-20",
           "ends": "2026-12-20",
           "place": "2号线广埠屯站K出入口",
