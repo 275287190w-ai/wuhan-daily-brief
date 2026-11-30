@@ -2,6 +2,7 @@
   {
     "date": "2026-11-30",
     "cutoffAt": "2026-11-30T03:34:05.191Z",
+    "calendar": [],
     "stories": [
       {
         "category": "domestic",
@@ -130,6 +131,7 @@
         "reportedAt": "2026-11-30T01:57:43.000Z"
       }
     ],
+    "publishedAt": "2026-11-30T03:34:36.502Z",
     "storyThreads": [
       {
         "id": "https://egs.stcn.com/news/detail/2368279.html",
@@ -1228,6 +1230,93 @@
         ]
       }
     ],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
+    "douyin": {
+      "updatedAt": "2026-11-30T03:20:13.752Z",
+      "topics": [
+        {
+          "title": "金正恩将访华",
+          "url": "https://www.douyin.com/video/7713765767589743914"
+        },
+        {
+          "title": "巴基斯坦航天员顺利出舱",
+          "url": "https://www.douyin.com/video/7713727758865599778"
+        },
+        {
+          "title": "神23载人飞行任务取得圆满成功",
+          "url": "https://www.douyin.com/video/7713754423457074482"
+        },
+        {
+          "title": "中国男篮致歉",
+          "url": "https://www.douyin.com/video/7713753455839481122"
+        },
+        {
+          "title": "神舟二十三号返回全记录",
+          "url": "https://www.douyin.com/video/7713749382633442601"
+        }
+      ]
+    },
+    "wuhan": {
+      "date": "2026-11-30",
+      "weather": {
+        "condition": "晴",
+        "low": 12,
+        "high": 23,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [
+        {
+          "title": "2号线中山公园A出入口临时封闭",
+          "detail": "因配合施工建设，为保障乘客安全，2号线中山公园A出入口临时封闭，乘客需改走其他出入口。",
+          "starts": "2026-11-10",
+          "ends": "2026-12-10",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "4/7号线武昌火车站A出入口临时封闭",
+          "detail": "因配合施工建设，4/7号线武昌火车站A出入口临时封闭，进出站请留意现场指引。",
+          "starts": "2026-11-12",
+          "ends": "2026-12-10",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2号线中山公园站A出入口临时封闭",
+          "detail": "因配合施工建设，2号线中山公园站A出入口临时封闭，乘客需改由其他出入口进出。",
+          "starts": "2026-11-10",
+          "ends": "2026-12-10",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2/7号线螃蟹岬D1出入口临时封闭",
+          "detail": "因配合施工建设，2/7号线螃蟹岬D1出入口临时封闭，乘客可改由其他出入口进出站。",
+          "starts": "2026-11-18",
+          "ends": "2026-12-16",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
+          "detail": "2/7号线螃蟹岬站D1出入口临时封闭，请提前规划进出站路线，改用其他出入口。",
+          "starts": "2026-11-18",
+          "ends": "2026-12-16",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        }
+      ],
+      "outings": [],
+      "notes": []
+    },
     "indices": [
       {
         "name": "上证指数",
@@ -1330,97 +1419,8 @@
         }
       }
     ],
-    "publishedAt": "2026-11-30T03:34:36.502Z",
     "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [],
-    "douyin": {
-      "updatedAt": "2026-11-30T03:20:13.752Z",
-      "topics": [
-        {
-          "title": "金正恩将访华",
-          "url": "https://www.douyin.com/video/7713765767589743914"
-        },
-        {
-          "title": "巴基斯坦航天员顺利出舱",
-          "url": "https://www.douyin.com/video/7713727758865599778"
-        },
-        {
-          "title": "神23载人飞行任务取得圆满成功",
-          "url": "https://www.douyin.com/video/7713754423457074482"
-        },
-        {
-          "title": "中国男篮致歉",
-          "url": "https://www.douyin.com/video/7713753455839481122"
-        },
-        {
-          "title": "神舟二十三号返回全记录",
-          "url": "https://www.douyin.com/video/7713749382633442601"
-        }
-      ]
-    },
-    "wuhan": {
-      "date": "2026-11-30",
-      "weather": {
-        "condition": "晴",
-        "low": 12,
-        "high": 23,
-        "rain": 0,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "2号线中山公园A出入口临时封闭",
-          "detail": "因配合施工建设，为保障乘客安全，2号线中山公园A出入口临时封闭，乘客需改走其他出入口。",
-          "starts": "2026-11-10",
-          "ends": "2026-12-10",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "4/7号线武昌火车站A出入口临时封闭",
-          "detail": "因配合施工建设，4/7号线武昌火车站A出入口临时封闭，进出站请留意现场指引。",
-          "starts": "2026-11-12",
-          "ends": "2026-12-10",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2号线中山公园站A出入口临时封闭",
-          "detail": "因配合施工建设，2号线中山公园站A出入口临时封闭，乘客需改由其他出入口进出。",
-          "starts": "2026-11-10",
-          "ends": "2026-12-10",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2/7号线螃蟹岬D1出入口临时封闭",
-          "detail": "因配合施工建设，2/7号线螃蟹岬D1出入口临时封闭，乘客可改由其他出入口进出站。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
-          "detail": "2/7号线螃蟹岬站D1出入口临时封闭，请提前规划进出站路线，改用其他出入口。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        }
-      ],
-      "outings": [],
-      "notes": []
-    },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "screenUpdates": []
   },
   {
     "date": "2026-11-29",
