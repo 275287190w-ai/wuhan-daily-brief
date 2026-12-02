@@ -2,6 +2,7 @@
   {
     "date": "2026-12-03",
     "cutoffAt": "2026-12-02T17:38:42.470Z",
+    "calendar": [],
     "stories": [
       {
         "category": "world",
@@ -125,6 +126,7 @@
         "reportedAt": "2026-12-02T16:07:45.000Z"
       }
     ],
+    "publishedAt": "2026-12-02T17:39:00.972Z",
     "storyThreads": [
       {
         "id": "https://www.news.cn/politics/leaders/20261202/b474561d8d7a4262b1d08c7bf139dc0a/c.html",
@@ -1251,85 +1253,13 @@
         ]
       }
     ],
-    "indices": [
-      {
-        "name": "上证指数",
-        "date": "2026-12-02",
-        "value": "3667.76",
-        "change": "+0.40%",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "date": "2026-12-02",
-        "value": "11062.43",
-        "change": "+0.55%",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "date": "2026-12-02",
-        "value": "2484.30",
-        "change": "+0.62%",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "marketRecap": {
-      "date": "2026-12-01",
-      "text": "12月1日A股全天低开低走，石油天然气、房地产、基本金属等板块逆势上涨，半导体、通信设备、文化传媒等板块领跌，全市超3900只个股下跌。",
-      "sourceUrl": "https://stcn.com/article/detail/4361731.html"
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
     },
-    "offers": [
-      {
-        "brand": "武汉煨汤节",
-        "category": "dining",
-        "headline": "淘宝闪购会场红包",
-        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
-        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
-        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
-        "certain": true,
-        "venue": "武汉煨汤节参加餐厅",
-        "claim": "淘宝闪购 → 武汉煨汤节会场",
-        "validity": {
-          "starts": "2026-11-18",
-          "ends": "2027-02-21",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ],
-    "publishedAt": "2026-12-02T17:39:00.972Z",
-    "aiUpdates": [
-      {
-        "product": "ComfyUI",
-        "title": "ComfyUI v0.47.0",
-        "summary": "Support SPZ v4 in File3DToSplat by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/17852",
-        "releasedAt": "2026-12-02T04:46:26Z",
-        "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0"
-      },
-      {
-        "product": "OpenAI Codex",
-        "title": "OpenAI Codex rust-v0.173.0",
-        "releasedAt": "2026-12-02T02:16:28Z",
-        "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0"
-      },
-      {
-        "product": "Claude Code",
-        "title": "Claude Code v2.1.334",
-        "summary": "Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)",
-        "releasedAt": "2026-12-01T22:12:28Z",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
-      }
-    ],
-    "screenUpdates": [],
-    "calendar": [],
     "douyin": {
       "updatedAt": "2026-12-02T17:20:12.853Z",
       "topics": [
@@ -1413,13 +1343,83 @@
       "outings": [],
       "notes": []
     },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "indices": [
+      {
+        "name": "上证指数",
+        "value": "3667.76",
+        "change": "+0.40%",
+        "date": "2026-12-02",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "value": "11062.43",
+        "change": "+0.55%",
+        "date": "2026-12-02",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "value": "2484.30",
+        "change": "+0.62%",
+        "date": "2026-12-02",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "marketRecap": {
+      "date": "2026-12-01",
+      "text": "12月1日A股全天低开低走，石油天然气、房地产、基本金属等板块逆势上涨，半导体、通信设备、文化传媒等板块领跌，全市超3900只个股下跌。",
+      "sourceUrl": "https://stcn.com/article/detail/4361731.html"
+    },
+    "offers": [
+      {
+        "brand": "武汉煨汤节",
+        "category": "dining",
+        "headline": "淘宝闪购会场红包",
+        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
+        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
+        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
+        "certain": true,
+        "venue": "武汉煨汤节参加餐厅",
+        "claim": "淘宝闪购 → 武汉煨汤节会场",
+        "validity": {
+          "starts": "2026-11-18",
+          "ends": "2027-02-21",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "aiUpdates": [
+      {
+        "product": "ComfyUI",
+        "title": "ComfyUI v0.47.0",
+        "summary": "Support SPZ v4 in File3DToSplat by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/17852",
+        "releasedAt": "2026-12-02T04:46:26Z",
+        "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0"
+      },
+      {
+        "product": "OpenAI Codex",
+        "title": "OpenAI Codex rust-v0.173.0",
+        "releasedAt": "2026-12-02T02:16:28Z",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0"
+      },
+      {
+        "product": "Claude Code",
+        "title": "Claude Code v2.1.334",
+        "summary": "Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)",
+        "releasedAt": "2026-12-01T22:12:28Z",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
+      }
+    ],
+    "screenUpdates": []
   },
   {
     "date": "2026-12-02",
