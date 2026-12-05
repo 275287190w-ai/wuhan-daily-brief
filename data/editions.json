@@ -1,132 +1,265 @@
 [
   {
-    "date": "2026-12-04",
-    "cutoffAt": "2026-12-03T21:38:13.905Z",
-    "calendar": [],
+    "date": "2026-12-05",
+    "cutoffAt": "2026-12-05T03:41:30.861Z",
     "stories": [
       {
-        "category": "domestic",
-        "headline": "透过数据看我国特殊教育“成绩单” 各地积极探索多元化助残就业途径",
-        "summary": "12月3日是第35个国际残疾人日，记者从教育部获悉，近年来，我国特殊教育不断完善政策机制、强化资源保障、提升育人…",
-        "detail": "12月3日是第35个国际残疾人日，记者从教育部获悉，近年来，我国特殊教育不断完善政策机制、强化资源保障、提升育人…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIInyiERVKW7YtrRKWsFLT261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-03T16:22:38.000Z"
+        "category": "markets",
+        "headline": "CR450动车组完成设计定型 时速400公里技术体系率先构建",
+        "summary": "国铁集团宣布CR450动车组完成设计定型，我国率先构建时速400公里高速列车技术体系，为商业运营奠定基础。",
+        "detail": "评审委员会认为其顶层技术指标先进、技术体系完备，整车性能和关键技术达到国际领先水平，标志着“CR450科技创新工程”取得决定性进展。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+        "top": true,
+        "occurredAt": "2026-12-05",
+        "reportedAt": "2026-12-05T01:34:11.000Z"
       },
       {
-        "category": "world",
-        "headline": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
-        "summary": "近年来，随着日本政府不断推进西南诸岛军事化，位于冲绳县的宫古岛也在持续扩充军备。",
-        "detail": "近年来，随着日本政府不断推进西南诸岛军事化，位于冲绳县的宫古岛也在持续扩充军备。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
+        "category": "domestic",
+        "headline": "8.7%、50.9%、13.4%，跃动向上！“数”说经济稳中有进、动能向新",
+        "summary": "最新发布的经济数据显示，我国服务贸易、物流业保持较快增长，展现我国经济稳中有进、动能向新的态势。",
+        "detail": "最新发布的经济数据显示，我国服务贸易、物流业保持较快增长，展现我国经济稳中有进、动能向新的态势。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/05/ARTI8n0dXxPjqPydNja5nWLc261205.shtml",
         "top": false,
-        "reportedAt": "2026-12-03T16:47:46.000Z"
+        "reportedAt": "2026-12-05T02:46:08.000Z"
       },
       {
         "category": "entertainment",
-        "headline": "微短剧专项治理为行业发展“划红线” 部署八个方面重点治理举措",
-        "summary": "近些年，微短剧正在加速走进大众生活，产业规模也快速壮大，一些争议和乱象也时有发生。",
-        "detail": "近些年，微短剧正在加速走进大众生活，产业规模也快速壮大，一些争议和乱象也时有发生。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTII24YbMzCIqS7qHTAaKbC261204.shtml",
+        "headline": "射击世界杯总决赛首日中国队揽3金 布帅航追平纪录",
+        "summary": "射击世界杯总决赛：中国队首日揽三金 布帅航追平纪录-。",
+        "detail": "射击世界杯总决赛：中国队首日揽三金 布帅航追平纪录-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/sports/20261205/add9499e646a4bd2aab3b4b8e6d38f37/c.html",
         "top": false,
-        "reportedAt": "2026-12-03T16:08:28.000Z"
+        "reportedAt": "2026-12-05T02:28:36.000Z"
       },
       {
         "category": "world",
-        "headline": "特朗普否认考虑撤换美防长赫格塞思",
-        "summary": "当地时间12月3日，美国总统特朗普在社交媒体“真实社交”上发文，否认《华盛顿邮报》关于他正考虑撤换国防部长赫格塞…",
-        "detail": "当地时间12月3日，美国总统特朗普在社交媒体“真实社交”上发文，否认《华盛顿邮报》关于他正考虑撤换国防部长赫格塞…",
+        "headline": "拉加德将出任世界经济论坛主席",
+        "summary": "世界经济论坛4日发布消息说，其理事会当日投票一致决定，由现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。",
+        "detail": "世界经济论坛4日发布消息说，其理事会当日投票一致决定，由现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1205/c1002-40846056.html",
+        "top": false,
+        "reportedAt": "2026-12-04T21:01:00.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "硬氪首发丨浙大量子安全团队重构密码体系，获超亿融资，已接入国家电网",
+        "summary": "图源/企业 本文约 4600 字，建议阅读 11 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQ…",
+        "detail": "图源/企业 本文约 4600 字，建议阅读 11 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQ…",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4098771042878469",
+        "top": false,
+        "reportedAt": "2026-12-05T03:25:47.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
+        "summary": "日本高市政府推动防卫预算大幅增长，引发政界和社会争议，民众发声反对扩军。",
+        "detail": "综合日媒报道，防卫预算增长及资金来源成为争议焦点，日本民众举行反战反扩军活动。",
         "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-04/10742401.shtml",
+        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml",
         "top": false,
-        "reportedAt": "2026-12-03T16:33:03.000Z"
+        "occurredAt": "2026-12-05",
+        "reportedAt": "2026-12-05T03:30:43.000Z"
       },
       {
         "category": "domestic",
-        "headline": "外交部：日方应立即停止一切侵权挑衅举动",
-        "summary": "外交部发言人毛宁3日在例行记者会上答问时表示，针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉，日方对此是…",
-        "detail": "外交部发言人毛宁3日在例行记者会上答问时表示，针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉，日方对此是…",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+        "headline": "学习·故事|怎样写出好报道? 习近平强调\"深入\"",
+        "summary": "2026年12月1日，中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖、长江韬奋奖颁奖会在京举行。",
+        "detail": "2026年12月1日，中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖、长江韬奋奖颁奖会在京举行。",
+        "source": "人民网",
+        "sourceUrl": "https://cpc.people.com.cn/n1/2026/1205/c164113-40846193.html",
         "top": false,
-        "reportedAt": "2026-12-03T16:47:36.000Z"
+        "reportedAt": "2026-12-05T01:00:00.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "速滑世界杯：宁忠岩连续三站登顶 男子 1500米",
+        "summary": "速滑世界杯荷兰海伦芬站：宁忠岩1500米三连冠-。",
+        "detail": "速滑世界杯荷兰海伦芬站：宁忠岩1500米三连冠-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/sports/20261205/4bc3f9daae324beca2ea38894149c6a3/c.html",
+        "top": false,
+        "reportedAt": "2026-12-05T01:12:55.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "开局之年消费“上新” 商品与服务双向融合",
+        "summary": "央视报道开局之年消费市场新趋势，商家将服务融入产品，商品与服务消费双向奔赴。",
+        "detail": "报道聚焦消费新活力，指出越来越多商家把服务做进产品里，服务消费与商品消费加速融合。",
+        "source": "央视新闻",
+        "sourceUrl": "https://jingji.cctv.com/2026/12/05/ARTIacQ0HfMJihBmCR7dQ9yO261205.shtml",
+        "top": false,
+        "occurredAt": "2026-12-05",
+        "reportedAt": "2026-12-05T02:35:55.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "中餐求新不离根",
+        "summary": "12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”正式列入人类非物质文化遗产代表作名录。",
+        "detail": "12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”正式列入人类非物质文化遗产代表作名录。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/05/ARTI6bwZsrWujPAOT76BcGoS261205.shtml",
+        "top": false,
+        "reportedAt": "2026-12-05T02:22:09.000Z"
       },
       {
         "category": "domestic",
-        "headline": "中老铁路开通运营五周年 “物畅其流、人畅其行”谱新篇",
-        "summary": "12月3日，中老铁路迎来开通运营5周年。",
-        "detail": "12月3日，中老铁路迎来开通运营5周年。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIyW88euNpjI5M5oFBlcfc261203.shtml",
+        "headline": "走进话剧《永远的“四大队”》 红色电波何以跨越时空",
+        "summary": "2026企业家博鳌论坛期间，新华社原创话剧《永远的“四大队”》精彩上演。",
+        "detail": "2026企业家博鳌论坛期间，新华社原创话剧《永远的“四大队”》精彩上演。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/video/20261205/b843fac6ef1a4b5697f05321fe0bcc66/c.html",
         "top": false,
-        "reportedAt": "2026-12-03T16:22:03.000Z"
+        "reportedAt": "2026-12-04T17:02:30.000Z"
       },
       {
         "category": "world",
-        "headline": "叙利亚证实海军司令在沙特执行联合训练项目时身亡",
-        "summary": "叙利亚过渡政府国防部长穆尔哈夫·阿布·卡斯拉3日发表声明说，包括海军司令穆罕默德·苏欧德在内的4名叙利亚军官当天…",
-        "detail": "叙利亚过渡政府国防部长穆尔哈夫·阿布·卡斯拉3日发表声明说，包括海军司令穆罕默德·苏欧德在内的4名叙利亚军官当天…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTI2RnnlU0wNOvTunmJ8dmf261204.shtml",
+        "headline": "中国常驻世贸组织代表团举办\"北京时刻\"招待会",
+        "summary": "中国常驻世界贸易组织代表团3日晚举办“北京时刻”——世贸团人力资源开发合作招待会，来自30多个世贸组织成员以及世…",
+        "detail": "中国常驻世界贸易组织代表团3日晚举办“北京时刻”——世贸团人力资源开发合作招待会，来自30多个世贸组织成员以及世…",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1205/c1002-40846042.html",
         "top": false,
-        "reportedAt": "2026-12-03T20:25:06.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "俄副外长：西方对抗路线危及欧安组织前景",
-        "summary": "俄罗斯外交部副部长格鲁什科当地时间3日接受采访时表示，欧洲安全与合作组织（欧安组织）正在失去其存在意义，若西方不…",
-        "detail": "俄罗斯外交部副部长格鲁什科当地时间3日接受采访时表示，欧洲安全与合作组织（欧安组织）正在失去其存在意义，若西方不…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIhbXbPYnsMZDnd7sY6L8A261204.shtml",
-        "top": false,
-        "reportedAt": "2026-12-03T19:33:14.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "面向未来 基础教育如何办强办优？发展蓝图已绘就",
-        "summary": "12月2日，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》，立足2035年建成教育强国…",
-        "detail": "12月2日，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》，立足2035年建成教育强国…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIjHoA5BJb9AydT669YJZz261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-03T16:20:34.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "我国科研团队攻关新一代煤电清洁关键技术",
-        "summary": "记者3日从合肥综合性国家科学中心能源研究院获悉，由能源研究院牵头，联合安徽省能源集团、华中科技大学等单位共同攻关…",
-        "detail": "记者3日从合肥综合性国家科学中心能源研究院获悉，由能源研究院牵头，联合安徽省能源集团、华中科技大学等单位共同攻关…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIlMh7pSS4idngVPfcNhIt261204.shtml",
-        "top": false,
-        "reportedAt": "2026-12-03T16:17:24.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "古特雷斯呼吁停止袭击商业船舶 确保国际航运通道安全",
-        "summary": "当地时间12月3日，联合国秘书长古特雷斯在安理会举行的海上安全问题公开辩论会上表示，当前全球多条重要航道面临冲突…",
-        "detail": "当地时间12月3日，联合国秘书长古特雷斯在安理会举行的海上安全问题公开辩论会上表示，当前全球多条重要航道面临冲突…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIr8jWnBE8QyHLsGvvlb38261204.shtml",
-        "top": false,
-        "reportedAt": "2026-12-03T18:45:49.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "俄外交部就网络流传的通话记录召见英法两国大使",
-        "summary": "当地时间12月3日，俄罗斯外交部发言人扎哈罗娃表示，俄外交部已就英国首相伯纳姆和法国总统马克龙日前通话内容召见了…",
-        "detail": "当地时间12月3日，俄罗斯外交部发言人扎哈罗娃表示，俄外交部已就英国首相伯纳姆和法国总统马克龙日前通话内容召见了…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTImXlBJg43Kv4ZBkoJM6dO261204.shtml",
-        "top": false,
-        "reportedAt": "2026-12-03T16:30:47.000Z"
+        "reportedAt": "2026-12-04T20:28:00.000Z"
       }
     ],
-    "publishedAt": "2026-12-03T21:38:29.341Z",
     "storyThreads": [
+      {
+        "id": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-05/10743161.shtml",
+            "date": "2026-12-05",
+            "title": "CR450动车组完成设计定型 时速400公里技术体系率先构建",
+            "summary": "国铁集团宣布CR450动车组完成设计定型，我国率先构建时速400公里高速列车技术体系，为商业运营奠定基础。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/05/ARTI8n0dXxPjqPydNja5nWLc261205.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/05/ARTI8n0dXxPjqPydNja5nWLc261205.shtml",
+            "date": "2026-12-05",
+            "title": "8.7%、50.9%、13.4%，跃动向上！“数”说经济稳中有进、动能向新",
+            "summary": "最新发布的经济数据显示，我国服务贸易、物流业保持较快增长，展现我国经济稳中有进、动能向新的态势。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/sports/20261205/add9499e646a4bd2aab3b4b8e6d38f37/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/sports/20261205/add9499e646a4bd2aab3b4b8e6d38f37/c.html",
+            "date": "2026-12-05",
+            "title": "射击世界杯总决赛首日中国队揽3金 布帅航追平纪录",
+            "summary": "射击世界杯总决赛：中国队首日揽三金 布帅航追平纪录-。"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1205/c1002-40846056.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1205/c1002-40846056.html",
+            "date": "2026-12-05",
+            "title": "拉加德将出任世界经济论坛主席",
+            "summary": "世界经济论坛4日发布消息说，其理事会当日投票一致决定，由现任欧洲中央银行行长克里斯蒂娜·拉加德出任世界经济论坛主席。"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/p/4098771042878469",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/p/4098771042878469",
+            "date": "2026-12-05",
+            "title": "硬氪首发丨浙大量子安全团队重构密码体系，获超亿融资，已接入国家电网",
+            "summary": "图源/企业 本文约 4600 字，建议阅读 11 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，抗量子计算密码（PQ…"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml",
+            "date": "2026-12-05",
+            "title": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
+            "summary": "日本高市政府推动防卫预算大幅增长，引发政界和社会争议，民众发声反对扩军。"
+          }
+        ]
+      },
+      {
+        "id": "https://cpc.people.com.cn/n1/2026/1205/c164113-40846193.html",
+        "updates": [
+          {
+            "sourceUrl": "https://cpc.people.com.cn/n1/2026/1205/c164113-40846193.html",
+            "date": "2026-12-05",
+            "title": "学习·故事|怎样写出好报道? 习近平强调\"深入\"",
+            "summary": "2026年12月1日，中华全国新闻工作者协会第十一届理事会会议暨中国新闻奖、长江韬奋奖颁奖会在京举行。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/sports/20261205/4bc3f9daae324beca2ea38894149c6a3/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/sports/20261205/4bc3f9daae324beca2ea38894149c6a3/c.html",
+            "date": "2026-12-05",
+            "title": "速滑世界杯：宁忠岩连续三站登顶 男子 1500米",
+            "summary": "速滑世界杯荷兰海伦芬站：宁忠岩1500米三连冠-。"
+          }
+        ]
+      },
+      {
+        "id": "https://jingji.cctv.com/2026/12/05/ARTIacQ0HfMJihBmCR7dQ9yO261205.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://jingji.cctv.com/2026/12/05/ARTIacQ0HfMJihBmCR7dQ9yO261205.shtml",
+            "date": "2026-12-05",
+            "title": "开局之年消费“上新” 商品与服务双向融合",
+            "summary": "央视报道开局之年消费市场新趋势，商家将服务融入产品，商品与服务消费双向奔赴。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/05/ARTI6bwZsrWujPAOT76BcGoS261205.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/05/ARTI6bwZsrWujPAOT76BcGoS261205.shtml",
+            "date": "2026-12-05",
+            "title": "中餐求新不离根",
+            "summary": "12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”正式列入人类非物质文化遗产代表作名录。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/video/20261205/b843fac6ef1a4b5697f05321fe0bcc66/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/video/20261205/b843fac6ef1a4b5697f05321fe0bcc66/c.html",
+            "date": "2026-12-05",
+            "title": "走进话剧《永远的“四大队”》 红色电波何以跨越时空",
+            "summary": "2026企业家博鳌论坛期间，新华社原创话剧《永远的“四大队”》精彩上演。"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1205/c1002-40846042.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1205/c1002-40846042.html",
+            "date": "2026-12-05",
+            "title": "中国常驻世贸组织代表团举办\"北京时刻\"招待会",
+            "summary": "中国常驻世界贸易组织代表团3日晚举办“北京时刻”——世贸团人力资源开发合作招待会，来自30多个世贸组织成员以及世…"
+          }
+        ]
+      },
       {
         "id": "https://news.cctv.com/2026/12/04/ARTIInyiERVKW7YtrRKWsFLT261203.shtml",
         "updates": [
@@ -1106,152 +1239,292 @@
             "summary": "蟳埔村位于福建泉州湾晋江入海口，是古代海上丝绸之路重要起点之一，已有千年历史。"
           }
         ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/11/26/ARTI7tnUmzYf5Xq0gfO2g6O9261126.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://m.dzplus.dzng.com/share/general/0/NEWS3850718DZXFZAZLNWCUH",
-            "date": "2026-11-28",
-            "title": "2026年贺岁档开启，超五十部中外影片定档",
-            "summary": "2026年贺岁档（11月27日至12月31日）正式开启，已有超五十部中外影片定档，题材覆盖神话、喜剧、悬疑、科幻等。"
-          },
-          {
-            "sourceUrl": "https://www.zgdypw.cn/sc/scxx/202611/25/t20261125_7406472.shtml",
-            "date": "2026-11-27",
-            "title": "贺岁档今日开启，多部新片排定上映",
-            "summary": "27日是内地电影贺岁档首日，《泥面人》《魔法秘境》等影片排在当天上映。"
-          },
-          {
-            "sourceUrl": "https://news.cctv.com/2026/11/26/ARTI7tnUmzYf5Xq0gfO2g6O9261126.shtml",
-            "date": "2026-11-26",
-            "title": "内地电影贺岁档11月27日开启",
-            "summary": "央视新闻26日发布今年电影贺岁档片单，档期从11月27日开始。"
-          }
-        ]
-      },
-      {
-        "id": "https://ylxf.1237125.cn/Html/News/2026/11/28/527613.html",
-        "updates": [
-          {
-            "sourceUrl": "https://ylxf.1237125.cn/Html/News/2026/11/28/527613.html",
-            "date": "2026-11-28",
-            "title": "国务院常务会议研究深化资本市场投融资综合改革",
-            "summary": "会议明确资本市场事关经济发展大局，要求加力发挥“国家队”稳市作用，优化中央汇金类“平准基金”功能。会议还部署推动上市公司加大分红回购、引导中长期资金入市。"
-          }
-        ]
-      },
-      {
-        "id": "https://tv.cctv.com/2026/11/28/VIDEq0i8Ex2tVUNyrCK6mAkv261128.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://tv.cctv.com/2026/11/28/VIDEq0i8Ex2tVUNyrCK6mAkv261128.shtml",
-            "date": "2026-11-28",
-            "title": "证监会：会同有关方面抓紧研究出台相关增量政策",
-            "summary": "证监会传达学习国务院常务会议精神，表示将落实落细存量政策，并会同有关方面抓紧研究出台增量政策。"
-          }
-        ]
-      },
-      {
-        "id": "https://m.hgdaily.com.cn/p/524295.html",
-        "updates": [
-          {
-            "sourceUrl": "https://m.hgdaily.com.cn/p/524295.html",
-            "date": "2026-11-28",
-            "title": "央行发布《人民币存贷款利率管理规定》和大额存单管理办法",
-            "summary": "央行发布《人民币存贷款利率管理规定》和《大额存单管理办法》，自2027年3月21日起施行。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.163.com/dy/article/LCQBHVPL05198CJN.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.163.com/dy/article/LCQBHVPL05198CJN.html",
-            "date": "2026-11-28",
-            "title": "央行金融稳定报告提出研究向非银机构提供流动性机制安排",
-            "summary": "央行发布《中国金融稳定报告（2026）》，提出研究建立在特定情景下向非银机构提供流动性的机制性安排。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.cnxsg.cn/yw/202611/t20261128_7858094.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.cnxsg.cn/yw/202611/t20261128_7858094.shtml",
-            "date": "2026-11-28",
-            "title": "前10个月规模以上工业企业利润同比增长16.0%",
-            "summary": "国家统计局数据显示，1—10月全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.9fzt.com/9fztgw_1_top/e1c547af2d084bfbbba0474202a2dca8.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.9fzt.com/9fztgw_1_top/e1c547af2d084bfbbba0474202a2dca8.html",
-            "date": "2026-11-28",
-            "title": "花旗数据显示中国ETF单周净流入283亿美元",
-            "summary": "花旗援引EPFR数据称，截至11月25日当周中国ETF净流入283亿美元，超过同期美国股票基金234亿美元的净流入。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.163.com/dy/article/LCQGJ1IV0514R9KQ.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.163.com/dy/article/LCQGJ1IV0514R9KQ.html",
-            "date": "2026-11-28",
-            "title": "交通银行、农业银行披露股票回购增持贷款进展",
-            "summary": "交通银行自11月2日以来已支持14家上市公司披露回购增持计划；农业银行已与近200家上市公司达成合作意向，签订贷款合同超1500亿元。"
-          }
-        ]
-      },
-      {
-        "id": "https://epaper.gmw.cn/gmrb/html/content/202611/28/content_31493.html",
-        "updates": [
-          {
-            "sourceUrl": "https://epaper.gmw.cn/gmrb/html/content/202611/28/content_31493.html",
-            "date": "2026-11-28",
-            "title": "李强将于12月2日同主要国际经济组织负责人举行“1+10”对话会",
-            "summary": "外交部宣布，国务院总理李强将于12月2日上午在福建厦门同新开发银行、世界银行、IMF等10家国际经济组织负责人举行“1+10”对话会。"
-          }
-        ]
-      },
-      {
-        "id": "https://news.qq.com/rain/a/20261128A0514H00",
-        "updates": [
-          {
-            "sourceUrl": "https://news.qq.com/rain/a/20261128A0514H00",
-            "date": "2026-11-28",
-            "title": "空军33型60余件装备将参展中国航展，歼-20A等首次亮相",
-            "summary": "第十六届中国航展将于12月7日在珠海开幕，空军选派33型60余件国产主战装备参展，歼-20A、运-20B、新一代预警雷达等首次亮相中国航展。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.jcrb.com/livenews/2026/202611/t20261128_1063739.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.jcrb.com/livenews/2026/202611/t20261128_1063739.html",
-            "date": "2026-11-28",
-            "title": "悬疑犯罪电影《指尖谋杀》今日全国公映",
-            "summary": "悬疑犯罪题材电影《指尖谋杀》11月28日全国公映，并发布角色海报和口碑特辑。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.sohu.com/a/1107487892_114941?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.50.17958279467167IRBand_7746",
-        "updates": [
-          {
-            "sourceUrl": "https://www.sohu.com/a/1107487892_114941?scm=10001.7746_13-119000.0.0-0-0-0-0.0&spm=smpc.channel_354.block3_32_P7Ovbu_1_fd.50.17958279467167IRBand_7746",
-            "date": "2026-11-28",
-            "title": "迪士尼动画《魔法秘境》首日票房444万元",
-            "summary": "迪士尼动画《魔法秘境》11月27日上映，首日排片占比17.5%，收票房444万元，排在日榜第二。"
-          }
-        ]
       }
     ],
+    "indices": [
+      {
+        "name": "上证指数",
+        "date": "2026-12-04",
+        "value": "3618.69",
+        "change": "-1.24%",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "date": "2026-12-04",
+        "value": "10701.06",
+        "change": "-3.03%",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "date": "2026-12-04",
+        "value": "2354.09",
+        "change": "-4.48%",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "offers": [
+      {
+        "brand": "达美乐",
+        "category": "dining",
+        "headline": "12月5日周六达美乐比萨买一送一（武汉门店）",
+        "summary": "原价购买任意甄选单享系列或经典风味系列比萨1个，可获赠任意甄选单享系列、经典风味系列或物超所值系列比萨1个，赠品价格不高于购买比萨原价。武汉属堂食自取外送版适用市场，可在官方线上渠道、门店或电话订餐参与。",
+        "conditions": "活动期2026-12-04至2026-12-20，每日10:00-22:00（部分门店营业至24:00）；买一订单须于2026-12-20 22:00前完成下单、付款及取餐/收货；不与其他优惠同享；赠品可选当单直接赠送或领取比萨免费赠券，二选一；赠券兑换有效期至2027-01-03 21:59（营业至24:00门店至23:59），仅限赠券门店所在城市使用；产品供应以餐厅实际为准。",
+        "sourceUrl": "https://www.sohu.com/a/1110451052_121123870?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334&spm=smpc.channel_248.block3_308_NDdFbm_1_fd.3.1796381245814eJ978tA_324",
+        "certain": true,
+        "venue": "达美乐武汉市场各门店（堂食自取外送版适用）",
+        "claim": "通过达美乐官方线上渠道（官网、官方微信公众号及小程序、官方APP）、门店或电话订餐下单参与",
+        "validity": {
+          "starts": "2026-12-04",
+          "ends": "2026-12-20",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      },
+      {
+        "brand": "武汉煨汤节",
+        "category": "dining",
+        "headline": "淘宝闪购会场红包",
+        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
+        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
+        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
+        "certain": true,
+        "venue": "武汉煨汤节参加餐厅",
+        "claim": "淘宝闪购 → 武汉煨汤节会场",
+        "validity": {
+          "starts": "2026-11-18",
+          "ends": "2027-02-21",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "publishedAt": "2026-12-05T03:41:50.896Z",
+    "aiUpdates": [
+      {
+        "product": "Claude Code",
+        "title": "Claude Code v2.1.337",
+        "summary": "Added `overflowY=\"scroll\"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown",
+        "releasedAt": "2026-12-04T19:25:32Z",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
+      },
+      {
+        "product": "OpenAI Codex",
+        "title": "OpenAI Codex rust-v0.174.0",
+        "releasedAt": "2026-12-04T02:05:06Z",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+      }
+    ],
+    "screenUpdates": [],
+    "calendar": [],
+    "wuhan": {
+      "date": "2026-12-05",
+      "weather": {
+        "condition": "雷雨",
+        "low": 15,
+        "high": 24,
+        "rain": 96,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [
+        {
+          "title": "2号线中山公园A出入口临时封闭",
+          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口。",
+          "starts": "2026-11-10",
+          "ends": "2026-12-10",
+          "place": "2号线中山公园站A出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "4/7号线武昌火车站A出入口临时封闭",
+          "detail": "4/7号线武昌火车站A出入口因施工临时封闭，进出站请留意现场指引。",
+          "starts": "2026-11-12",
+          "ends": "2026-12-10",
+          "place": "4/7号线武昌火车站A出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2号线中山公园站A出入口临时封闭",
+          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口进出站。",
+          "starts": "2026-11-10",
+          "ends": "2026-12-10",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2/7号线螃蟹岬D1出入口临时封闭",
+          "detail": "螃蟹岬站D1出入口临时封闭至12月16日，乘客请从其他出入口进出。",
+          "starts": "2026-11-18",
+          "ends": "2026-12-16",
+          "place": "2/7号线螃蟹岬站D1出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
+          "detail": "2/7号线螃蟹岬D1出入口因配合施工临时封闭，期间可选择车站其他出入口通行。",
+          "starts": "2026-11-18",
+          "ends": "2026-12-16",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        }
+      ],
+      "outings": [],
+      "notes": []
+    },
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "cutoffAt": "2026-12-03T21:38:13.905Z",
+    "calendar": [],
+    "stories": [
+      {
+        "category": "domestic",
+        "headline": "透过数据看我国特殊教育“成绩单” 各地积极探索多元化助残就业途径",
+        "summary": "12月3日是第35个国际残疾人日，记者从教育部获悉，近年来，我国特殊教育不断完善政策机制、强化资源保障、提升育人…",
+        "detail": "12月3日是第35个国际残疾人日，记者从教育部获悉，近年来，我国特殊教育不断完善政策机制、强化资源保障、提升育人…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIInyiERVKW7YtrRKWsFLT261203.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:22:38.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
+        "summary": "近年来，随着日本政府不断推进西南诸岛军事化，位于冲绳县的宫古岛也在持续扩充军备。",
+        "detail": "近年来，随着日本政府不断推进西南诸岛军事化，位于冲绳县的宫古岛也在持续扩充军备。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:47:46.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "微短剧专项治理为行业发展“划红线” 部署八个方面重点治理举措",
+        "summary": "近些年，微短剧正在加速走进大众生活，产业规模也快速壮大，一些争议和乱象也时有发生。",
+        "detail": "近些年，微短剧正在加速走进大众生活，产业规模也快速壮大，一些争议和乱象也时有发生。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTII24YbMzCIqS7qHTAaKbC261204.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:08:28.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "特朗普否认考虑撤换美防长赫格塞思",
+        "summary": "当地时间12月3日，美国总统特朗普在社交媒体“真实社交”上发文，否认《华盛顿邮报》关于他正考虑撤换国防部长赫格塞…",
+        "detail": "当地时间12月3日，美国总统特朗普在社交媒体“真实社交”上发文，否认《华盛顿邮报》关于他正考虑撤换国防部长赫格塞…",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-04/10742401.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:33:03.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "外交部：日方应立即停止一切侵权挑衅举动",
+        "summary": "外交部发言人毛宁3日在例行记者会上答问时表示，针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉，日方对此是…",
+        "detail": "外交部发言人毛宁3日在例行记者会上答问时表示，针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉，日方对此是…",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:47:36.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "中老铁路开通运营五周年 “物畅其流、人畅其行”谱新篇",
+        "summary": "12月3日，中老铁路迎来开通运营5周年。",
+        "detail": "12月3日，中老铁路迎来开通运营5周年。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIyW88euNpjI5M5oFBlcfc261203.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:22:03.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "叙利亚证实海军司令在沙特执行联合训练项目时身亡",
+        "summary": "叙利亚过渡政府国防部长穆尔哈夫·阿布·卡斯拉3日发表声明说，包括海军司令穆罕默德·苏欧德在内的4名叙利亚军官当天…",
+        "detail": "叙利亚过渡政府国防部长穆尔哈夫·阿布·卡斯拉3日发表声明说，包括海军司令穆罕默德·苏欧德在内的4名叙利亚军官当天…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTI2RnnlU0wNOvTunmJ8dmf261204.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T20:25:06.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "俄副外长：西方对抗路线危及欧安组织前景",
+        "summary": "俄罗斯外交部副部长格鲁什科当地时间3日接受采访时表示，欧洲安全与合作组织（欧安组织）正在失去其存在意义，若西方不…",
+        "detail": "俄罗斯外交部副部长格鲁什科当地时间3日接受采访时表示，欧洲安全与合作组织（欧安组织）正在失去其存在意义，若西方不…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIhbXbPYnsMZDnd7sY6L8A261204.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T19:33:14.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "面向未来 基础教育如何办强办优？发展蓝图已绘就",
+        "summary": "12月2日，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》，立足2035年建成教育强国…",
+        "detail": "12月2日，中共中央办公厅、国务院办公厅发布《关于深入推进基础教育高质量发展的意见》，立足2035年建成教育强国…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIjHoA5BJb9AydT669YJZz261203.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:20:34.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "我国科研团队攻关新一代煤电清洁关键技术",
+        "summary": "记者3日从合肥综合性国家科学中心能源研究院获悉，由能源研究院牵头，联合安徽省能源集团、华中科技大学等单位共同攻关…",
+        "detail": "记者3日从合肥综合性国家科学中心能源研究院获悉，由能源研究院牵头，联合安徽省能源集团、华中科技大学等单位共同攻关…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIlMh7pSS4idngVPfcNhIt261204.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:17:24.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "古特雷斯呼吁停止袭击商业船舶 确保国际航运通道安全",
+        "summary": "当地时间12月3日，联合国秘书长古特雷斯在安理会举行的海上安全问题公开辩论会上表示，当前全球多条重要航道面临冲突…",
+        "detail": "当地时间12月3日，联合国秘书长古特雷斯在安理会举行的海上安全问题公开辩论会上表示，当前全球多条重要航道面临冲突…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTIr8jWnBE8QyHLsGvvlb38261204.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T18:45:49.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "俄外交部就网络流传的通话记录召见英法两国大使",
+        "summary": "当地时间12月3日，俄罗斯外交部发言人扎哈罗娃表示，俄外交部已就英国首相伯纳姆和法国总统马克龙日前通话内容召见了…",
+        "detail": "当地时间12月3日，俄罗斯外交部发言人扎哈罗娃表示，俄外交部已就英国首相伯纳姆和法国总统马克龙日前通话内容召见了…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/04/ARTImXlBJg43Kv4ZBkoJM6dO261204.shtml",
+        "top": false,
+        "reportedAt": "2026-12-03T16:30:47.000Z"
+      }
+    ],
+    "publishedAt": "2026-12-03T21:38:29.341Z",
     "fuel": {
       "effective": "2026-11-27",
       "regular": 8.03,
@@ -1398,302 +1671,6 @@
         "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt c",
         "releasedAt": "2026-12-03T18:00:00.000Z",
         "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-      }
-    ],
-    "screenUpdates": []
-  },
-  {
-    "date": "2026-12-03",
-    "cutoffAt": "2026-12-02T17:38:42.470Z",
-    "calendar": [],
-    "stories": [
-      {
-        "category": "world",
-        "headline": "李强厦门会见世行、IMF、WTO负责人",
-        "summary": "李强12月2日在厦门会见三家国际经济组织负责人，重申扩大内需、维护多边贸易并推进IMF份额改革。",
-        "detail": "李强表示将保持宏观政策力度、加强逆周期调节，并支持IMF上海中心提升研究能力；各组织称中国为世界经济增长提供稳定性。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/politics/leaders/20261202/b474561d8d7a4262b1d08c7bf139dc0a/c.html",
-        "top": true,
-        "occurredAt": "2026-12-02T18:35:28+08:00"
-      },
-      {
-        "category": "domestic",
-        "headline": "快舟十一号成功发射迪迩六号、迪迩十一号组合体",
-        "summary": "12月2日19时56分，快舟十一号遥十在酒泉成功发射迪迩六号、迪迩十一号空间试验器组合体并送入预定轨道。",
-        "detail": "任务由商业航天公司紫微科技实施，组合体顺利入轨，发射取得圆满成功。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-02/10741680.shtml",
-        "top": false,
-        "occurredAt": "2026-12-02T19:56:00+08:00",
-        "reportedAt": "2026-12-02T13:44:55.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "国际随笔丨中国味何以征服世界胃",
-        "summary": "12月1日，中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表…",
-        "detail": "12月1日，中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”列入联合国教科文组织人类非物质文化遗产代表…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTIBARkWkD02CICgNSZGClC261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:11:51.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "开通五周年！中老铁路跑出互利共赢“加速度”",
-        "summary": "2026年12月2日，中老铁路迎来开通运营五周年。",
-        "detail": "2026年12月2日，中老铁路迎来开通运营五周年。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTIMftsiu0ORFKgeUJ2w9cY261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:26:29.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "沙特主导的多国联军称数小时内拦截并摧毁多架无人机",
-        "summary": "当地时间12月2日中午至下午，沙特阿拉伯主导的多国联军发言人图尔基·马利基接连发布三份通报称，防空部队共拦截并摧…",
-        "detail": "当地时间12月2日中午至下午，沙特阿拉伯主导的多国联军发言人图尔基·马利基接连发布三份通报称，防空部队共拦截并摧…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTIZe5pxAYsclsg2IoeHuI2261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:28:09.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "土耳其出土约1800年前女性全身雕像",
-        "summary": "土耳其文化和旅游部长穆罕默德·努里·埃尔索伊1日宣布，考古人员在该国南部安塔利亚省佩尔格古城遗址发掘出一尊距今约…",
-        "detail": "土耳其文化和旅游部长穆罕默德·努里·埃尔索伊1日宣布，考古人员在该国南部安塔利亚省佩尔格古城遗址发掘出一尊距今约…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTI6XT9b7smjKCBwx8gZuis261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:19:53.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "中老铁路开通运营五周年 “黄金大通道”效应持续显现",
-        "summary": "12月2日，中老铁路迎来开通运营五周年。",
-        "detail": "12月2日，中老铁路迎来开通运营五周年。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTIczKFNPWRX5VaKcQCXnmV261202.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:17:05.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "我国部分地区出现雨雪天气 多部门积极应对保通保畅",
-        "summary": "这两天，新疆、内蒙古、黑龙江等地部分地区有中到大雪或雨夹雪。",
-        "detail": "这两天，新疆、内蒙古、黑龙江等地部分地区有中到大雪或雨夹雪。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTIHnTd4FMID9uwXd1ErYqi261202.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:15:52.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "因党内分歧及服役立法谈判僵局 以正直党组阁仍受阻",
-        "summary": "总台记者当地时间12月2日获悉，受命组建新政府的以色列正直党领导人埃森科特计划在12月6日组阁授权到期前推动少数…",
-        "detail": "总台记者当地时间12月2日获悉，受命组建新政府的以色列正直党领导人埃森科特计划在12月6日组阁授权到期前推动少数…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTIOhxmB1AhIzugvr7GQWma261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:18:25.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "印度贾坎德邦发生交通事故 致11人死亡",
-        "summary": "总台记者当地时间12月2日获悉，印度警方称，当天，印度东部贾坎德邦古姆拉地区发生一起严重交通事故，一辆满载水泥的…",
-        "detail": "总台记者当地时间12月2日获悉，印度警方称，当天，印度东部贾坎德邦古姆拉地区发生一起严重交通事故，一辆满载水泥的…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTI3ZIkWGvn3PjbfCi9K0M5261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:16:45.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "事关基础教育，中办、国办发文！",
-        "summary": "12月2日，中共中央办公厅、国务院办公厅对外发布《关于深入推进基础教育高质量发展的意见》。",
-        "detail": "12月2日，中共中央办公厅、国务院办公厅对外发布《关于深入推进基础教育高质量发展的意见》。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTIvCGUm6A4VZXRcYBQ1Rb1261203.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:13:38.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "高薪面试是骗局！骗子被抓时正在厕所数钱",
-        "summary": "近日，广西南宁市民王先生网上求职期间，收到一则高薪岗位面试通知。",
-        "detail": "近日，广西南宁市民王先生网上求职期间，收到一则高薪岗位面试通知。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/03/ARTInyCBTzRWc1RwzyokO5II261202.shtml",
-        "top": false,
-        "reportedAt": "2026-12-02T16:07:45.000Z"
-      }
-    ],
-    "publishedAt": "2026-12-02T17:39:00.972Z",
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    },
-    "douyin": {
-      "updatedAt": "2026-12-02T17:20:12.853Z",
-      "topics": [
-        {
-          "title": "东部战区就东海战备巡航发声",
-          "url": "https://www.douyin.com/video/7714676923355467046"
-        },
-        {
-          "title": "王楚钦2:1费利克斯勒布伦",
-          "url": "https://www.douyin.com/video/7714664528968944959"
-        },
-        {
-          "title": "中国首次迈入极高人类发展水平",
-          "url": "https://www.douyin.com/video/7714586429245934882"
-        },
-        {
-          "title": "湖南省委原书记沈晓明被查",
-          "url": "https://www.douyin.com/video/7714675126947564842"
-        },
-        {
-          "title": "秋冬高级感出片穿搭",
-          "url": "https://www.douyin.com/video/7714246123200201051"
-        }
-      ]
-    },
-    "wuhan": {
-      "date": "2026-12-03",
-      "weather": {
-        "condition": "有雾",
-        "low": 12,
-        "high": 21,
-        "rain": 0,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "2号线中山公园A出入口临时封闭",
-          "detail": "因配合施工建设临时封闭，乘客需改走其他出入口进出站。",
-          "starts": "2026-11-10",
-          "ends": "2026-12-10",
-          "place": "2号线中山公园站A出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "4/7号线武昌火车站A出入口临时封闭",
-          "detail": "配合施工临时封闭，进出武昌火车站地铁站请留意指引。",
-          "starts": "2026-11-12",
-          "ends": "2026-12-10",
-          "place": "4/7号线武昌火车站A出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2号线中山公园站A出入口临时封闭",
-          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口进出站。",
-          "starts": "2026-11-10",
-          "ends": "2026-12-10",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2/7号线螃蟹岬D1出入口临时封闭",
-          "detail": "施工期间D1出入口关闭，可改由其他出入口通行。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "place": "2/7号线螃蟹岬站D1出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
-          "detail": "2/7号线螃蟹岬D1出入口因配合施工临时封闭，期间可选择车站其他出入口通行。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        }
-      ],
-      "outings": [],
-      "notes": []
-    },
-    "indices": [
-      {
-        "name": "上证指数",
-        "value": "3667.76",
-        "change": "+0.40%",
-        "date": "2026-12-02",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "value": "11062.43",
-        "change": "+0.55%",
-        "date": "2026-12-02",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "value": "2484.30",
-        "change": "+0.62%",
-        "date": "2026-12-02",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "marketRecap": {
-      "date": "2026-12-01",
-      "text": "12月1日A股全天低开低走，石油天然气、房地产、基本金属等板块逆势上涨，半导体、通信设备、文化传媒等板块领跌，全市超3900只个股下跌。",
-      "sourceUrl": "https://stcn.com/article/detail/4361731.html"
-    },
-    "offers": [
-      {
-        "brand": "武汉煨汤节",
-        "category": "dining",
-        "headline": "淘宝闪购会场红包",
-        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
-        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
-        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
-        "certain": true,
-        "venue": "武汉煨汤节参加餐厅",
-        "claim": "淘宝闪购 → 武汉煨汤节会场",
-        "validity": {
-          "starts": "2026-11-18",
-          "ends": "2027-02-21",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ],
-    "aiUpdates": [
-      {
-        "product": "ComfyUI",
-        "title": "ComfyUI v0.47.0",
-        "summary": "Support SPZ v4 in File3DToSplat by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/17852",
-        "releasedAt": "2026-12-02T04:46:26Z",
-        "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0"
-      },
-      {
-        "product": "OpenAI Codex",
-        "title": "OpenAI Codex rust-v0.173.0",
-        "releasedAt": "2026-12-02T02:16:28Z",
-        "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0"
-      },
-      {
-        "product": "Claude Code",
-        "title": "Claude Code v2.1.334",
-        "summary": "Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)",
-        "releasedAt": "2026-12-01T22:12:28Z",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
       }
     ],
     "screenUpdates": []
