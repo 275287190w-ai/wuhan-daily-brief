@@ -2,6 +2,9 @@
   {
     "date": "2026-12-07",
     "cutoffAt": "2026-12-07T03:38:21.470Z",
+    "calendar": [
+      "大雪"
+    ],
     "stories": [
       {
         "category": "markets",
@@ -124,6 +127,7 @@
         "reportedAt": "2026-12-07T03:03:13.000Z"
       }
     ],
+    "publishedAt": "2026-12-07T03:38:30.135Z",
     "storyThreads": [
       {
         "id": "https://36kr.com/p/4101518177617152",
@@ -1244,6 +1248,71 @@
         ]
       }
     ],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
+    "wuhan": {
+      "date": "2026-12-07",
+      "weather": {
+        "condition": "阵雨",
+        "low": 5,
+        "high": 10,
+        "rain": 100,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [
+        {
+          "title": "2号线中山公园A出入口临时封闭",
+          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口。",
+          "starts": "2026-11-10",
+          "ends": "2026-12-10",
+          "place": "2号线中山公园站A出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "4/7号线武昌火车站A出入口临时封闭",
+          "detail": "4/7号线武昌火车站A出入口因施工临时封闭，进出站请留意现场指引。",
+          "starts": "2026-11-12",
+          "ends": "2026-12-10",
+          "place": "4/7号线武昌火车站A出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2号线中山公园站A出入口临时封闭",
+          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口进出站。",
+          "starts": "2026-11-10",
+          "ends": "2026-12-10",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2/7号线螃蟹岬D1出入口临时封闭",
+          "detail": "螃蟹岬站D1出入口临时封闭至12月16日，乘客请从其他出入口进出。",
+          "starts": "2026-11-18",
+          "ends": "2026-12-16",
+          "place": "2/7号线螃蟹岬站D1出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
+          "detail": "2/7号线螃蟹岬D1出入口因配合施工临时封闭，期间可选择车站其他出入口通行。",
+          "starts": "2026-11-18",
+          "ends": "2026-12-16",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        }
+      ],
+      "outings": [],
+      "notes": []
+    },
     "indices": [
       {
         "name": "上证指数",
@@ -1317,77 +1386,8 @@
         }
       }
     ],
-    "publishedAt": "2026-12-07T03:38:30.135Z",
     "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [
-      "大雪"
-    ],
-    "wuhan": {
-      "date": "2026-12-07",
-      "weather": {
-        "condition": "阵雨",
-        "low": 5,
-        "high": 10,
-        "rain": 100,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "2号线中山公园A出入口临时封闭",
-          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口。",
-          "starts": "2026-11-10",
-          "ends": "2026-12-10",
-          "place": "2号线中山公园站A出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "4/7号线武昌火车站A出入口临时封闭",
-          "detail": "4/7号线武昌火车站A出入口因施工临时封闭，进出站请留意现场指引。",
-          "starts": "2026-11-12",
-          "ends": "2026-12-10",
-          "place": "4/7号线武昌火车站A出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2号线中山公园站A出入口临时封闭",
-          "detail": "因配合施工建设，2号线中山公园A出入口临时封闭，乘客需改走其他出入口进出站。",
-          "starts": "2026-11-10",
-          "ends": "2026-12-10",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2/7号线螃蟹岬D1出入口临时封闭",
-          "detail": "螃蟹岬站D1出入口临时封闭至12月16日，乘客请从其他出入口进出。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "place": "2/7号线螃蟹岬站D1出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
-          "detail": "2/7号线螃蟹岬D1出入口因配合施工临时封闭，期间可选择车站其他出入口通行。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        }
-      ],
-      "outings": [],
-      "notes": []
-    },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "screenUpdates": []
   },
   {
     "date": "2026-12-06",
