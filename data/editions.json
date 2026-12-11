@@ -2,6 +2,7 @@
   {
     "date": "2026-12-11",
     "cutoffAt": "2026-12-11T11:38:12.891Z",
+    "calendar": [],
     "stories": [
       {
         "category": "markets",
@@ -124,6 +125,7 @@
         "reportedAt": "2026-12-10T23:46:02.000Z"
       }
     ],
+    "publishedAt": "2026-12-11T11:38:19.641Z",
     "storyThreads": [
       {
         "id": "https://36kr.com/p/4107692658755075",
@@ -1232,26 +1234,65 @@
         ]
       }
     ],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
+    "wuhan": {
+      "date": "2026-12-11",
+      "weather": {
+        "condition": "阴",
+        "low": 6,
+        "high": 11,
+        "rain": 16,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [
+        {
+          "title": "2/7号线螃蟹岬D1出入口临时封闭",
+          "detail": "螃蟹岬站D1出入口临时封闭至12月16日，乘客请从其他出入口进出。",
+          "starts": "2026-11-18",
+          "ends": "2026-12-16",
+          "place": "2/7号线螃蟹岬站D1出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        },
+        {
+          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
+          "detail": "2/7号线螃蟹岬D1出入口因配合施工临时封闭，期间可选择车站其他出入口通行。",
+          "starts": "2026-11-18",
+          "ends": "2026-12-16",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
+        }
+      ],
+      "outings": [],
+      "notes": []
+    },
     "indices": [
       {
         "name": "上证指数",
-        "date": "2026-12-11",
         "value": "3629.10",
         "change": "-0.65%",
+        "date": "2026-12-11",
         "sourceUrl": "https://gu.qq.com/sh000001/zs"
       },
       {
         "name": "深证成指",
-        "date": "2026-12-11",
         "value": "10684.36",
         "change": "-1.03%",
+        "date": "2026-12-11",
         "sourceUrl": "https://gu.qq.com/sz399001/zs"
       },
       {
         "name": "创业板指",
-        "date": "2026-12-11",
         "value": "2316.96",
         "change": "-0.96%",
+        "date": "2026-12-11",
         "sourceUrl": "https://gu.qq.com/sz399006/zs"
       }
     ],
@@ -1305,7 +1346,6 @@
         }
       }
     ],
-    "publishedAt": "2026-12-11T11:38:19.641Z",
     "aiUpdates": [
       {
         "product": "OpenAI Codex",
@@ -1321,47 +1361,7 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
       }
     ],
-    "screenUpdates": [],
-    "calendar": [],
-    "wuhan": {
-      "date": "2026-12-11",
-      "weather": {
-        "condition": "阴",
-        "low": 6,
-        "high": 11,
-        "rain": 16,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "2/7号线螃蟹岬D1出入口临时封闭",
-          "detail": "螃蟹岬站D1出入口临时封闭至12月16日，乘客请从其他出入口进出。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "place": "2/7号线螃蟹岬站D1出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
-          "detail": "2/7号线螃蟹岬D1出入口因配合施工临时封闭，期间可选择车站其他出入口通行。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        }
-      ],
-      "outings": [],
-      "notes": []
-    },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "screenUpdates": []
   },
   {
     "date": "2026-12-10",
