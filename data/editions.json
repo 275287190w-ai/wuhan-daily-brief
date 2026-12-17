@@ -1,62 +1,262 @@
 [
   {
-    "date": "2026-12-16",
-    "cutoffAt": "2026-12-15T16:24:02.185Z",
-    "calendar": [],
+    "date": "2026-12-17",
+    "cutoffAt": "2026-12-17T02:34:54.878Z",
     "stories": [
       {
-        "category": "domestic",
-        "headline": "国家统计局：发展新质生产力成为投资重点",
-        "summary": "今年前11个月，我国加快建设现代化产业体系，发展新质生产力成为投资重点。",
-        "detail": "今年前11个月，我国加快建设现代化产业体系，发展新质生产力成为投资重点。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/16/ARTIvAwCaO6j6Lzl4K48S5Vj261215.shtml",
+        "category": "markets",
+        "headline": "π1发布，机器人操作能力远超GPT，电商打包能连干5小时",
+        "summary": "12月16日晚，美国机器人模型企业Physical Intelligence（简称PI）正式发布了新一代机器人基…",
+        "detail": "12月16日晚，美国机器人模型企业Physical Intelligence（简称PI）正式发布了新一代机器人基…",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4115690678503172",
         "top": false,
-        "reportedAt": "2026-12-15T16:18:11.000Z"
+        "reportedAt": "2026-12-17T02:32:49.000Z"
       },
       {
         "category": "domestic",
-        "headline": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
-        "summary": "上海市副市长卢山率上海市政府代表团15日搭机抵达台北，将出席16日举办的“2026上海台北城市论坛”。",
-        "detail": "上海市副市长卢山率上海市政府代表团15日搭机抵达台北，将出席16日举办的“2026上海台北城市论坛”。",
+        "headline": "海南自贸港封关一周年 三项核心政策推动产业消费双升温",
+        "summary": "海南全岛封关运作迎来一周年，一系列自贸港核心政策从制度设计稳步转化为发展实效。",
+        "detail": "海南全岛封关运作迎来一周年，一系列自贸港核心政策从制度设计稳步转化为发展实效。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIRJANOESq3fKEy32w6aKo261217.shtml",
+        "top": false,
+        "reportedAt": "2026-12-17T02:18:10.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "最新天文研究：天基观测地球建模或助探寻类地宜居行星",
+        "summary": "如何在太阳系外寻找类地的宜居行星，长期以来一直广受关注。",
+        "detail": "如何在太阳系外寻找类地的宜居行星，长期以来一直广受关注。",
         "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
+        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml",
         "top": false,
-        "reportedAt": "2026-12-15T16:04:50.000Z"
+        "reportedAt": "2026-12-17T02:18:08.000Z"
       },
       {
-        "category": "domestic",
-        "headline": "高举开放合作旗帜，扩大高水平自主开放",
-        "summary": "新华社评论员：——论学习贯彻中央经济工作会议精神-。",
-        "detail": "新华社评论员：——论学习贯彻中央经济工作会议精神-。",
+        "category": "entertainment",
+        "headline": "问界以智慧科技点亮第三届华语音乐文学盛典",
+        "summary": "12月16日，第三届华语音乐文学盛典暨问界2026华语音乐文学之夜在重庆盛大启幕。",
+        "detail": "12月16日，第三届华语音乐文学盛典暨问界2026华语音乐文学之夜在重庆盛大启幕。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750133.shtml",
+        "top": false,
+        "reportedAt": "2026-12-17T02:26:57.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "中国裁军大使：全面平衡加强《禁止生物武器公约》",
+        "summary": "中国裁军大使：应坚持多边主义理念 全面平衡加强《禁止生物武器公约》-。",
+        "detail": "中国裁军大使：应坚持多边主义理念 全面平衡加强《禁止生物武器公约》-。",
         "source": "新华网",
-        "sourceUrl": "https://www.news.cn/politics/20261216/95f9d64254f34d7ca479a6f88ac6fdd2/c.html",
+        "sourceUrl": "https://www.news.cn/world/20261217/3b68261d8716419e8938c0951372f59a/c.html",
         "top": false,
-        "reportedAt": "2026-12-15T16:16:49.000Z"
+        "reportedAt": "2026-12-16T23:14:23.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "\"十五五\"高铁建设,重在联网补网强链",
+        "summary": "9月28日，京港高铁雄安至商丘段（以下简称“雄商高铁”）、西渝高铁西安至安康段（以下简称“西康高铁”）、哈尔滨至…",
+        "detail": "9月28日，京港高铁雄安至商丘段（以下简称“雄商高铁”）、西渝高铁西安至安康段（以下简称“西康高铁”）、哈尔滨至…",
+        "source": "人民网",
+        "sourceUrl": "https://finance.people.com.cn/n1/2026/1217/c1004-40852777.html",
+        "top": false,
+        "reportedAt": "2026-12-16T22:19:00.000Z"
       },
       {
         "category": "domestic",
-        "headline": "新华时评：宏观政策有为，治理效能向优",
-        "summary": "新华时评丨宏观政策有为，治理效能向优-。",
-        "detail": "新华时评丨宏观政策有为，治理效能向优-。",
+        "headline": "国际社会高度评价习近平主席重要讲话",
+        "summary": "锚定共享富足愿景 引领全球能源合作——国际社会高度评价习近平主席在二十国集团领导人峰会上关于“能源富足”议题的重…",
+        "detail": "锚定共享富足愿景 引领全球能源合作——国际社会高度评价习近平主席在二十国集团领导人峰会上关于“能源富足”议题的重…",
         "source": "新华网",
-        "sourceUrl": "https://www.news.cn/politics/20261216/8b842c6505a041038392ab2eec5d44fd/c.html",
+        "sourceUrl": "https://www.news.cn/politics/leaders/20261217/ae7fc600a49147aab0f2173e0275182c/c.html",
         "top": false,
-        "reportedAt": "2026-12-15T16:00:06.000Z"
+        "reportedAt": "2026-12-16T16:55:01.000Z"
       },
       {
-        "category": "domestic",
-        "headline": "国防部：强大的祖国和人民军队才是台湾最坚实靠山",
-        "summary": "国防部新闻发言人表示，强大的祖国和人民军队才是台湾最坚实的靠山。",
-        "detail": "国防部新闻发言人表示，强大的祖国和人民军队才是台湾最坚实的靠山。",
+        "category": "entertainment",
+        "headline": "四时入碗，中餐里中国人的“时间哲学”",
+        "summary": "“不时不食、顺时取鲜”“春尝芽、夏食瓜、秋取实、冬蓄藏”，中国人的碗里装着“时令”，既是对一方物产的敬畏，也是对…",
+        "detail": "“不时不食、顺时取鲜”“春尝芽、夏食瓜、秋取实、冬蓄藏”，中国人的碗里装着“时令”，既是对一方物产的敬畏，也是对…",
         "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/16/ARTIy5McVNQ23OCDriYPXNcY261215.shtml",
+        "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIX47T5hQrRNh8p33Uodbg261217.shtml",
         "top": false,
-        "reportedAt": "2026-12-15T16:10:32.000Z"
+        "reportedAt": "2026-12-16T18:18:31.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "全国耕地灌溉面积已超十一亿亩",
+        "summary": "本报北京12月16日电（记者王浩）记者从水利部获悉：2026年，水利部结合国家水网建设，科学布局农田灌溉发展，持…",
+        "detail": "本报北京12月16日电（记者王浩）记者从水利部获悉：2026年，水利部结合国家水网建设，科学布局农田灌溉发展，持…",
+        "source": "人民网",
+        "sourceUrl": "https://finance.people.com.cn/n1/2026/1217/c1004-40852794.html",
+        "top": false,
+        "reportedAt": "2026-12-16T22:21:00.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "多拉尔宣言(摘译)",
+        "summary": "我们，相聚在佛罗里达州迈阿密的二十国集团领导人，在美国独立250周年之际，出席由唐纳德·特朗普总统主持的历史性峰…",
+        "detail": "我们，相聚在佛罗里达州迈阿密的二十国集团领导人，在美国独立250周年之际，出席由唐纳德·特朗普总统主持的历史性峰…",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1217/c1002-40852771.html",
+        "top": false,
+        "reportedAt": "2026-12-16T22:18:00.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "好故事如何被出版、阅读和看见：番茄小说携手香港联合出版集团举办作家对谈",
+        "summary": "近日，番茄小说与香港联合出版集团在香港共同举办作家对谈，以“好故事如何被出版、阅读和看见”为主题，邀约作家蔡崇达…",
+        "detail": "近日，番茄小说与香港联合出版集团在香港共同举办作家对谈，以“好故事如何被出版、阅读和看见”为主题，邀约作家蔡崇达…",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750137.shtml",
+        "top": false,
+        "reportedAt": "2026-12-17T02:26:15.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "最高人民法院发布依法惩处洗钱犯罪典型案例",
+        "summary": "近年来，随着我国犯罪形势的结构发生变化，洗钱犯罪与相关犯罪交织共生，手段不断翻新、升级，模式快速迭代，呈团伙化、…",
+        "detail": "近年来，随着我国犯罪形势的结构发生变化，洗钱犯罪与相关犯罪交织共生，手段不断翻新、升级，模式快速迭代，呈团伙化、…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIoVBL1KEty1lJk0ZjOdIg261217.shtml",
+        "top": false,
+        "reportedAt": "2026-12-17T02:14:55.000Z"
       }
     ],
-    "publishedAt": "2026-12-15T16:24:07.648Z",
     "storyThreads": [
+      {
+        "id": "https://36kr.com/p/4115690678503172",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/p/4115690678503172",
+            "date": "2026-12-17",
+            "title": "π1发布，机器人操作能力远超GPT，电商打包能连干5小时",
+            "summary": "12月16日晚，美国机器人模型企业Physical Intelligence（简称PI）正式发布了新一代机器人基…"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/17/ARTIRJANOESq3fKEy32w6aKo261217.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIRJANOESq3fKEy32w6aKo261217.shtml",
+            "date": "2026-12-17",
+            "title": "海南自贸港封关一周年 三项核心政策推动产业消费双升温",
+            "summary": "海南全岛封关运作迎来一周年，一系列自贸港核心政策从制度设计稳步转化为发展实效。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml",
+            "date": "2026-12-17",
+            "title": "最新天文研究：天基观测地球建模或助探寻类地宜居行星",
+            "summary": "如何在太阳系外寻找类地的宜居行星，长期以来一直广受关注。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/cul/2026/12-17/10750133.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750133.shtml",
+            "date": "2026-12-17",
+            "title": "问界以智慧科技点亮第三届华语音乐文学盛典",
+            "summary": "12月16日，第三届华语音乐文学盛典暨问界2026华语音乐文学之夜在重庆盛大启幕。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/world/20261217/3b68261d8716419e8938c0951372f59a/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/world/20261217/3b68261d8716419e8938c0951372f59a/c.html",
+            "date": "2026-12-17",
+            "title": "中国裁军大使：全面平衡加强《禁止生物武器公约》",
+            "summary": "中国裁军大使：应坚持多边主义理念 全面平衡加强《禁止生物武器公约》-。"
+          }
+        ]
+      },
+      {
+        "id": "https://finance.people.com.cn/n1/2026/1217/c1004-40852777.html",
+        "updates": [
+          {
+            "sourceUrl": "https://finance.people.com.cn/n1/2026/1217/c1004-40852777.html",
+            "date": "2026-12-17",
+            "title": "\"十五五\"高铁建设,重在联网补网强链",
+            "summary": "9月28日，京港高铁雄安至商丘段（以下简称“雄商高铁”）、西渝高铁西安至安康段（以下简称“西康高铁”）、哈尔滨至…"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/politics/leaders/20261217/ae7fc600a49147aab0f2173e0275182c/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/politics/leaders/20261217/ae7fc600a49147aab0f2173e0275182c/c.html",
+            "date": "2026-12-17",
+            "title": "国际社会高度评价习近平主席重要讲话",
+            "summary": "锚定共享富足愿景 引领全球能源合作——国际社会高度评价习近平主席在二十国集团领导人峰会上关于“能源富足”议题的重…"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/17/ARTIX47T5hQrRNh8p33Uodbg261217.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIX47T5hQrRNh8p33Uodbg261217.shtml",
+            "date": "2026-12-17",
+            "title": "四时入碗，中餐里中国人的“时间哲学”",
+            "summary": "“不时不食、顺时取鲜”“春尝芽、夏食瓜、秋取实、冬蓄藏”，中国人的碗里装着“时令”，既是对一方物产的敬畏，也是对…"
+          }
+        ]
+      },
+      {
+        "id": "https://finance.people.com.cn/n1/2026/1217/c1004-40852794.html",
+        "updates": [
+          {
+            "sourceUrl": "https://finance.people.com.cn/n1/2026/1217/c1004-40852794.html",
+            "date": "2026-12-17",
+            "title": "全国耕地灌溉面积已超十一亿亩",
+            "summary": "本报北京12月16日电（记者王浩）记者从水利部获悉：2026年，水利部结合国家水网建设，科学布局农田灌溉发展，持…"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1217/c1002-40852771.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1217/c1002-40852771.html",
+            "date": "2026-12-17",
+            "title": "多拉尔宣言(摘译)",
+            "summary": "我们，相聚在佛罗里达州迈阿密的二十国集团领导人，在美国独立250周年之际，出席由唐纳德·特朗普总统主持的历史性峰…"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/cul/2026/12-17/10750137.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750137.shtml",
+            "date": "2026-12-17",
+            "title": "好故事如何被出版、阅读和看见：番茄小说携手香港联合出版集团举办作家对谈",
+            "summary": "近日，番茄小说与香港联合出版集团在香港共同举办作家对谈，以“好故事如何被出版、阅读和看见”为主题，邀约作家蔡崇达…"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/17/ARTIoVBL1KEty1lJk0ZjOdIg261217.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIoVBL1KEty1lJk0ZjOdIg261217.shtml",
+            "date": "2026-12-17",
+            "title": "最高人民法院发布依法惩处洗钱犯罪典型案例",
+            "summary": "近年来，随着我国犯罪形势的结构发生变化，洗钱犯罪与相关犯罪交织共生，手段不断翻新、升级，模式快速迭代，呈团伙化、…"
+          }
+        ]
+      },
       {
         "id": "https://news.cctv.com/2026/12/16/ARTIvAwCaO6j6Lzl4K48S5Vj261215.shtml",
         "updates": [
@@ -1024,140 +1224,178 @@
             "summary": "这五年，总有一些角色让人难忘，总有一些诗句走进心间，总有一些旋律被反复哼唱……一部部立足时代、倾注匠心的精品佳作…"
           }
         ]
-      },
-      {
-        "id": "https://www.news.cn/politics/20261208/376728d8613847b39d37f4f18736191f/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/politics/20261208/376728d8613847b39d37f4f18736191f/c.html",
-            "date": "2026-12-08",
-            "title": "解锁雨林黎村的振兴密码",
-            "summary": "美丽中国行·探访海南热带雨林国家公园｜-。"
-          }
-        ]
-      },
-      {
-        "id": "https://36kr.com/p/4101518177617152",
-        "updates": [
-          {
-            "sourceUrl": "https://36kr.com/p/4101518177617152",
-            "date": "2026-12-07",
-            "title": "90岁狼王，败光200多亿刀",
-            "summary": "11月底，彭博亿万富翁指数跳出了一个让华尔街唏嘘的数字：90岁的“华尔街狼王”、“恶意收购之父”卡尔·伊坎，个人…"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/07/ARTIdCBatmoMDdCAQtE39w0w261207.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/07/ARTIdCBatmoMDdCAQtE39w0w261207.shtml",
-            "date": "2026-12-07",
-            "title": "江西萍乡一烟花爆竹厂发生爆炸 总台记者正赶赴现场",
-            "summary": "12月7日上午9时58分左右，江西萍乡芦溪县银河镇一烟花爆竹厂发生爆炸，目前伤亡情况不明，总台记者正赶赴现场。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/gj/2026/12-07/10744097.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-07/10744097.shtml",
-            "date": "2026-12-07",
-            "title": "“绝不能动摇！”日本多个地方议会要求坚持“无核三原则”",
-            "summary": "据日本《朝日新闻》7日报道，自高市早苗政府成立以来，日本多个地方议会接连通过意见书，要求政府坚持“无核三原则”。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/cul/2026/12-07/10744072.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-07/10744072.shtml",
-            "date": "2026-12-07",
-            "title": "新就业形态劳动者歌手大赛总决赛冠亚季军揭晓",
-            "summary": "为加强新就业形态劳动者思政引领、繁荣新大众文艺，为新就业形态劳动者搭建展示舞台、提供更多文化服务，首个面向新就业…"
-          }
-        ]
-      },
-      {
-        "id": "https://world.people.com.cn/n1/2026/1207/c1002-40847042.html",
-        "updates": [
-          {
-            "sourceUrl": "https://world.people.com.cn/n1/2026/1207/c1002-40847042.html",
-            "date": "2026-12-07",
-            "title": "纽约股市启动每日23小时交易",
-            "summary": "美国证券市场两大交易所当地时间6日开始新增隔夜交易时段交易，交易时段延长7个小时，即每个交易日可交易23个小时。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.news.cn/photo/20261207/f5363b9218ea4fc19543d0bd8aee0475/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/photo/20261207/f5363b9218ea4fc19543d0bd8aee0475/c.html",
-            "date": "2026-12-07",
-            "title": "第十六届中国国际航空航天博览会在广东珠海开幕",
-            "summary": "12月7日上午，第十六届中国国际航空航天博览会（中国航展）在广东珠海开幕。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.news.cn/tech/20261207/8b0bf54823344d81ad4ed6d79a2aa721/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/tech/20261207/8b0bf54823344d81ad4ed6d79a2aa721/c.html",
-            "date": "2026-12-07",
-            "title": "“小词元”丈量发展大空间",
-            "summary": "\"当前，多地词元工厂加快兴起，“上游造算力、中游转服务、下游做应用”的完整产业链加快形成，将算力租赁、模型供给、…"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/07/ARTInRDh1dqUK8IU2XrqvUvU261207.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/07/ARTInRDh1dqUK8IU2XrqvUvU261207.shtml",
-            "date": "2026-12-07",
-            "title": "万芾“花鸟世界”中的二十四节气：大雪",
-            "summary": "刺桐是泉州的象征，唐宋时期泉州广泛种植，历史上曾因此被称为“刺桐城”，成为海上丝绸之路起点（刺桐港）的文化标志。"
-          }
-        ]
-      },
-      {
-        "id": "https://finance.people.com.cn/n1/2026/1207/c1004-40846590.html",
-        "updates": [
-          {
-            "sourceUrl": "https://finance.people.com.cn/n1/2026/1207/c1004-40846590.html",
-            "date": "2026-12-07",
-            "title": "政策问答·回应关切|城市体检如何\"把脉问诊\"",
-            "summary": "前段时间，《城市体检管理暂行办法（征求意见稿）》完成公开征求意见。"
-          }
-        ]
-      },
-      {
-        "id": "https://world.people.com.cn/n1/2026/1207/c1002-40846586.html",
-        "updates": [
-          {
-            "sourceUrl": "https://world.people.com.cn/n1/2026/1207/c1002-40846586.html",
-            "date": "2026-12-07",
-            "title": "艾森科特宣布成功组建以色列政府并将提交议会批准",
-            "summary": "以色列总统发言人6日晚发布消息，获以总统授权组阁的正直党领导人艾森科特当晚正式通知以总统赫尔佐格，他已成功组建政…"
-          }
-        ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/cul/2026/12-07/10743952.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-07/10743952.shtml",
-            "date": "2026-12-07",
-            "title": "第八届海南岛国际电影节在三亚开幕",
-            "summary": "第八届海南岛国际电影节6日晚在三亚开幕，本届电影节的主题为“海生万象 影领未来”。"
-          }
-        ]
       }
     ],
+    "indices": [
+      {
+        "name": "上证指数",
+        "value": "3627.56",
+        "change": "-0.14%",
+        "date": "2026-12-15",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "value": "10771.87",
+        "change": "+0.21%",
+        "date": "2026-12-15",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "value": "2329.16",
+        "change": "+0.28%",
+        "date": "2026-12-15",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "offers": [
+      {
+        "brand": "达美乐",
+        "category": "dining",
+        "headline": "12月5日周六达美乐比萨买一送一（武汉门店）",
+        "summary": "原价购买任意甄选单享系列或经典风味系列比萨1个，可获赠任意甄选单享系列、经典风味系列或物超所值系列比萨1个，赠品价格不高于购买比萨原价。武汉属堂食自取外送版适用市场，可在官方线上渠道、门店或电话订餐参与。",
+        "conditions": "活动期2026-12-04至2026-12-20，每日10:00-22:00（部分门店营业至24:00）；买一订单须于2026-12-20 22:00前完成下单、付款及取餐/收货；不与其他优惠同享；赠品可选当单直接赠送或领取比萨免费赠券，二选一；赠券兑换有效期至2027-01-03 21:59（营业至24:00门店至23:59），仅限赠券门店所在城市使用；产品供应以餐厅实际为准。",
+        "sourceUrl": "https://www.sohu.com/a/1110451052_121123870?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334&spm=smpc.channel_248.block3_308_NDdFbm_1_fd.3.1796381245814eJ978tA_324",
+        "certain": true,
+        "venue": "达美乐武汉市场各门店（堂食自取外送版适用）",
+        "claim": "通过达美乐官方线上渠道（官网、官方微信公众号及小程序、官方APP）、门店或电话订餐下单参与",
+        "validity": {
+          "starts": "2026-12-04",
+          "ends": "2026-12-20",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      },
+      {
+        "brand": "武汉煨汤节",
+        "category": "dining",
+        "headline": "淘宝闪购会场红包",
+        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
+        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
+        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
+        "certain": true,
+        "venue": "武汉煨汤节参加餐厅",
+        "claim": "淘宝闪购 → 武汉煨汤节会场",
+        "validity": {
+          "starts": "2026-11-18",
+          "ends": "2027-02-21",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "publishedAt": "2026-12-17T02:35:00.909Z",
+    "aiUpdates": [
+      {
+        "product": "Claude Code",
+        "title": "Claude Code v2.1.351",
+        "releasedAt": "2026-12-16T23:15:14Z",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
+      },
+      {
+        "product": "OpenAI Codex",
+        "title": "OpenAI Codex rust-v0.178.0",
+        "summary": "New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose **Try in this thread** to switch without changing your saved default. (#67276, #67370, #67380)",
+        "releasedAt": "2026-12-15T22:13:51Z",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+      }
+    ],
+    "screenUpdates": [],
+    "calendar": [],
+    "wuhan": {
+      "date": "2026-12-17",
+      "weather": {
+        "condition": "有雾",
+        "low": -3,
+        "high": 1,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [],
+      "outings": [],
+      "notes": []
+    },
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    }
+  },
+  {
+    "date": "2026-12-16",
+    "cutoffAt": "2026-12-15T16:24:02.185Z",
+    "calendar": [],
+    "stories": [
+      {
+        "category": "domestic",
+        "headline": "国家统计局：发展新质生产力成为投资重点",
+        "summary": "今年前11个月，我国加快建设现代化产业体系，发展新质生产力成为投资重点。",
+        "detail": "今年前11个月，我国加快建设现代化产业体系，发展新质生产力成为投资重点。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/16/ARTIvAwCaO6j6Lzl4K48S5Vj261215.shtml",
+        "top": false,
+        "reportedAt": "2026-12-15T16:18:11.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "上海市政府代表团抵达台北参加“2026上海台北城市论坛”",
+        "summary": "上海市副市长卢山率上海市政府代表团15日搭机抵达台北，将出席16日举办的“2026上海台北城市论坛”。",
+        "detail": "上海市副市长卢山率上海市政府代表团15日搭机抵达台北，将出席16日举办的“2026上海台北城市论坛”。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-16/10749387.shtml",
+        "top": false,
+        "reportedAt": "2026-12-15T16:04:50.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "高举开放合作旗帜，扩大高水平自主开放",
+        "summary": "新华社评论员：——论学习贯彻中央经济工作会议精神-。",
+        "detail": "新华社评论员：——论学习贯彻中央经济工作会议精神-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/politics/20261216/95f9d64254f34d7ca479a6f88ac6fdd2/c.html",
+        "top": false,
+        "reportedAt": "2026-12-15T16:16:49.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "新华时评：宏观政策有为，治理效能向优",
+        "summary": "新华时评丨宏观政策有为，治理效能向优-。",
+        "detail": "新华时评丨宏观政策有为，治理效能向优-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/politics/20261216/8b842c6505a041038392ab2eec5d44fd/c.html",
+        "top": false,
+        "reportedAt": "2026-12-15T16:00:06.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "国防部：强大的祖国和人民军队才是台湾最坚实靠山",
+        "summary": "国防部新闻发言人表示，强大的祖国和人民军队才是台湾最坚实的靠山。",
+        "detail": "国防部新闻发言人表示，强大的祖国和人民军队才是台湾最坚实的靠山。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/16/ARTIy5McVNQ23OCDriYPXNcY261215.shtml",
+        "top": false,
+        "reportedAt": "2026-12-15T16:10:32.000Z"
+      }
+    ],
+    "publishedAt": "2026-12-15T16:24:07.648Z",
     "fuel": {
       "effective": "2026-11-27",
       "regular": 8.03,
@@ -1286,248 +1524,6 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
       }
     ],
-    "screenUpdates": []
-  },
-  {
-    "date": "2026-12-14",
-    "cutoffAt": "2026-12-14T10:02:36.498Z",
-    "calendar": [],
-    "stories": [
-      {
-        "category": "markets",
-        "headline": "跌掉40%后，韩国总统下场喊话“抄底韩股”",
-        "summary": "韩国总统亲自下场喊话“抄底”了。",
-        "detail": "韩国总统亲自下场喊话“抄底”了。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/p/4111890176673536",
-        "top": false,
-        "reportedAt": "2026-12-14T10:01:29.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "交通运输部启动公路交通突发事件三级应急响应",
-        "summary": "据交通运输部，12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。",
-        "detail": "据交通运输部，12月14日5时13分许，甘肃白银市会宁县发生5.8级地震，造成重大人员伤亡。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/14/ARTIlsRVKUJrcLdH5nvUBzuJ261214.shtml",
-        "top": false,
-        "reportedAt": "2026-12-14T09:45:34.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
-        "summary": "韩国大法院(最高法院)14日就韩国前行政安全部长官李祥敏涉内乱案作出终审判决，李祥敏被判处有期徒刑9年。",
-        "detail": "韩国大法院(最高法院)14日就韩国前行政安全部长官李祥敏涉内乱案作出终审判决，李祥敏被判处有期徒刑9年。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml",
-        "top": false,
-        "reportedAt": "2026-12-14T09:44:55.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "感受人与人的温度 艺术项目“暖手一分钟”启幕",
-        "summary": "艺术家杨烨炘发起的社会参与式艺术项目“暖手一分钟”日前在北京798艺术区价值空间开幕，展览由杜曦云担任策展人。",
-        "detail": "艺术家杨烨炘发起的社会参与式艺术项目“暖手一分钟”日前在北京798艺术区价值空间开幕，展览由杜曦云担任策展人。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-14/10748421.shtml",
-        "top": false,
-        "reportedAt": "2026-12-14T09:23:02.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "一艘正驶出霍尔木兹海峡的油轮遭袭",
-        "summary": "英国海上贸易行动办公室14日称，一艘正驶出霍尔木兹海峡的油轮被一枚不明发射物击中，导致船上起火。",
-        "detail": "英国海上贸易行动办公室14日称，一艘正驶出霍尔木兹海峡的油轮被一枚不明发射物击中，导致船上起火。",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html",
-        "top": false,
-        "reportedAt": "2026-12-14T02:23:00.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "明年起消费税部分应税消费品征收环节后移",
-        "summary": "明年起我国将调整消费税部分应税消费品征收环节-。",
-        "detail": "明年起我国将调整消费税部分应税消费品征收环节-。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/fortune/20261214/4f4f822c5b5945a78b87aade20ee836f/c.html",
-        "top": false,
-        "reportedAt": "2026-12-14T09:36:51.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "培育非遗传承体验新场景",
-        "summary": "非遗是活态的，只有融入当代生活，才能实现更好的传承。",
-        "detail": "非遗是活态的，只有融入当代生活，才能实现更好的传承。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/14/ARTI9BElETgCHJqgskbiq9Bl261214.shtml",
-        "top": false,
-        "reportedAt": "2026-12-14T00:01:39.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "会宁5.8级地震已造成62人遇难",
-        "summary": "记者从甘肃省有关部门获悉，截至17时20分，会宁5.8级地震已导致甘肃60人遇难，宁夏2人遇难。",
-        "detail": "记者从甘肃省有关部门获悉，截至17时20分，会宁5.8级地震已导致甘肃60人遇难，宁夏2人遇难。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/14/ARTIsr8us8rmg7NWhQ6beEpe261214.shtml",
-        "top": false,
-        "reportedAt": "2026-12-14T09:35:31.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "从\"机遇清单\"看\"确定性红利\"——中国经济的机遇与贡献",
-        "summary": "2026年的世界经济，可谓在逆风中前行——经济格局深刻调整，复苏不确定性明显上升。",
-        "detail": "2026年的世界经济，可谓在逆风中前行——经济格局深刻调整，复苏不确定性明显上升。",
-        "source": "人民网",
-        "sourceUrl": "https://finance.people.com.cn/n1/2026/1214/c1004-40850430.html",
-        "top": false,
-        "reportedAt": "2026-12-13T22:02:00.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "以色列新任外长：加沙苦难是“人道悲剧”",
-        "summary": "以色列新任外交部长拉皮德13日表示，加沙地带巴勒斯坦民众遭受的苦难是一场“人道悲剧”。",
-        "detail": "以色列新任外交部长拉皮德13日表示，加沙地带巴勒斯坦民众遭受的苦难是一场“人道悲剧”。",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1214/c1002-40850505.html",
-        "top": false,
-        "reportedAt": "2026-12-13T23:39:00.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
-        "summary": "为贯彻落实习近平总书记重要指示精神，近日，中央组织部从代中央管理党费中划拨专项资金7000万元，用于支持甘肃、宁…",
-        "detail": "为贯彻落实习近平总书记重要指示精神，近日，中央组织部从代中央管理党费中划拨专项资金7000万元，用于支持甘肃、宁…",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-14/10748434.shtml",
-        "top": false,
-        "reportedAt": "2026-12-14T09:52:51.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "2026年度山东省五大考古新发现揭晓 岗上遗址发现大型成规模祭祀区",
-        "summary": "“2026年，考古人员在滕州市岗上遗址核心区发现一处独立规划、社会性和集体性突出、性质明确的大型祭祀区，这是海岱…",
-        "detail": "“2026年，考古人员在滕州市岗上遗址核心区发现一处独立规划、社会性和集体性突出、性质明确的大型祭祀区，这是海岱…",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-14/10748408.shtml",
-        "top": false,
-        "reportedAt": "2026-12-14T09:10:39.000Z"
-      }
-    ],
-    "publishedAt": "2026-12-14T10:02:43.717Z",
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    },
-    "wuhan": {
-      "date": "2026-12-14",
-      "weather": {
-        "condition": "毛毛雨",
-        "low": 2,
-        "high": 4,
-        "rain": 100,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "2/7号线螃蟹岬D1出入口临时封闭",
-          "detail": "螃蟹岬站D1出入口临时封闭至12月16日，乘客请从其他出入口进出。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "place": "2/7号线螃蟹岬站D1出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        },
-        {
-          "title": "2/7号线螃蟹岬站D1出入口临时封闭",
-          "detail": "2/7号线螃蟹岬D1出入口因配合施工临时封闭，期间可选择车站其他出入口通行。",
-          "starts": "2026-11-18",
-          "ends": "2026-12-16",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5363644192785224"
-        }
-      ],
-      "outings": [],
-      "notes": []
-    },
-    "indices": [
-      {
-        "name": "上证指数",
-        "value": "3632.59",
-        "change": "+0.10%",
-        "date": "2026-12-14",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "value": "10748.88",
-        "change": "+0.60%",
-        "date": "2026-12-14",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "value": "2322.64",
-        "change": "+0.25%",
-        "date": "2026-12-14",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "offers": [
-      {
-        "brand": "达美乐",
-        "category": "dining",
-        "headline": "12月5日周六达美乐比萨买一送一（武汉门店）",
-        "summary": "原价购买任意甄选单享系列或经典风味系列比萨1个，可获赠任意甄选单享系列、经典风味系列或物超所值系列比萨1个，赠品价格不高于购买比萨原价。武汉属堂食自取外送版适用市场，可在官方线上渠道、门店或电话订餐参与。",
-        "conditions": "活动期2026-12-04至2026-12-20，每日10:00-22:00（部分门店营业至24:00）；买一订单须于2026-12-20 22:00前完成下单、付款及取餐/收货；不与其他优惠同享；赠品可选当单直接赠送或领取比萨免费赠券，二选一；赠券兑换有效期至2027-01-03 21:59（营业至24:00门店至23:59），仅限赠券门店所在城市使用；产品供应以餐厅实际为准。",
-        "sourceUrl": "https://www.sohu.com/a/1110451052_121123870?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334&spm=smpc.channel_248.block3_308_NDdFbm_1_fd.3.1796381245814eJ978tA_324",
-        "certain": true,
-        "venue": "达美乐武汉市场各门店（堂食自取外送版适用）",
-        "claim": "通过达美乐官方线上渠道（官网、官方微信公众号及小程序、官方APP）、门店或电话订餐下单参与",
-        "validity": {
-          "starts": "2026-12-04",
-          "ends": "2026-12-20",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      },
-      {
-        "brand": "武汉煨汤节",
-        "category": "dining",
-        "headline": "淘宝闪购会场红包",
-        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
-        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
-        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
-        "certain": true,
-        "venue": "武汉煨汤节参加餐厅",
-        "claim": "淘宝闪购 → 武汉煨汤节会场",
-        "validity": {
-          "starts": "2026-11-18",
-          "ends": "2027-02-21",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ],
-    "aiUpdates": [],
     "screenUpdates": []
   }
 ]
