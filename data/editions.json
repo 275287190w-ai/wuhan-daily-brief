@@ -2,6 +2,7 @@
   {
     "date": "2026-12-17",
     "cutoffAt": "2026-12-17T02:34:54.878Z",
+    "calendar": [],
     "stories": [
       {
         "category": "markets",
@@ -124,6 +125,7 @@
         "reportedAt": "2026-12-17T02:14:55.000Z"
       }
     ],
+    "publishedAt": "2026-12-17T02:35:00.909Z",
     "storyThreads": [
       {
         "id": "https://36kr.com/p/4115690678503172",
@@ -1226,6 +1228,27 @@
         ]
       }
     ],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
+    "wuhan": {
+      "date": "2026-12-17",
+      "weather": {
+        "condition": "有雾",
+        "low": -3,
+        "high": 1,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [],
+      "outings": [],
+      "notes": []
+    },
     "indices": [
       {
         "name": "上证指数",
@@ -1299,7 +1322,6 @@
         }
       }
     ],
-    "publishedAt": "2026-12-17T02:35:00.909Z",
     "aiUpdates": [
       {
         "product": "Claude Code",
@@ -1315,29 +1337,7 @@
         "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
       }
     ],
-    "screenUpdates": [],
-    "calendar": [],
-    "wuhan": {
-      "date": "2026-12-17",
-      "weather": {
-        "condition": "有雾",
-        "low": -3,
-        "high": 1,
-        "rain": 0,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [],
-      "outings": [],
-      "notes": []
-    },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "screenUpdates": []
   },
   {
     "date": "2026-12-16",
