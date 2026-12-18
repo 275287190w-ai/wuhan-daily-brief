@@ -2,6 +2,7 @@
   {
     "date": "2026-12-18",
     "cutoffAt": "2026-12-18T01:34:58.421Z",
+    "calendar": [],
     "stories": [
       {
         "category": "markets",
@@ -128,6 +129,7 @@
         "reportedAt": "2026-12-18T00:55:37.000Z"
       }
     ],
+    "publishedAt": "2026-12-18T01:35:25.144Z",
     "storyThreads": [
       {
         "id": "https://www.chinanews.com.cn/gn/2026/12-18/10750783.shtml",
@@ -1230,6 +1232,55 @@
         ]
       }
     ],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
+    "wuhan": {
+      "date": "2026-12-18",
+      "weather": {
+        "condition": "毛毛雨",
+        "low": 1,
+        "high": 3,
+        "rain": 99,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [
+        {
+          "title": "地铁2/6号线江汉路站D出入口临时封闭",
+          "detail": "因配合施工，江汉路站D出入口临时封闭，途经乘客请提前规划进出站路线。",
+          "starts": "2026-12-16",
+          "ends": "2026-12-23",
+          "place": "江汉路站D出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5376405857894833"
+        },
+        {
+          "title": "地铁2号线广埠屯站J出入口临时封闭",
+          "detail": "因配合施工，广埠屯站J出入口临时封闭，请提前规划进出站路线。",
+          "starts": "2026-12-09",
+          "ends": "2027-01-08",
+          "place": "广埠屯站J出入口",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
+        },
+        {
+          "title": "地铁4号线杨春湖站A出入口临时封闭",
+          "detail": "因配合施工，杨春湖站A出入口临时封闭，途经乘客请提前规划进出站路线。",
+          "starts": "2026-12-16",
+          "ends": "2027-01-15",
+          "place": "杨春湖站A出入口",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
+        }
+      ],
+      "outings": [],
+      "notes": []
+    },
     "indices": [
       {
         "name": "上证指数",
@@ -1321,59 +1372,8 @@
         }
       }
     ],
-    "publishedAt": "2026-12-18T01:35:25.144Z",
     "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [],
-    "wuhan": {
-      "date": "2026-12-18",
-      "weather": {
-        "condition": "毛毛雨",
-        "low": 1,
-        "high": 3,
-        "rain": 99,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "地铁2/6号线江汉路站D出入口临时封闭",
-          "detail": "因配合施工，江汉路站D出入口临时封闭，途经乘客请提前规划进出站路线。",
-          "starts": "2026-12-16",
-          "ends": "2026-12-23",
-          "place": "江汉路站D出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5376405857894833"
-        },
-        {
-          "title": "地铁2号线广埠屯站J出入口临时封闭",
-          "detail": "因配合施工，广埠屯站J出入口临时封闭，请提前规划进出站路线。",
-          "starts": "2026-12-09",
-          "ends": "2027-01-08",
-          "place": "广埠屯站J出入口",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
-        },
-        {
-          "title": "地铁4号线杨春湖站A出入口临时封闭",
-          "detail": "因配合施工，杨春湖站A出入口临时封闭，途经乘客请提前规划进出站路线。",
-          "starts": "2026-12-16",
-          "ends": "2027-01-15",
-          "place": "杨春湖站A出入口",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
-        }
-      ],
-      "outings": [],
-      "notes": []
-    },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "screenUpdates": []
   },
   {
     "date": "2026-12-17",
