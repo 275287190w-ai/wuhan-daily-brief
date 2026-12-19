@@ -2,6 +2,7 @@
   {
     "date": "2026-12-19",
     "cutoffAt": "2026-12-19T01:26:02.399Z",
+    "calendar": [],
     "stories": [
       {
         "category": "domestic",
@@ -127,6 +128,7 @@
         "reportedAt": "2026-12-18T16:29:20.000Z"
       }
     ],
+    "publishedAt": "2026-12-19T01:26:17.550Z",
     "storyThreads": [
       {
         "id": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
@@ -1229,97 +1231,13 @@
         ]
       }
     ],
-    "indices": [
-      {
-        "name": "上证指数",
-        "date": "2026-12-18",
-        "value": "3619.74",
-        "change": "+0.10%",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "date": "2026-12-18",
-        "value": "10722.55",
-        "change": "-0.84%",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "date": "2026-12-18",
-        "value": "2338.39",
-        "change": "-1.19%",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "offers": [
-      {
-        "brand": "达美乐",
-        "category": "dining",
-        "headline": "12月5日周六达美乐比萨买一送一（武汉门店）",
-        "summary": "原价购买任意甄选单享系列或经典风味系列比萨1个，可获赠任意甄选单享系列、经典风味系列或物超所值系列比萨1个，赠品价格不高于购买比萨原价。武汉属堂食自取外送版适用市场，可在官方线上渠道、门店或电话订餐参与。",
-        "conditions": "活动期2026-12-04至2026-12-20，每日10:00-22:00（部分门店营业至24:00）；买一订单须于2026-12-20 22:00前完成下单、付款及取餐/收货；不与其他优惠同享；赠品可选当单直接赠送或领取比萨免费赠券，二选一；赠券兑换有效期至2027-01-03 21:59（营业至24:00门店至23:59），仅限赠券门店所在城市使用；产品供应以餐厅实际为准。",
-        "sourceUrl": "https://www.sohu.com/a/1110451052_121123870?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334&spm=smpc.channel_248.block3_308_NDdFbm_1_fd.3.1796381245814eJ978tA_324",
-        "certain": true,
-        "venue": "达美乐武汉市场各门店（堂食自取外送版适用）",
-        "claim": "通过达美乐官方线上渠道（官网、官方微信公众号及小程序、官方APP）、门店或电话订餐下单参与",
-        "validity": {
-          "starts": "2026-12-04",
-          "ends": "2026-12-20",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      },
-      {
-        "brand": "盒马鲜生",
-        "category": "supermarket",
-        "headline": "12月19日周六 武汉农商行信用卡盒马满30元随机立减最高5元",
-        "summary": "武汉农商行汉卡信用卡持卡人在盒马消费，周六通过支付宝选择该信用卡支付，单笔实付满30元可随机立减最高5元。",
-        "conditions": "仅限武汉农商行汉卡信用卡持卡人，专项装修分期卡、专项车位分期卡等不具备消费功能的卡除外。需在盒马APP、支付宝端内盒马小程序或盒马线下门店通过支付宝付款，线下门店须使用盒马APP付款码并选择该信用卡扣款。每用户每活动日限1次，每月最多5次，名额有限先到先得，以支付时页面提示优惠为准。淘宝闪购盒马、淘宝盒马官方旗舰店、盒马集市、盒马APP跨境GO及盒马云超非自营商家店铺不参与。",
-        "sourceUrl": "https://www.whrcbank.com/p1/HomeNewsRecommendation/20261106/84166.html#1",
-        "certain": true,
-        "venue": "武汉盒马鲜生指定线下门店（首义店、凯德广场西城店、联投广场店、前进四路店、龙湖江宸天街店、万家汇店、岳家嘴店、世界城店、珞狮路店、世茂滨江店、龙阳大道店、徐东新世界、壹方店等，具体以门店实际经营为准）",
-        "claim": "活动期间每周一至周四、周六、周日（非周五）8:30-24:00，在盒马场景使用支付宝并选择武汉农村商业银行信用卡付款，单笔订单实付金额满30元随机立减最高5元；参与名额提示以支付时页面提示优惠为准。",
-        "validity": {
-          "starts": "2026-11-03",
-          "ends": "2026-12-31",
-          "weekdays": [
-            "一",
-            "二",
-            "三",
-            "四",
-            "六",
-            "日"
-          ]
-        }
-      }
-    ],
-    "publishedAt": "2026-12-19T01:26:17.550Z",
-    "aiUpdates": [
-      {
-        "product": "Claude Code",
-        "title": "Claude Code v2.1.353",
-        "summary": "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
-        "releasedAt": "2026-12-18T20:34:55Z",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
-      },
-      {
-        "product": "OpenAI",
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "releasedAt": "2026-12-18T08:00:00.000Z",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2"
-      }
-    ],
-    "screenUpdates": [],
-    "calendar": [],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
     "wuhan": {
       "date": "2026-12-19",
       "weather": {
@@ -1374,13 +1292,95 @@
       ],
       "notes": []
     },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "indices": [
+      {
+        "name": "上证指数",
+        "value": "3619.74",
+        "change": "+0.10%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "value": "10722.55",
+        "change": "-0.84%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "value": "2338.39",
+        "change": "-1.19%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "offers": [
+      {
+        "brand": "达美乐",
+        "category": "dining",
+        "headline": "12月5日周六达美乐比萨买一送一（武汉门店）",
+        "summary": "原价购买任意甄选单享系列或经典风味系列比萨1个，可获赠任意甄选单享系列、经典风味系列或物超所值系列比萨1个，赠品价格不高于购买比萨原价。武汉属堂食自取外送版适用市场，可在官方线上渠道、门店或电话订餐参与。",
+        "conditions": "活动期2026-12-04至2026-12-20，每日10:00-22:00（部分门店营业至24:00）；买一订单须于2026-12-20 22:00前完成下单、付款及取餐/收货；不与其他优惠同享；赠品可选当单直接赠送或领取比萨免费赠券，二选一；赠券兑换有效期至2027-01-03 21:59（营业至24:00门店至23:59），仅限赠券门店所在城市使用；产品供应以餐厅实际为准。",
+        "sourceUrl": "https://www.sohu.com/a/1110451052_121123870?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334&spm=smpc.channel_248.block3_308_NDdFbm_1_fd.3.1796381245814eJ978tA_324",
+        "certain": true,
+        "venue": "达美乐武汉市场各门店（堂食自取外送版适用）",
+        "claim": "通过达美乐官方线上渠道（官网、官方微信公众号及小程序、官方APP）、门店或电话订餐下单参与",
+        "validity": {
+          "starts": "2026-12-04",
+          "ends": "2026-12-20",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      },
+      {
+        "brand": "盒马鲜生",
+        "category": "supermarket",
+        "headline": "12月19日周六 武汉农商行信用卡盒马满30元随机立减最高5元",
+        "summary": "武汉农商行汉卡信用卡持卡人在盒马消费，周六通过支付宝选择该信用卡支付，单笔实付满30元可随机立减最高5元。",
+        "conditions": "仅限武汉农商行汉卡信用卡持卡人，专项装修分期卡、专项车位分期卡等不具备消费功能的卡除外。需在盒马APP、支付宝端内盒马小程序或盒马线下门店通过支付宝付款，线下门店须使用盒马APP付款码并选择该信用卡扣款。每用户每活动日限1次，每月最多5次，名额有限先到先得，以支付时页面提示优惠为准。淘宝闪购盒马、淘宝盒马官方旗舰店、盒马集市、盒马APP跨境GO及盒马云超非自营商家店铺不参与。",
+        "sourceUrl": "https://www.whrcbank.com/p1/HomeNewsRecommendation/20261106/84166.html#1",
+        "certain": true,
+        "venue": "武汉盒马鲜生指定线下门店（首义店、凯德广场西城店、联投广场店、前进四路店、龙湖江宸天街店、万家汇店、岳家嘴店、世界城店、珞狮路店、世茂滨江店、龙阳大道店、徐东新世界、壹方店等，具体以门店实际经营为准）",
+        "claim": "活动期间每周一至周四、周六、周日（非周五）8:30-24:00，在盒马场景使用支付宝并选择武汉农村商业银行信用卡付款，单笔订单实付金额满30元随机立减最高5元；参与名额提示以支付时页面提示优惠为准。",
+        "validity": {
+          "starts": "2026-11-03",
+          "ends": "2026-12-31",
+          "weekdays": [
+            "一",
+            "二",
+            "三",
+            "四",
+            "六",
+            "日"
+          ]
+        }
+      }
+    ],
+    "aiUpdates": [
+      {
+        "product": "Claude Code",
+        "title": "Claude Code v2.1.353",
+        "summary": "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
+        "releasedAt": "2026-12-18T20:34:55Z",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+      },
+      {
+        "product": "OpenAI",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "releasedAt": "2026-12-18T08:00:00.000Z",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      }
+    ],
+    "screenUpdates": []
   },
   {
     "date": "2026-12-18",
