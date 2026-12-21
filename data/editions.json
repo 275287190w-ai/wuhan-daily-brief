@@ -2,6 +2,7 @@
   {
     "date": "2026-12-21",
     "cutoffAt": "2026-12-21T01:23:14.255Z",
+    "calendar": [],
     "stories": [
       {
         "category": "markets",
@@ -127,6 +128,7 @@
         "reportedAt": "2026-12-21T00:00:34.000Z"
       }
     ],
+    "publishedAt": "2026-12-21T01:23:31.340Z",
     "storyThreads": [
       {
         "id": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html",
@@ -1235,6 +1237,86 @@
         ]
       }
     ],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
+    "wuhan": {
+      "date": "2026-12-21",
+      "weather": {
+        "condition": "阴",
+        "low": -1,
+        "high": 7,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [
+        {
+          "title": "2/6号线江汉路D出入口临时封闭",
+          "detail": "因配合施工保障乘客安全，2/6号线江汉路站D出入口临时封闭，具体以现场实际为准，请提前规划进出站。",
+          "starts": "2026-12-16",
+          "ends": "2026-12-23",
+          "place": "2/6号线江汉路站D出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5376405857894833#1"
+        },
+        {
+          "title": "地铁2/6号线江汉路站D出入口临时封闭",
+          "detail": "因配合施工，江汉路站D出入口临时封闭，途经乘客请提前规划进出站路线。",
+          "starts": "2026-12-16",
+          "ends": "2026-12-23",
+          "place": "江汉路站D出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5376405857894833"
+        },
+        {
+          "title": "地铁2号线广埠屯站J出入口临时封闭",
+          "detail": "因配合施工，广埠屯站J出入口临时封闭，请提前规划进出站路线。",
+          "starts": "2026-12-09",
+          "ends": "2027-01-08",
+          "place": "广埠屯站J出入口",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
+        },
+        {
+          "title": "地铁4号线杨春湖站A出入口临时封闭",
+          "detail": "因配合施工，杨春湖站A出入口临时封闭，途经乘客请提前规划进出站路线。",
+          "starts": "2026-12-16",
+          "ends": "2027-01-15",
+          "place": "杨春湖站A出入口",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
+        }
+      ],
+      "outings": [
+        {
+          "title": "武汉博物馆秋冬季周末夜游延时开放",
+          "detail": "周六、周日闭馆延至20:30，可看“浮生一日凉”古代消夏文化展与北方草原古代壁画艺术精品展。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "hours": "周六、周日延时开放：9:00—20:30，20:00停止入馆。",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        },
+        {
+          "title": "武汉博物馆秋冬季周末夜游",
+          "detail": "周六、周日延时开放至20:30，可看“浮生一日凉——古代消夏文化展”，新展王翚《修竹村居图》轴等名家书画。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "hours": "周六、周日 9:00—20:30（20:00停止入馆）",
+          "visit": {},
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        }
+      ],
+      "notes": []
+    },
     "indices": [
       {
         "name": "上证指数",
@@ -1312,90 +1394,8 @@
         }
       }
     ],
-    "publishedAt": "2026-12-21T01:23:31.340Z",
     "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [],
-    "wuhan": {
-      "date": "2026-12-21",
-      "weather": {
-        "condition": "阴",
-        "low": -1,
-        "high": 7,
-        "rain": 0,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "2/6号线江汉路D出入口临时封闭",
-          "detail": "因配合施工保障乘客安全，2/6号线江汉路站D出入口临时封闭，具体以现场实际为准，请提前规划进出站。",
-          "starts": "2026-12-16",
-          "ends": "2026-12-23",
-          "place": "2/6号线江汉路站D出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5376405857894833#1"
-        },
-        {
-          "title": "地铁2/6号线江汉路站D出入口临时封闭",
-          "detail": "因配合施工，江汉路站D出入口临时封闭，途经乘客请提前规划进出站路线。",
-          "starts": "2026-12-16",
-          "ends": "2026-12-23",
-          "place": "江汉路站D出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5376405857894833"
-        },
-        {
-          "title": "地铁2号线广埠屯站J出入口临时封闭",
-          "detail": "因配合施工，广埠屯站J出入口临时封闭，请提前规划进出站路线。",
-          "starts": "2026-12-09",
-          "ends": "2027-01-08",
-          "place": "广埠屯站J出入口",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
-        },
-        {
-          "title": "地铁4号线杨春湖站A出入口临时封闭",
-          "detail": "因配合施工，杨春湖站A出入口临时封闭，途经乘客请提前规划进出站路线。",
-          "starts": "2026-12-16",
-          "ends": "2027-01-15",
-          "place": "杨春湖站A出入口",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
-        }
-      ],
-      "outings": [
-        {
-          "title": "武汉博物馆秋冬季周末夜游延时开放",
-          "detail": "周六、周日闭馆延至20:30，可看“浮生一日凉”古代消夏文化展与北方草原古代壁画艺术精品展。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "hours": "周六、周日延时开放：9:00—20:30，20:00停止入馆。",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        },
-        {
-          "title": "武汉博物馆秋冬季周末夜游",
-          "detail": "周六、周日延时开放至20:30，可看“浮生一日凉——古代消夏文化展”，新展王翚《修竹村居图》轴等名家书画。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "hours": "周六、周日 9:00—20:30（20:00停止入馆）",
-          "visit": {},
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        }
-      ],
-      "notes": []
-    },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "screenUpdates": []
   },
   {
     "date": "2026-12-20",
