@@ -1,134 +1,271 @@
 [
   {
-    "date": "2026-12-20",
-    "cutoffAt": "2026-12-20T01:10:18.550Z",
-    "calendar": [],
+    "date": "2026-12-21",
+    "cutoffAt": "2026-12-21T01:23:14.255Z",
     "stories": [
       {
-        "category": "world",
-        "headline": "土耳其东部凡省发生5.7级地震 展开搜救",
-        "summary": "土耳其灾害和紧急情况管理局称，东部凡省当地时间20日零时36分发生5.7级地震，救援队已展开大范围搜救。",
-        "detail": "震源深度约10.6公里，目前尚无关于人员伤亡及财产损失的信息，中国地震台网测定为5.5级、深度10千米。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/20/ARTILtSUPvACrWDYMJTuzvOt261220.shtml",
-        "top": false,
-        "occurredAt": "2026-12-20T00:36:00+03:00",
-        "reportedAt": "2026-12-20T00:16:09.000Z"
+        "category": "markets",
+        "headline": "12月LPR报价出炉：1年期3.0%、5年期以上3.5%",
+        "summary": "央行授权全国银行间同业拆借中心公布12月LPR报价，1年期3.0%、5年期以上3.5%，延续前期水平。",
+        "detail": "本次LPR报价与近期持平，1年期和5年期以上品种均维持不变，官方称以上LPR在下一次发布LPR之前有效。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
+        "top": true,
+        "occurredAt": "2026-12-21",
+        "reportedAt": "2026-12-21T01:05:59.000Z"
       },
       {
-        "category": "domestic",
-        "headline": "澳门举行升旗仪式庆祝回归祖国27周年",
-        "summary": "澳门特别行政区政府20日在金莲花广场举行升旗仪式，庆祝澳门回归祖国27周年，当天还举行系列活动。",
-        "detail": "今年适逢澳门回归27周年，升旗仪式是系列庆祝活动的一部分。",
+        "category": "world",
+        "headline": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
+        "summary": "伊朗海军21日凌晨称，一艘油轮擅自进入霍尔木兹海峡以东限制区域后触雷起火。",
+        "detail": "伊方表示该油轮关闭雷达并无视警告。此前14日已有油轮在霍尔木兹海峡附近遭不明发射物击中起火。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIOg23fDvYtLbNEiHy3DJI261221.shtml",
+        "top": false,
+        "occurredAt": "2026-12-21",
+        "reportedAt": "2026-12-20T23:18:28.000Z",
+        "thread": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html"
+      },
+      {
+        "category": "entertainment",
+        "headline": "维塔尔·海宁不再担任中国男排主教练",
+        "summary": "海宁不再担任中国男排主教练-。",
+        "detail": "海宁不再担任中国男排主教练-。",
         "source": "新华网",
-        "sourceUrl": "https://www.news.cn/photo/20261220/0d37064e51764e61a74766942bf04f3e/c.html",
+        "sourceUrl": "https://www.news.cn/sports/20261221/e5ecc687a1894f9f9bf057bc52512c2b/c.html",
         "top": false,
-        "occurredAt": "2026-12-20",
-        "reportedAt": "2026-12-20T00:49:12.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "赵露思的漂亮杂货被买爆，内娱“电子闺蜜”赚钱比谁都狠",
-        "summary": "从卖爆的有线耳机盲盒，到排大队的实体旗舰店，赵露思当老板的声量快要不输演戏了。",
-        "detail": "从卖爆的有线耳机盲盒，到排大队的实体旗舰店，赵露思当老板的声量快要不输演戏了。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/p/4119103093788931",
-        "top": false,
-        "reportedAt": "2026-12-20T00:10:32.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "中国男子冰球职业联赛（沈阳站）开幕",
-        "summary": "19日晚，2026—2027赛季中国男子冰球职业联赛(沈阳站)在和平冰上运动中心开幕。",
-        "detail": "19日晚，2026—2027赛季中国男子冰球职业联赛(沈阳站)在和平冰上运动中心开幕。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml",
-        "top": false,
-        "reportedAt": "2026-12-19T22:24:37.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "C919新开上海至澳门航线",
-        "summary": "19日下午，首航MU2007航班落地澳门国际机场，机场以民航最高礼仪“水门仪式”迎接。",
-        "detail": "19日下午，首航MU2007航班落地澳门国际机场，机场以民航最高礼仪“水门仪式”迎接。",
-        "source": "人民网",
-        "sourceUrl": "https://finance.people.com.cn/n1/2026/1220/c1004-40854369.html",
-        "top": false,
-        "reportedAt": "2026-12-19T21:57:00.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "首届中非政党对话会:深化政党交流 探寻发展经验",
-        "summary": "近日，首届中非政党对话会在贵州省贵阳市举行。",
-        "detail": "近日，首届中非政党对话会在贵州省贵阳市举行。",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1220/c1002-40854370.html",
-        "top": false,
-        "reportedAt": "2026-12-19T21:57:00.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "年末文化消费升温 《八十七神仙卷》引发观展热潮",
-        "summary": "在中国美术馆，200多件徐悲鸿收藏及创作的艺术作品，热度居高不下。",
-        "detail": "在中国美术馆，200多件徐悲鸿收藏及创作的艺术作品，热度居高不下。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/20/ARTIBX3iq1dEcIcsSV1SRRht261219.shtml",
-        "top": false,
-        "reportedAt": "2026-12-19T19:47:32.000Z"
+        "reportedAt": "2026-12-21T00:14:37.000Z"
       },
       {
         "category": "domestic",
-        "headline": "雨雪冰冻天气来袭 各地积极应对",
-        "summary": "中央气象台12月19日继续发布暴雪、低温、冰冻黄色预警，各地各部门积极应对，减少雨雪冰冻带来的不利影响。",
-        "detail": "中央气象台12月19日继续发布暴雪、低温、冰冻黄色预警，各地各部门积极应对，减少雨雪冰冻带来的不利影响。",
+        "headline": "大国元首外交，跨山越海再谱新篇",
+        "summary": "时值岁末，二十国集团领导人第二十一次峰会在美国海滨城市迈阿密举行。",
+        "detail": "时值岁末，二十国集团领导人第二十一次峰会在美国海滨城市迈阿密举行。",
         "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/20/ARTIK2bZgOM6RKAg3DEQo1jm261219.shtml",
+        "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIWLyoiAcseh2qGrIkOFs9261221.shtml",
         "top": false,
-        "reportedAt": "2026-12-19T16:49:58.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "美国空军学院附近发生枪击案 嫌疑人已死亡",
-        "summary": "据美国哥伦比亚广播公司(CBS)报道，当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件。",
-        "detail": "据美国哥伦比亚广播公司(CBS)报道，当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml",
-        "top": false,
-        "reportedAt": "2026-12-20T00:53:14.000Z"
+        "reportedAt": "2026-12-21T01:10:55.000Z"
       },
       {
         "category": "markets",
-        "headline": "尊界“刹车门”水落石出，懂车帝：“唉”",
-        "summary": "时隔两个多月后， 尊界刹车断裂事件有了新进展。",
-        "detail": "时隔两个多月后， 尊界刹车断裂事件有了新进展。",
+        "headline": "华翊量子完成数亿元B轮股权增资",
+        "summary": "离子阱量子计算企业华翊量子21日宣布完成数亿元B轮增资，深创投、华控基金联合领投。",
+        "detail": "资金将投向大规模离子阱整机研发、核心零部件自主化、量子纠错及能源通信金融等行业商业化落地。",
         "source": "36氪",
-        "sourceUrl": "https://36kr.com/p/4119155897716740",
+        "sourceUrl": "https://36kr.com/newsflashes/4121292725211144",
         "top": false,
-        "reportedAt": "2026-12-20T00:00:48.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "今年11月全社会用电量同比增长4.3%",
-        "summary": "国家能源局12月19日发布数据显示，今年11月份，全社会用电量达到8720亿千瓦时，同比增长4.3%，较9月、1…",
-        "detail": "国家能源局12月19日发布数据显示，今年11月份，全社会用电量达到8720亿千瓦时，同比增长4.3%，较9月、1…",
-        "source": "人民网",
-        "sourceUrl": "https://finance.people.com.cn/n1/2026/1220/c1004-40854362.html",
-        "top": false,
-        "reportedAt": "2026-12-19T21:32:00.000Z"
+        "occurredAt": "2026-12-21"
       },
       {
         "category": "world",
-        "headline": "美军在东太平洋再打击“贩毒船” 累计已致至少256人死亡",
-        "summary": "据美国《国会山报》当地时间19日报道，美军18日在东太平洋打击一艘所谓“贩毒船”。",
-        "detail": "据美国《国会山报》当地时间19日报道，美军18日在东太平洋打击一艘所谓“贩毒船”。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-20/10751840.shtml",
+        "headline": "以防长：若哈马斯三个月内未解除武装 以方将采取行动",
+        "summary": "据以色列媒体20日报道，以国防部长阿维格多·利伯曼当天与美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺…",
+        "detail": "据以色列媒体20日报道，以国防部长阿维格多·利伯曼当天与美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺…",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1221/c1002-40854653.html",
         "top": false,
-        "reportedAt": "2026-12-20T00:48:36.000Z"
+        "reportedAt": "2026-12-20T22:54:00.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
+        "summary": "据中央纪委国家监委驻中国农业发展银行纪检监察组、贵州省纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监…",
+        "detail": "据中央纪委国家监委驻中国农业发展银行纪检监察组、贵州省纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监…",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
+        "top": false,
+        "reportedAt": "2026-12-21T01:07:13.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "从“法拉利大叔”到“闪身步” 舞蹈“名场面”掀起新大众文艺浪潮",
+        "summary": "从“法拉利大叔”到“闪身步”，网友与舞者“线上舞池”热烈相逢。",
+        "detail": "从“法拉利大叔”到“闪身步”，网友与舞者“线上舞池”热烈相逢。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-21/10752145.shtml",
+        "top": false,
+        "reportedAt": "2026-12-20T22:29:51.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "信达生物拟15亿元现金收购浦合医药",
+        "summary": "信达生物公告拟以15亿元现金全资收购浦合医药，并获得多个前沿靶点早期管线及研发团队。",
+        "detail": "交易须待常规交割条件达成后完成，对价另包含未来与对外授权收入相关的有条件付款。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/newsflashes/4121253955211271?f=rss",
+        "top": false,
+        "occurredAt": "2026-12-21"
+      },
+      {
+        "category": "world",
+        "headline": "伊朗政府机构将暂停办公一天以节约能源",
+        "summary": "据伊朗伊斯兰共和国通讯社20日报道，伊朗政府发言人穆哈杰拉尼当天表示，为节约能源，伊朗全国政府机构将于22日暂停…",
+        "detail": "据伊朗伊斯兰共和国通讯社20日报道，伊朗政府发言人穆哈杰拉尼当天表示，为节约能源，伊朗全国政府机构将于22日暂停…",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1221/c1002-40854654.html",
+        "top": false,
+        "reportedAt": "2026-12-20T22:55:00.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "汉魏风骨的“端直”与“骏爽”",
+        "summary": "感遇咏怀的诗歌则侧重通过感怀个人际遇，展露清正高峻的君子风范，充分体现了“风清骨峻”的审美风格。",
+        "detail": "感遇咏怀的诗歌则侧重通过感怀个人际遇，展露清正高峻的君子风范，充分体现了“风清骨峻”的审美风格。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIh1GDirkZH84vz1f8mcLC261221.shtml",
+        "top": false,
+        "reportedAt": "2026-12-21T00:57:14.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "【8点见】全国已查处群众身边不正之风和腐败问题257万起",
+        "summary": "自2024年集中整治以来，全国已查处群众身边不正之风和腐败问题257万起，处分178.1万人，移送检察机关6.3万人。",
+        "detail": "自2024年集中整治以来，全国已查处群众身边不正之风和腐败问题257万起，处分178.1万人，移送检察机关6.3万人。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/21/ARTImB2hfZQjpGpJy28nGCBF261221.shtml",
+        "top": false,
+        "reportedAt": "2026-12-21T00:00:34.000Z"
       }
     ],
-    "publishedAt": "2026-12-20T01:10:34.121Z",
     "storyThreads": [
+      {
+        "id": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIOg23fDvYtLbNEiHy3DJI261221.shtml",
+            "date": "2026-12-21",
+            "title": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
+            "summary": "伊朗海军21日凌晨称，一艘油轮擅自进入霍尔木兹海峡以东限制区域后触雷起火。"
+          },
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html",
+            "date": "2026-12-14",
+            "title": "一艘正驶出霍尔木兹海峡的油轮遭袭",
+            "summary": "英国海上贸易行动办公室14日称，一艘正驶出霍尔木兹海峡的油轮被一枚不明发射物击中，导致船上起火。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
+            "date": "2026-12-21",
+            "title": "12月LPR报价出炉：1年期3.0%、5年期以上3.5%",
+            "summary": "央行授权全国银行间同业拆借中心公布12月LPR报价，1年期3.0%、5年期以上3.5%，延续前期水平。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/sports/20261221/e5ecc687a1894f9f9bf057bc52512c2b/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/sports/20261221/e5ecc687a1894f9f9bf057bc52512c2b/c.html",
+            "date": "2026-12-21",
+            "title": "维塔尔·海宁不再担任中国男排主教练",
+            "summary": "海宁不再担任中国男排主教练-。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/21/ARTIWLyoiAcseh2qGrIkOFs9261221.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIWLyoiAcseh2qGrIkOFs9261221.shtml",
+            "date": "2026-12-21",
+            "title": "大国元首外交，跨山越海再谱新篇",
+            "summary": "时值岁末，二十国集团领导人第二十一次峰会在美国海滨城市迈阿密举行。"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/newsflashes/4121292725211144",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/newsflashes/4121292725211144",
+            "date": "2026-12-21",
+            "title": "华翊量子完成数亿元B轮股权增资",
+            "summary": "离子阱量子计算企业华翊量子21日宣布完成数亿元B轮增资，深创投、华控基金联合领投。"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1221/c1002-40854653.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1221/c1002-40854653.html",
+            "date": "2026-12-21",
+            "title": "以防长：若哈马斯三个月内未解除武装 以方将采取行动",
+            "summary": "据以色列媒体20日报道，以国防部长阿维格多·利伯曼当天与美国主导的所谓“和平委员会”加沙高级代表尼古拉·姆拉德诺…"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml",
+            "date": "2026-12-21",
+            "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
+            "summary": "据中央纪委国家监委驻中国农业发展银行纪检监察组、贵州省纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监…"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/cul/2026/12-21/10752145.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-21/10752145.shtml",
+            "date": "2026-12-21",
+            "title": "从“法拉利大叔”到“闪身步” 舞蹈“名场面”掀起新大众文艺浪潮",
+            "summary": "从“法拉利大叔”到“闪身步”，网友与舞者“线上舞池”热烈相逢。"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/newsflashes/4121253955211271?f=rss",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/newsflashes/4121253955211271?f=rss",
+            "date": "2026-12-21",
+            "title": "信达生物拟15亿元现金收购浦合医药",
+            "summary": "信达生物公告拟以15亿元现金全资收购浦合医药，并获得多个前沿靶点早期管线及研发团队。"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1221/c1002-40854654.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1221/c1002-40854654.html",
+            "date": "2026-12-21",
+            "title": "伊朗政府机构将暂停办公一天以节约能源",
+            "summary": "据伊朗伊斯兰共和国通讯社20日报道，伊朗政府发言人穆哈杰拉尼当天表示，为节约能源，伊朗全国政府机构将于22日暂停…"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/21/ARTIh1GDirkZH84vz1f8mcLC261221.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIh1GDirkZH84vz1f8mcLC261221.shtml",
+            "date": "2026-12-21",
+            "title": "汉魏风骨的“端直”与“骏爽”",
+            "summary": "感遇咏怀的诗歌则侧重通过感怀个人际遇，展露清正高峻的君子风范，充分体现了“风清骨峻”的审美风格。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/21/ARTImB2hfZQjpGpJy28nGCBF261221.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/21/ARTImB2hfZQjpGpJy28nGCBF261221.shtml",
+            "date": "2026-12-21",
+            "title": "【8点见】全国已查处群众身边不正之风和腐败问题257万起",
+            "summary": "自2024年集中整治以来，全国已查处群众身边不正之风和腐败问题257万起，处分178.1万人，移送检察机关6.3万人。"
+          }
+        ]
+      },
       {
         "id": "https://news.cctv.com/2026/12/20/ARTILtSUPvACrWDYMJTuzvOt261220.shtml",
         "updates": [
@@ -757,17 +894,6 @@
         ]
       },
       {
-        "id": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html",
-        "updates": [
-          {
-            "sourceUrl": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html",
-            "date": "2026-12-14",
-            "title": "一艘正驶出霍尔木兹海峡的油轮遭袭",
-            "summary": "英国海上贸易行动办公室14日称，一艘正驶出霍尔木兹海峡的油轮被一枚不明发射物击中，导致船上起火。"
-          }
-        ]
-      },
-      {
         "id": "https://www.news.cn/fortune/20261214/4f4f822c5b5945a78b87aade20ee836f/c.html",
         "updates": [
           {
@@ -1107,129 +1233,299 @@
             "summary": "总台记者自日本方面获悉，日本当地时间12日上午9时，美国海军“乔治·华盛顿”号核动力航空母舰抵达位于日本神奈川县…"
           }
         ]
-      },
-      {
-        "id": "https://36kr.com/p/4107692658755075",
-        "updates": [
-          {
-            "sourceUrl": "https://36kr.com/p/4107692658755075",
-            "date": "2026-12-11",
-            "title": "常温奶低迷，做牛奶盒的纷美包装受拖累",
-            "summary": "12月9日，纷美包装在上市16周年这一天，告别了港交所。"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/11/ARTIHqrTQH2JWTos4xdabGmX261211.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/11/ARTIHqrTQH2JWTos4xdabGmX261211.shtml",
-            "date": "2026-12-11",
-            "title": "习近平将赴美国出席二十国集团领导人峰会",
-            "summary": "应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/gj/2026/12-11/10747074.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-11/10747074.shtml",
-            "date": "2026-12-11",
-            "title": "中国援莱索托医疗队多地义诊 普及慢病防治",
-            "summary": "中国(湖北)第20批援莱索托医疗队全体队员近日赴古廷、马费滕地区开展巡诊义诊，把医疗服务送到当地居民家门口，并推…"
-          }
-        ]
-      },
-      {
-        "id": "https://www.news.cn/sports/20261211/ffd6a4643c6c40178bd17d4e713e5fa0/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/sports/20261211/ffd6a4643c6c40178bd17d4e713e5fa0/c.html",
-            "date": "2026-12-11",
-            "title": "15岁中国小将周苡竹谈世界杯首秀夺冠：这是我从小的梦想",
-            "summary": "周苡竹谈世界杯首秀夺冠：这是我从小的梦想-。"
-          }
-        ]
-      },
-      {
-        "id": "https://world.people.com.cn/n1/2026/1211/c1002-40849293.html",
-        "updates": [
-          {
-            "sourceUrl": "https://world.people.com.cn/n1/2026/1211/c1002-40849293.html",
-            "date": "2026-12-11",
-            "title": "钟声|日遗化武销毁,不容日方一拖再拖",
-            "summary": "消除日遗化武危害，清偿军国主义战争罪责，是日本必须承担的历史责任、政治责任，也是不可推卸的国际法义务 近期，《禁…"
-          }
-        ]
-      },
-      {
-        "id": "https://finance.people.com.cn/n1/2026/1211/c1004-40849738.html",
-        "updates": [
-          {
-            "sourceUrl": "https://finance.people.com.cn/n1/2026/1211/c1004-40849738.html",
-            "date": "2026-12-11",
-            "title": "黑龙江2026年粮食总产量1692.14亿斤 实现\"二十三连丰\"",
-            "summary": "国家统计局最新数据显示，2026年，黑龙江省粮食总产量达到1692.14亿斤。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/cul/2026/12-11/10747101.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-11/10747101.shtml",
-            "date": "2026-12-11",
-            "title": "以多元创作探索艺术新边界 青年艺术100年度颁奖活动在北京举办",
-            "summary": "青年艺术100颁奖典礼日前在京举行。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.news.cn/politics/leaders/20261211/b941e01b7a5348dfbb066070dc44667d/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/politics/leaders/20261211/b941e01b7a5348dfbb066070dc44667d/c.html",
-            "date": "2026-12-11",
-            "title": "外交部介绍有关安排和中方期待",
-            "summary": "外交部介绍习近平主席出席二十国集团领导人峰会安排-。"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/11/ARTI7vNqqExjlDvYPQlytiq7261211.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/11/ARTI7vNqqExjlDvYPQlytiq7261211.shtml",
-            "date": "2026-12-11",
-            "title": "生态环境部等部门联合印发《工业园区水污染整治攻坚行动计划》",
-            "summary": "近日，生态环境部联合工业和信息化部、交通运输部等部门印发《工业园区水污染整治攻坚行动计划》（以下简称《行动计划》）。"
-          }
-        ]
-      },
-      {
-        "id": "https://36kr.com/p/4107674687129089",
-        "updates": [
-          {
-            "sourceUrl": "https://36kr.com/p/4107674687129089",
-            "date": "2026-12-11",
-            "title": "从奶茶到潮玩，音乐IP进入年轻人的购物车",
-            "summary": "一首新歌上线，过去最重要的宣传阵地可能是音乐平台、短视频和社交媒体。"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/11/ARTIqMLw8mhGASDDixJ3mRwA261211.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/11/ARTIqMLw8mhGASDDixJ3mRwA261211.shtml",
-            "date": "2026-12-11",
-            "title": "一曲黄梅香四海",
-            "summary": "从江畔山麓的乡野小戏，到中国戏曲的重要剧种；从锣鼓相伴的民间草台，到声光交织的现代剧场；从几代国人的银幕记忆，到…"
-          }
-        ]
       }
     ],
+    "indices": [
+      {
+        "name": "上证指数",
+        "value": "3619.74",
+        "change": "+0.10%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "value": "10722.55",
+        "change": "-0.84%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "value": "2338.39",
+        "change": "-1.19%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "marketRecap": {
+      "date": "2026-12-18",
+      "text": "沪指涨0.10%，深成指跌0.84%，创业板指跌1.19%，海南自贸、旅游酒店概念逆势走强，全市场超3700只个股下跌。",
+      "sourceUrl": "https://m.cnfin.com/gs-lb//zixun/20261218/4511039_1.html"
+    },
+    "offers": [
+      {
+        "brand": "盒马鲜生",
+        "category": "supermarket",
+        "headline": "12月19日周六 武汉农商行信用卡盒马满30元随机立减最高5元",
+        "summary": "武汉农商行汉卡信用卡持卡人在盒马消费，周六通过支付宝选择该信用卡支付，单笔实付满30元可随机立减最高5元。",
+        "conditions": "仅限武汉农商行汉卡信用卡持卡人，专项装修分期卡、专项车位分期卡等不具备消费功能的卡除外。需在盒马APP、支付宝端内盒马小程序或盒马线下门店通过支付宝付款，线下门店须使用盒马APP付款码并选择该信用卡扣款。每用户每活动日限1次，每月最多5次，名额有限先到先得，以支付时页面提示优惠为准。淘宝闪购盒马、淘宝盒马官方旗舰店、盒马集市、盒马APP跨境GO及盒马云超非自营商家店铺不参与。",
+        "sourceUrl": "https://www.whrcbank.com/p1/HomeNewsRecommendation/20261106/84166.html#1",
+        "certain": true,
+        "venue": "武汉盒马鲜生指定线下门店（首义店、凯德广场西城店、联投广场店、前进四路店、龙湖江宸天街店、万家汇店、岳家嘴店、世界城店、珞狮路店、世茂滨江店、龙阳大道店、徐东新世界、壹方店等，具体以门店实际经营为准）",
+        "claim": "活动期间每周一至周四、周六、周日（非周五）8:30-24:00，在盒马场景使用支付宝并选择武汉农村商业银行信用卡付款，单笔订单实付金额满30元随机立减最高5元；参与名额提示以支付时页面提示优惠为准。",
+        "validity": {
+          "starts": "2026-11-03",
+          "ends": "2026-12-31",
+          "weekdays": [
+            "一",
+            "二",
+            "三",
+            "四",
+            "六",
+            "日"
+          ]
+        }
+      },
+      {
+        "brand": "武汉煨汤节",
+        "category": "dining",
+        "headline": "淘宝闪购会场红包",
+        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
+        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
+        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
+        "certain": true,
+        "venue": "武汉煨汤节参加餐厅",
+        "claim": "淘宝闪购 → 武汉煨汤节会场",
+        "validity": {
+          "starts": "2026-11-18",
+          "ends": "2027-02-21",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "publishedAt": "2026-12-21T01:23:31.340Z",
+    "aiUpdates": [],
+    "screenUpdates": [],
+    "calendar": [],
+    "wuhan": {
+      "date": "2026-12-21",
+      "weather": {
+        "condition": "阴",
+        "low": -1,
+        "high": 7,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [
+        {
+          "title": "2/6号线江汉路D出入口临时封闭",
+          "detail": "因配合施工保障乘客安全，2/6号线江汉路站D出入口临时封闭，具体以现场实际为准，请提前规划进出站。",
+          "starts": "2026-12-16",
+          "ends": "2026-12-23",
+          "place": "2/6号线江汉路站D出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5376405857894833#1"
+        },
+        {
+          "title": "地铁2/6号线江汉路站D出入口临时封闭",
+          "detail": "因配合施工，江汉路站D出入口临时封闭，途经乘客请提前规划进出站路线。",
+          "starts": "2026-12-16",
+          "ends": "2026-12-23",
+          "place": "江汉路站D出入口",
+          "source": "武汉地铁运营",
+          "sourceUrl": "https://weibo.com/2/detail/5376405857894833"
+        },
+        {
+          "title": "地铁2号线广埠屯站J出入口临时封闭",
+          "detail": "因配合施工，广埠屯站J出入口临时封闭，请提前规划进出站路线。",
+          "starts": "2026-12-09",
+          "ends": "2027-01-08",
+          "place": "广埠屯站J出入口",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
+        },
+        {
+          "title": "地铁4号线杨春湖站A出入口临时封闭",
+          "detail": "因配合施工，杨春湖站A出入口临时封闭，途经乘客请提前规划进出站路线。",
+          "starts": "2026-12-16",
+          "ends": "2027-01-15",
+          "place": "杨春湖站A出入口",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
+        }
+      ],
+      "outings": [
+        {
+          "title": "武汉博物馆秋冬季周末夜游延时开放",
+          "detail": "周六、周日闭馆延至20:30，可看“浮生一日凉”古代消夏文化展与北方草原古代壁画艺术精品展。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "hours": "周六、周日延时开放：9:00—20:30，20:00停止入馆。",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        },
+        {
+          "title": "武汉博物馆秋冬季周末夜游",
+          "detail": "周六、周日延时开放至20:30，可看“浮生一日凉——古代消夏文化展”，新展王翚《修竹村居图》轴等名家书画。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "hours": "周六、周日 9:00—20:30（20:00停止入馆）",
+          "visit": {},
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        }
+      ],
+      "notes": []
+    },
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    }
+  },
+  {
+    "date": "2026-12-20",
+    "cutoffAt": "2026-12-20T01:10:18.550Z",
+    "calendar": [],
+    "stories": [
+      {
+        "category": "world",
+        "headline": "土耳其东部凡省发生5.7级地震 展开搜救",
+        "summary": "土耳其灾害和紧急情况管理局称，东部凡省当地时间20日零时36分发生5.7级地震，救援队已展开大范围搜救。",
+        "detail": "震源深度约10.6公里，目前尚无关于人员伤亡及财产损失的信息，中国地震台网测定为5.5级、深度10千米。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/20/ARTILtSUPvACrWDYMJTuzvOt261220.shtml",
+        "top": false,
+        "occurredAt": "2026-12-20T00:36:00+03:00",
+        "reportedAt": "2026-12-20T00:16:09.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "澳门举行升旗仪式庆祝回归祖国27周年",
+        "summary": "澳门特别行政区政府20日在金莲花广场举行升旗仪式，庆祝澳门回归祖国27周年，当天还举行系列活动。",
+        "detail": "今年适逢澳门回归27周年，升旗仪式是系列庆祝活动的一部分。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/photo/20261220/0d37064e51764e61a74766942bf04f3e/c.html",
+        "top": false,
+        "occurredAt": "2026-12-20",
+        "reportedAt": "2026-12-20T00:49:12.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "赵露思的漂亮杂货被买爆，内娱“电子闺蜜”赚钱比谁都狠",
+        "summary": "从卖爆的有线耳机盲盒，到排大队的实体旗舰店，赵露思当老板的声量快要不输演戏了。",
+        "detail": "从卖爆的有线耳机盲盒，到排大队的实体旗舰店，赵露思当老板的声量快要不输演戏了。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4119103093788931",
+        "top": false,
+        "reportedAt": "2026-12-20T00:10:32.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "中国男子冰球职业联赛（沈阳站）开幕",
+        "summary": "19日晚，2026—2027赛季中国男子冰球职业联赛(沈阳站)在和平冰上运动中心开幕。",
+        "detail": "19日晚，2026—2027赛季中国男子冰球职业联赛(沈阳站)在和平冰上运动中心开幕。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-20/10751825.shtml",
+        "top": false,
+        "reportedAt": "2026-12-19T22:24:37.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "C919新开上海至澳门航线",
+        "summary": "19日下午，首航MU2007航班落地澳门国际机场，机场以民航最高礼仪“水门仪式”迎接。",
+        "detail": "19日下午，首航MU2007航班落地澳门国际机场，机场以民航最高礼仪“水门仪式”迎接。",
+        "source": "人民网",
+        "sourceUrl": "https://finance.people.com.cn/n1/2026/1220/c1004-40854369.html",
+        "top": false,
+        "reportedAt": "2026-12-19T21:57:00.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "首届中非政党对话会:深化政党交流 探寻发展经验",
+        "summary": "近日，首届中非政党对话会在贵州省贵阳市举行。",
+        "detail": "近日，首届中非政党对话会在贵州省贵阳市举行。",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1220/c1002-40854370.html",
+        "top": false,
+        "reportedAt": "2026-12-19T21:57:00.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "年末文化消费升温 《八十七神仙卷》引发观展热潮",
+        "summary": "在中国美术馆，200多件徐悲鸿收藏及创作的艺术作品，热度居高不下。",
+        "detail": "在中国美术馆，200多件徐悲鸿收藏及创作的艺术作品，热度居高不下。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/20/ARTIBX3iq1dEcIcsSV1SRRht261219.shtml",
+        "top": false,
+        "reportedAt": "2026-12-19T19:47:32.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "雨雪冰冻天气来袭 各地积极应对",
+        "summary": "中央气象台12月19日继续发布暴雪、低温、冰冻黄色预警，各地各部门积极应对，减少雨雪冰冻带来的不利影响。",
+        "detail": "中央气象台12月19日继续发布暴雪、低温、冰冻黄色预警，各地各部门积极应对，减少雨雪冰冻带来的不利影响。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/20/ARTIK2bZgOM6RKAg3DEQo1jm261219.shtml",
+        "top": false,
+        "reportedAt": "2026-12-19T16:49:58.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "美国空军学院附近发生枪击案 嫌疑人已死亡",
+        "summary": "据美国哥伦比亚广播公司(CBS)报道，当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件。",
+        "detail": "据美国哥伦比亚广播公司(CBS)报道，当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml",
+        "top": false,
+        "reportedAt": "2026-12-20T00:53:14.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "尊界“刹车门”水落石出，懂车帝：“唉”",
+        "summary": "时隔两个多月后， 尊界刹车断裂事件有了新进展。",
+        "detail": "时隔两个多月后， 尊界刹车断裂事件有了新进展。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4119155897716740",
+        "top": false,
+        "reportedAt": "2026-12-20T00:00:48.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "今年11月全社会用电量同比增长4.3%",
+        "summary": "国家能源局12月19日发布数据显示，今年11月份，全社会用电量达到8720亿千瓦时，同比增长4.3%，较9月、1…",
+        "detail": "国家能源局12月19日发布数据显示，今年11月份，全社会用电量达到8720亿千瓦时，同比增长4.3%，较9月、1…",
+        "source": "人民网",
+        "sourceUrl": "https://finance.people.com.cn/n1/2026/1220/c1004-40854362.html",
+        "top": false,
+        "reportedAt": "2026-12-19T21:32:00.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "美军在东太平洋再打击“贩毒船” 累计已致至少256人死亡",
+        "summary": "据美国《国会山报》当地时间19日报道，美军18日在东太平洋打击一艘所谓“贩毒船”。",
+        "detail": "据美国《国会山报》当地时间19日报道，美军18日在东太平洋打击一艘所谓“贩毒船”。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-20/10751840.shtml",
+        "top": false,
+        "reportedAt": "2026-12-20T00:48:36.000Z"
+      }
+    ],
+    "publishedAt": "2026-12-20T01:10:34.121Z",
     "fuel": {
       "effective": "2026-11-27",
       "regular": 8.03,
@@ -1417,287 +1713,6 @@
       }
     ],
     "aiUpdates": [],
-    "screenUpdates": []
-  },
-  {
-    "date": "2026-12-19",
-    "cutoffAt": "2026-12-19T01:26:02.399Z",
-    "calendar": [],
-    "stories": [
-      {
-        "category": "domestic",
-        "headline": "我国成功发射遥感五十号05星",
-        "summary": "12月19日凌晨，长征六号改运载火箭在太原卫星发射中心成功将遥感五十号05星送入预定轨道。",
-        "detail": "官方通报称发射任务取得圆满成功。此类遥感卫星通常用于国土普查、环境监测等领域。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-19/10751444.shtml",
-        "top": true,
-        "occurredAt": "2026-12-19T01:12:00+08:00",
-        "reportedAt": "2026-12-18T18:07:04.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "中央气象台四预警齐发：大风、冰冻、低温、暴雪",
-        "summary": "12月19日6时，中央气象台同时发布大风、冰冻、低温、暴雪四项预警，多地寒冷程度堪比“三九”。",
-        "detail": "强降雪区域有所东移，交通运输部已于18日启动低温雨雪冰冻一级防御响应，多省加强交通管控与物资预置。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/19/ARTIJmggqk92bcMNtflxWKUJ261219.shtml",
-        "top": true,
-        "occurredAt": "2026-12-19T06:00:00+08:00",
-        "reportedAt": "2026-12-18T23:30:12.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "谷歌发布新一代模型Gemini Helium 主打速度与效率",
-        "summary": "谷歌DeepMind正式发布Gemini Helium，默认思考档位以少输出超40%token达到前代最高智能水平，API价格不变。",
-        "detail": "官方称其在内部编码测试中可降低20%至30%成本，并原生接入Antigravity编排层；第三方评测显示其智能指数较前代提升5分。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/p/4118320609660928",
-        "top": false,
-        "occurredAt": "2026-12-19T00:51:00+08:00",
-        "reportedAt": "2026-12-19T00:51:14.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "古巴外长:古巴不对美构成威胁 愿通过对话解决分歧",
-        "summary": "古巴外交部长罗德里格斯18日表示，美国对古巴的长期侵犯，以及长达两个多世纪的篡夺、殖民和支配的野心，是古美关系中…",
-        "detail": "古巴外交部长罗德里格斯18日表示，美国对古巴的长期侵犯，以及长达两个多世纪的篡夺、殖民和支配的野心，是古美关系中…",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1219/c1002-40854129.html",
-        "top": false,
-        "reportedAt": "2026-12-18T21:22:00.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "22个节目亮相第十四届全国相声小品优秀节目展演",
-        "summary": "为期三天的演出中，22个优秀语言类节目集中亮相，涵盖相声、小品、脱口秀、独脚戏、素描喜剧等艺术形式，为观众奉上精…",
-        "detail": "为期三天的演出中，22个优秀语言类节目集中亮相，涵盖相声、小品、脱口秀、独脚戏、素描喜剧等艺术形式，为观众奉上精…",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/19/ARTIbUcleBreM0PmAz8kt96J261219.shtml",
-        "top": false,
-        "reportedAt": "2026-12-18T23:09:51.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "前11个月快递业务收入增速“跑赢”业务量增速",
-        "summary": "前11月数据显示：快递业务收入增速“跑赢”业务量增速-。",
-        "detail": "前11月数据显示：快递业务收入增速“跑赢”业务量增速-。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/fortune/20261219/899c73582b5743349fbc6b0165437743/c.html",
-        "top": false,
-        "reportedAt": "2026-12-19T00:02:08.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "2026年全国县域足球冠军赛在广西贵港启幕",
-        "summary": "2026年“全民健身 健康中国”全国县域足球冠军赛18日晚在广西贵港市体育中心开幕。",
-        "detail": "2026年“全民健身 健康中国”全国县域足球冠军赛18日晚在广西贵港市体育中心开幕。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751462.shtml",
-        "top": false,
-        "reportedAt": "2026-12-19T00:50:53.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "因遇袭交通中断的克里米亚大桥部分恢复通行",
-        "summary": "据俄罗斯交通部和克里米亚地区官员18日发布的消息，当天早先因遇袭而交通中断的克里米亚大桥，经综合检查后，已允许滞…",
-        "detail": "据俄罗斯交通部和克里米亚地区官员18日发布的消息，当天早先因遇袭而交通中断的克里米亚大桥，经综合检查后，已允许滞…",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1219/c1002-40854119.html",
-        "top": false,
-        "reportedAt": "2026-12-18T16:31:00.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地",
-        "summary": "今日热点导览 苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期 证监会：持续完善资本…",
-        "detail": "今日热点导览 苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期 证监会：持续完善资本…",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/p/4118455825174793",
-        "top": false,
-        "reportedAt": "2026-12-19T01:10:57.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "国际社会 高度评价",
-        "summary": "为促进共同发展聚合力 为完善全球治理谋动力——国际社会高度评价习近平主席出席二十国集团领导人第二十一次峰会-。",
-        "detail": "为促进共同发展聚合力 为完善全球治理谋动力——国际社会高度评价习近平主席出席二十国集团领导人第二十一次峰会-。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/politics/leaders/20261219/9a0f9e4de414457191fb0f346cf21bee/c.html",
-        "top": false,
-        "reportedAt": "2026-12-18T16:30:57.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "中国是维护世界稳定繁荣的中坚力量",
-        "summary": "12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。",
-        "detail": "12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1219/c1002-40854149.html",
-        "top": false,
-        "reportedAt": "2026-12-18T22:12:00.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "CBA常规赛：山西队主场大胜吉林队 暂列联赛第三名",
-        "summary": "18日晚，2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第15轮在山西太原进行，山西汾酒队主场以10…",
-        "detail": "18日晚，2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第15轮在山西太原进行，山西汾酒队主场以10…",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-19/10751443.shtml",
-        "top": false,
-        "reportedAt": "2026-12-18T16:29:20.000Z"
-      }
-    ],
-    "publishedAt": "2026-12-19T01:26:17.550Z",
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    },
-    "wuhan": {
-      "date": "2026-12-19",
-      "weather": {
-        "condition": "阵雪",
-        "low": 0,
-        "high": 2,
-        "rain": 100,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "地铁2/6号线江汉路站D出入口临时封闭",
-          "detail": "因配合施工，江汉路站D出入口临时封闭，途经乘客请提前规划进出站路线。",
-          "starts": "2026-12-16",
-          "ends": "2026-12-23",
-          "place": "江汉路站D出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5376405857894833"
-        },
-        {
-          "title": "地铁2号线广埠屯站J出入口临时封闭",
-          "detail": "因配合施工，广埠屯站J出入口临时封闭，请提前规划进出站路线。",
-          "starts": "2026-12-09",
-          "ends": "2027-01-08",
-          "place": "广埠屯站J出入口",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
-        },
-        {
-          "title": "地铁4号线杨春湖站A出入口临时封闭",
-          "detail": "因配合施工，杨春湖站A出入口临时封闭，途经乘客请提前规划进出站路线。",
-          "starts": "2026-12-16",
-          "ends": "2027-01-15",
-          "place": "杨春湖站A出入口",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml"
-        }
-      ],
-      "outings": [
-        {
-          "title": "武汉博物馆秋冬季周末夜游",
-          "detail": "周六、周日延时开放至20:30，可看“浮生一日凉——古代消夏文化展”，新展王翚《修竹村居图》轴等名家书画。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "hours": "周六、周日 9:00—20:30（20:00停止入馆）",
-          "visit": {},
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        }
-      ],
-      "notes": []
-    },
-    "indices": [
-      {
-        "name": "上证指数",
-        "value": "3619.74",
-        "change": "+0.10%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "value": "10722.55",
-        "change": "-0.84%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "value": "2338.39",
-        "change": "-1.19%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "offers": [
-      {
-        "brand": "达美乐",
-        "category": "dining",
-        "headline": "12月5日周六达美乐比萨买一送一（武汉门店）",
-        "summary": "原价购买任意甄选单享系列或经典风味系列比萨1个，可获赠任意甄选单享系列、经典风味系列或物超所值系列比萨1个，赠品价格不高于购买比萨原价。武汉属堂食自取外送版适用市场，可在官方线上渠道、门店或电话订餐参与。",
-        "conditions": "活动期2026-12-04至2026-12-20，每日10:00-22:00（部分门店营业至24:00）；买一订单须于2026-12-20 22:00前完成下单、付款及取餐/收货；不与其他优惠同享；赠品可选当单直接赠送或领取比萨免费赠券，二选一；赠券兑换有效期至2027-01-03 21:59（营业至24:00门店至23:59），仅限赠券门店所在城市使用；产品供应以餐厅实际为准。",
-        "sourceUrl": "https://www.sohu.com/a/1110451052_121123870?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334&spm=smpc.channel_248.block3_308_NDdFbm_1_fd.3.1796381245814eJ978tA_324",
-        "certain": true,
-        "venue": "达美乐武汉市场各门店（堂食自取外送版适用）",
-        "claim": "通过达美乐官方线上渠道（官网、官方微信公众号及小程序、官方APP）、门店或电话订餐下单参与",
-        "validity": {
-          "starts": "2026-12-04",
-          "ends": "2026-12-20",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      },
-      {
-        "brand": "盒马鲜生",
-        "category": "supermarket",
-        "headline": "12月19日周六 武汉农商行信用卡盒马满30元随机立减最高5元",
-        "summary": "武汉农商行汉卡信用卡持卡人在盒马消费，周六通过支付宝选择该信用卡支付，单笔实付满30元可随机立减最高5元。",
-        "conditions": "仅限武汉农商行汉卡信用卡持卡人，专项装修分期卡、专项车位分期卡等不具备消费功能的卡除外。需在盒马APP、支付宝端内盒马小程序或盒马线下门店通过支付宝付款，线下门店须使用盒马APP付款码并选择该信用卡扣款。每用户每活动日限1次，每月最多5次，名额有限先到先得，以支付时页面提示优惠为准。淘宝闪购盒马、淘宝盒马官方旗舰店、盒马集市、盒马APP跨境GO及盒马云超非自营商家店铺不参与。",
-        "sourceUrl": "https://www.whrcbank.com/p1/HomeNewsRecommendation/20261106/84166.html#1",
-        "certain": true,
-        "venue": "武汉盒马鲜生指定线下门店（首义店、凯德广场西城店、联投广场店、前进四路店、龙湖江宸天街店、万家汇店、岳家嘴店、世界城店、珞狮路店、世茂滨江店、龙阳大道店、徐东新世界、壹方店等，具体以门店实际经营为准）",
-        "claim": "活动期间每周一至周四、周六、周日（非周五）8:30-24:00，在盒马场景使用支付宝并选择武汉农村商业银行信用卡付款，单笔订单实付金额满30元随机立减最高5元；参与名额提示以支付时页面提示优惠为准。",
-        "validity": {
-          "starts": "2026-11-03",
-          "ends": "2026-12-31",
-          "weekdays": [
-            "一",
-            "二",
-            "三",
-            "四",
-            "六",
-            "日"
-          ]
-        }
-      }
-    ],
-    "aiUpdates": [
-      {
-        "product": "Claude Code",
-        "title": "Claude Code v2.1.353",
-        "summary": "Added `earlier_results` to `claude -p --output-format json`: the answers of earlier turns, when background work starts another turn",
-        "releasedAt": "2026-12-18T20:34:55Z",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
-      },
-      {
-        "product": "OpenAI",
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-        "releasedAt": "2026-12-18T08:00:00.000Z",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2"
-      }
-    ],
     "screenUpdates": []
   }
 ]
