@@ -2,6 +2,9 @@
   {
     "date": "2026-12-25",
     "cutoffAt": "2026-12-25T02:39:55.379Z",
+    "calendar": [
+      "圣诞节"
+    ],
     "stories": [
       {
         "category": "world",
@@ -128,6 +131,7 @@
         "reportedAt": "2026-12-25T01:17:09.000Z"
       }
     ],
+    "publishedAt": "2026-12-25T02:40:10.613Z",
     "storyThreads": [
       {
         "id": "https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml",
@@ -1236,66 +1240,13 @@
         ]
       }
     ],
-    "indices": [
-      {
-        "name": "上证指数",
-        "value": "3619.74",
-        "change": "+0.10%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "value": "10722.55",
-        "change": "-0.84%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "value": "2338.39",
-        "change": "-1.19%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "marketRecap": {
-      "date": "2026-12-18",
-      "text": "沪指涨0.10%，深成指跌0.84%，创业板指跌1.19%，海南自贸、旅游酒店概念逆势走强，全市场超3700只个股下跌。",
-      "sourceUrl": "https://m.cnfin.com/gs-lb//zixun/20261218/4511039_1.html"
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
     },
-    "offers": [
-      {
-        "brand": "武汉煨汤节",
-        "category": "dining",
-        "headline": "淘宝闪购会场红包",
-        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
-        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
-        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
-        "certain": true,
-        "venue": "武汉煨汤节参加餐厅",
-        "claim": "淘宝闪购 → 武汉煨汤节会场",
-        "validity": {
-          "starts": "2026-11-18",
-          "ends": "2027-02-21",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ],
-    "publishedAt": "2026-12-25T02:40:10.613Z",
-    "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [
-      "圣诞节"
-    ],
     "wuhan": {
       "date": "2026-12-25",
       "weather": {
@@ -1393,13 +1344,62 @@
       ],
       "notes": []
     },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "indices": [
+      {
+        "name": "上证指数",
+        "value": "3619.74",
+        "change": "+0.10%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "value": "10722.55",
+        "change": "-0.84%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "value": "2338.39",
+        "change": "-1.19%",
+        "date": "2026-12-18",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "marketRecap": {
+      "date": "2026-12-18",
+      "text": "沪指涨0.10%，深成指跌0.84%，创业板指跌1.19%，海南自贸、旅游酒店概念逆势走强，全市场超3700只个股下跌。",
+      "sourceUrl": "https://m.cnfin.com/gs-lb//zixun/20261218/4511039_1.html"
+    },
+    "offers": [
+      {
+        "brand": "武汉煨汤节",
+        "category": "dining",
+        "headline": "淘宝闪购会场红包",
+        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
+        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
+        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
+        "certain": true,
+        "venue": "武汉煨汤节参加餐厅",
+        "claim": "淘宝闪购 → 武汉煨汤节会场",
+        "validity": {
+          "starts": "2026-11-18",
+          "ends": "2027-02-21",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "aiUpdates": [],
+    "screenUpdates": []
   },
   {
     "date": "2026-12-24",
