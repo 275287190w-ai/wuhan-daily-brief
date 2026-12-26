@@ -2,6 +2,7 @@
   {
     "date": "2026-12-26",
     "cutoffAt": "2026-12-26T02:26:57.125Z",
+    "calendar": [],
     "stories": [
       {
         "category": "domestic",
@@ -127,6 +128,7 @@
         "reportedAt": "2026-12-25T16:22:34.000Z"
       }
     ],
+    "publishedAt": "2026-12-26T02:27:15.253Z",
     "storyThreads": [
       {
         "id": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml",
@@ -1235,26 +1237,87 @@
         ]
       }
     ],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
+    "wuhan": {
+      "date": "2026-12-26",
+      "weather": {
+        "condition": "晴",
+        "low": -1,
+        "high": 5,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [],
+      "outings": [
+        {
+          "title": "武汉博物馆秋冬季周末延时夜场",
+          "detail": "周末开放至20:30，可看普通展及文物展，如“浮生一日凉”等。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "hours": "周六、周日延时开放：9:00—20:30，20:00停止入馆",
+          "visit": {},
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        },
+        {
+          "title": "武汉博物馆周末夜场延时开放",
+          "detail": "周六、周日开放至20:30，20:00停止入馆，可晚间逛馆；同期有古代消夏文化展与北方草原壁画精品展。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "hours": "周六、周日9:00—20:30，20:00停止入馆",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        },
+        {
+          "title": "浮生一日凉——古代消夏文化展",
+          "detail": "汇集书画、玉器、瓷器、青铜器等200余件“清凉”文物，新上展王翚《修竹村居图》轴等名家作品。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        },
+        {
+          "title": "丹青遗韵 妙手生花——北方草原古代壁画艺术精品展",
+          "detail": "用壁画“摹制”技术复刻阿尔寨石窟、召庙壁画，可看北方草原不同时代壁画风貌。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        }
+      ],
+      "notes": []
+    },
     "indices": [
       {
         "name": "上证指数",
-        "date": "2026-12-25",
         "value": "3557.74",
         "change": "-0.72%",
+        "date": "2026-12-25",
         "sourceUrl": "https://gu.qq.com/sh000001/zs"
       },
       {
         "name": "深证成指",
-        "date": "2026-12-25",
         "value": "10310.05",
         "change": "-1.60%",
+        "date": "2026-12-25",
         "sourceUrl": "https://gu.qq.com/sz399001/zs"
       },
       {
         "name": "创业板指",
-        "date": "2026-12-25",
         "value": "2189.33",
         "change": "-2.18%",
+        "date": "2026-12-25",
         "sourceUrl": "https://gu.qq.com/sz399006/zs"
       }
     ],
@@ -1343,71 +1406,8 @@
         }
       }
     ],
-    "publishedAt": "2026-12-26T02:27:15.253Z",
     "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [],
-    "wuhan": {
-      "date": "2026-12-26",
-      "weather": {
-        "condition": "晴",
-        "low": -1,
-        "high": 5,
-        "rain": 0,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [],
-      "outings": [
-        {
-          "title": "武汉博物馆秋冬季周末延时夜场",
-          "detail": "周末开放至20:30，可看普通展及文物展，如“浮生一日凉”等。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "hours": "周六、周日延时开放：9:00—20:30，20:00停止入馆",
-          "visit": {},
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        },
-        {
-          "title": "武汉博物馆周末夜场延时开放",
-          "detail": "周六、周日开放至20:30，20:00停止入馆，可晚间逛馆；同期有古代消夏文化展与北方草原壁画精品展。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "hours": "周六、周日9:00—20:30，20:00停止入馆",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        },
-        {
-          "title": "浮生一日凉——古代消夏文化展",
-          "detail": "汇集书画、玉器、瓷器、青铜器等200余件“清凉”文物，新上展王翚《修竹村居图》轴等名家作品。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        },
-        {
-          "title": "丹青遗韵 妙手生花——北方草原古代壁画艺术精品展",
-          "detail": "用壁画“摹制”技术复刻阿尔寨石窟、召庙壁画，可看北方草原不同时代壁画风貌。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        }
-      ],
-      "notes": []
-    },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "screenUpdates": []
   },
   {
     "date": "2026-12-25",
