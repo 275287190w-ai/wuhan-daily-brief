@@ -1,138 +1,265 @@
 [
   {
-    "date": "2026-12-25",
-    "cutoffAt": "2026-12-25T02:39:55.379Z",
-    "calendar": [
-      "圣诞节"
-    ],
+    "date": "2026-12-26",
+    "cutoffAt": "2026-12-26T02:26:57.125Z",
     "stories": [
       {
-        "category": "world",
-        "headline": "日本内阁通过2027财年预算案，规模创历史新高",
-        "summary": "日本政府25日在内阁会议上通过2027财年预算案，规模创历史新高，其中防卫费达13.3891万亿日元。",
-        "detail": "预算案以高额防卫支出为显著特征，后续还需提交国会审议，财政可持续性将成为争论焦点。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml",
-        "top": false,
-        "occurredAt": "2026-12-25",
-        "reportedAt": "2026-12-25T01:13:20.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "央行25日开展180亿元隔夜逆回购操作",
-        "summary": "央行25日以固定利率、数量招标方式开展180亿元隔夜逆回购，全额满足一级交易商需求，维护年末流动性平稳。",
-        "detail": "同日央行公告将以多重价位中标方式开展2000亿元1年期MLF操作，持续向银行体系投放中期流动性。",
+        "category": "domestic",
+        "headline": "子弹库战国帛书《四时令》回归祖国",
+        "summary": "流失美国80年的子弹库战国帛书第一卷《四时令》回归，至此该帛书三卷全部回归。",
+        "detail": "消息由国家文物局在12月26日新闻发布会上披露。",
         "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10754548.shtml",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml",
         "top": false,
-        "occurredAt": "2026-12-25",
-        "reportedAt": "2026-12-25T01:39:32.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "日前召开的中央经济工作会议，提出做好2027年经济工作要把握好的几个重大问题。其中之一，就是“加强民生保障和促进共同富裕”",
-        "summary": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五-。",
-        "detail": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五-。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/politics/20261225/6b42a672d660427197861624ae06719a/c.html",
-        "top": false,
-        "reportedAt": "2026-12-24T16:27:57.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "“商代青铜器三大发现”同台展出",
-        "summary": "12月23日，来自殷墟妇好墓、三星堆祭祀坑、新干大墓的商代青铜器在江西省博物馆同台展出。",
-        "detail": "12月23日，来自殷墟妇好墓、三星堆祭祀坑、新干大墓的商代青铜器在江西省博物馆同台展出。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/culture/20261225/58b45445cdbe4e0badadfadb36a41838/c.html",
-        "top": false,
-        "reportedAt": "2026-12-25T01:06:22.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "迈时光电拟投超17亿元扩产旋光片，瞄准AI光互连",
-        "summary": "苏州迈时光电创业板IPO近日（12月22日）获受理，拟募集资金35.05亿元。",
-        "detail": "苏州迈时光电创业板IPO近日（12月22日）获受理，拟募集资金35.05亿元。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/p/4125991543968256",
-        "top": false,
-        "reportedAt": "2026-12-25T02:30:00.000Z"
+        "occurredAt": "2026-12-26",
+        "reportedAt": "2026-12-26T02:11:02.000Z"
       },
       {
         "category": "world",
-        "headline": "元首外交引领中美建设性战略稳定关系新进程",
-        "summary": "2026年是中美关系史上具有里程碑、标志性意义的大年。",
-        "detail": "2026年是中美关系史上具有里程碑、标志性意义的大年。",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1225/c1002-40857481.html",
+        "headline": "中缅泰在妙瓦底抓获478名涉诈犯罪嫌疑人",
+        "summary": "中缅泰警方在缅甸妙瓦底联合行动，抓获478名涉诈犯罪嫌疑人并解救多名失联人员。",
+        "detail": "行动在国际打击电信网络诈骗联盟框架下开展，针对妙瓦底地区电诈园区。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIxfd05VVyxOl3rb84VQQM261226.shtml",
         "top": false,
-        "reportedAt": "2026-12-24T22:18:00.000Z"
+        "occurredAt": "2026-12-26",
+        "reportedAt": "2026-12-25T19:04:34.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "两个95后，估值468亿",
+        "summary": "成立5年，融资近9亿美元，估值飙升至70亿美元。",
+        "detail": "成立5年，融资近9亿美元，估值飙升至70亿美元。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4127653214542342",
+        "top": false,
+        "reportedAt": "2026-12-26T01:34:00.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "哈尔滨街头，来了群穿“燕尾服”的小家伙",
+        "summary": "一身黑白相间的“燕尾服”，两只小翅膀微微张开，迈着小碎步，身体跟着一摇一摆……12月24日，哈尔滨索菲亚广场迎来…",
+        "detail": "一身黑白相间的“燕尾服”，两只小翅膀微微张开，迈着小碎步，身体跟着一摇一摆……12月24日，哈尔滨索菲亚广场迎来…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIMqM1cwpMFDZG7RePPF6P261225.shtml",
+        "top": false,
+        "reportedAt": "2026-12-25T20:19:43.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "学习领会中央经济工作会议精神述评⑥：坚持统筹近中远 一体贯通谋发展",
+        "summary": "新华述评｜坚持统筹近中远 一体贯通谋发展——学习领会中央经济工作会议精神述评之六-。",
+        "detail": "新华述评｜坚持统筹近中远 一体贯通谋发展——学习领会中央经济工作会议精神述评之六-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/fortune/20261226/dd8622cb915348b0845247cdd5b944b3/c.html",
+        "top": false,
+        "reportedAt": "2026-12-25T16:18:53.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "现代化铁路贯通玛雅文明腹地",
+        "summary": "列车行驶在玛雅铁路第一标段新建的跨河大桥上。",
+        "detail": "列车行驶在玛雅铁路第一标段新建的跨河大桥上。",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1226/c1002-40858214.html",
+        "top": false,
+        "reportedAt": "2026-12-25T21:47:00.000Z"
       },
       {
         "category": "domestic",
-        "headline": "最高法印发人民法院工作发展“十五五”规划",
-        "summary": "最高人民法院近日印发《人民法院工作发展“十五五”规划（2026—2030年）》，明确未来五年司法服务保障经济社会发展的目标任务。",
-        "detail": "规划结合人民法院工作实际制定，旨在更好发挥司法职能作用，具体重点任务和配套措施待后续细化落实。",
+        "headline": "京冀首条跨省域地铁正式通车 北京地铁22号线来了",
+        "summary": "新华社权威快报｜京冀首条跨省域地铁正式通车-。",
+        "detail": "新华社权威快报｜京冀首条跨省域地铁正式通车-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/local/20261226/25becbfdbf6b4ae6bb9d001bc35de1d0/c.html",
+        "top": false,
+        "reportedAt": "2026-12-25T21:44:32.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
+        "summary": "2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。",
+        "detail": "2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。",
         "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-25/10754583.shtml",
+        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
         "top": false,
-        "occurredAt": "2026-12-25",
-        "reportedAt": "2026-12-25T02:10:48.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "12处世界风光，承包你的新年手机壁纸",
-        "summary": "2026年即将远去，你的回忆里留下了哪些风景呢。",
-        "detail": "2026年即将远去，你的回忆里留下了哪些风景呢。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/25/ARTI7nHm5Up4uMUn2Uud11KN261224.shtml",
-        "top": false,
-        "reportedAt": "2026-12-24T19:06:59.000Z"
+        "reportedAt": "2026-12-25T22:03:38.000Z"
       },
       {
         "category": "world",
-        "headline": "和音|稳健前行,当好世界经济增长的\"稳定锚\"",
-        "summary": "“中国号”巨轮将始终沿着正确航向破浪前行，以自身强大的发展韧性和高质量发展的扎实成效，持续当好世界经济增长的“稳…",
-        "detail": "“中国号”巨轮将始终沿着正确航向破浪前行，以自身强大的发展韧性和高质量发展的扎实成效，持续当好世界经济增长的“稳…",
+        "headline": "普京签署总统令征兵28.6万人",
+        "summary": "俄罗斯总统普京25日签署总统令，征召28.6万俄公民参军服役，同时安排服役期满的一些军人退役。",
+        "detail": "俄罗斯总统普京25日签署总统令，征召28.6万俄公民参军服役，同时安排服役期满的一些军人退役。",
         "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1225/c1002-40857482.html",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1226/c1002-40858194.html",
         "top": false,
-        "reportedAt": "2026-12-24T22:18:00.000Z"
+        "reportedAt": "2026-12-25T21:02:00.000Z"
       },
       {
         "category": "markets",
-        "headline": "官宣！地铁22号线明起开通试运营",
-        "summary": "备受关注的地铁22号线（平谷线）终于等来啦。",
-        "detail": "备受关注的地铁22号线（平谷线）终于等来啦。",
+        "headline": "Claude被曝偷偷删除蛋白质数据，斯坦福学者怒发警告",
+        "summary": "就在今天，斯坦福学者对Claude的控诉全网刷屏了。",
+        "detail": "就在今天，斯坦福学者对Claude的控诉全网刷屏了。",
         "source": "36氪",
-        "sourceUrl": "https://36kr.com/p/4127021685316096",
+        "sourceUrl": "https://36kr.com/p/4128318571308552",
         "top": false,
-        "reportedAt": "2026-12-25T02:24:34.000Z"
+        "reportedAt": "2026-12-26T01:21:34.000Z"
       },
       {
         "category": "domestic",
-        "headline": "17部门印发国家职业健康保护“十五五”规划",
-        "summary": "国家卫健委等17部门联合印发《国家职业健康保护“十五五”规划》，部署未来五年职业病防治和劳动者健康保护工作。",
-        "detail": "规划由职业病防治工作联席会议成员单位共同制定，体现多部门协同推进职业健康治理的机制安排。",
+        "headline": "2027年起部分车型车船税优惠政策调整",
+        "summary": "自2027年1月1日起部分车型车船税优惠政策调整，涉及纳税人购车用车成本。",
+        "detail": "央视新闻介绍了具体变化，建议车主核对适用车型。",
         "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/25/ARTIVS0jXLwuiTVmIQ8HWJyR261225.shtml",
+        "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIuppCcnpXwE4PDqCB07ii261226.shtml",
         "top": false,
-        "occurredAt": "2026-12-25",
-        "reportedAt": "2026-12-25T02:28:04.000Z"
+        "occurredAt": "2026-12-26",
+        "reportedAt": "2026-12-26T02:22:29.000Z"
       },
       {
         "category": "entertainment",
-        "headline": "一针一线绽放光彩 贵州苗乡绣娘赶制羊年文创",
-        "summary": "绣娘们用一针一线，把民族的传统纹样融入国潮文创，让古老的苗族非遗技艺在海内外绽放光彩。",
-        "detail": "绣娘们用一针一线，把民族的传统纹样融入国潮文创，让古老的苗族非遗技艺在海内外绽放光彩。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/culture/20261225/c0e60a277d504f0ba43036173017794a/c.html",
+        "headline": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
+        "summary": "2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮，辽宁队25日晚主场迎战天津队，最终以109比…",
+        "detail": "2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮，辽宁队25日晚主场迎战天津队，最终以109比…",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
         "top": false,
-        "reportedAt": "2026-12-25T01:17:09.000Z"
+        "reportedAt": "2026-12-25T16:22:34.000Z"
       }
     ],
-    "publishedAt": "2026-12-25T02:40:10.613Z",
     "storyThreads": [
+      {
+        "id": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml",
+            "date": "2026-12-26",
+            "title": "子弹库战国帛书《四时令》回归祖国",
+            "summary": "流失美国80年的子弹库战国帛书第一卷《四时令》回归，至此该帛书三卷全部回归。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/26/ARTIxfd05VVyxOl3rb84VQQM261226.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIxfd05VVyxOl3rb84VQQM261226.shtml",
+            "date": "2026-12-26",
+            "title": "中缅泰在妙瓦底抓获478名涉诈犯罪嫌疑人",
+            "summary": "中缅泰警方在缅甸妙瓦底联合行动，抓获478名涉诈犯罪嫌疑人并解救多名失联人员。"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/p/4127653214542342",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/p/4127653214542342",
+            "date": "2026-12-26",
+            "title": "两个95后，估值468亿",
+            "summary": "成立5年，融资近9亿美元，估值飙升至70亿美元。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/26/ARTIMqM1cwpMFDZG7RePPF6P261225.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIMqM1cwpMFDZG7RePPF6P261225.shtml",
+            "date": "2026-12-26",
+            "title": "哈尔滨街头，来了群穿“燕尾服”的小家伙",
+            "summary": "一身黑白相间的“燕尾服”，两只小翅膀微微张开，迈着小碎步，身体跟着一摇一摆……12月24日，哈尔滨索菲亚广场迎来…"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/fortune/20261226/dd8622cb915348b0845247cdd5b944b3/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/fortune/20261226/dd8622cb915348b0845247cdd5b944b3/c.html",
+            "date": "2026-12-26",
+            "title": "学习领会中央经济工作会议精神述评⑥：坚持统筹近中远 一体贯通谋发展",
+            "summary": "新华述评｜坚持统筹近中远 一体贯通谋发展——学习领会中央经济工作会议精神述评之六-。"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1226/c1002-40858214.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1226/c1002-40858214.html",
+            "date": "2026-12-26",
+            "title": "现代化铁路贯通玛雅文明腹地",
+            "summary": "列车行驶在玛雅铁路第一标段新建的跨河大桥上。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/local/20261226/25becbfdbf6b4ae6bb9d001bc35de1d0/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/local/20261226/25becbfdbf6b4ae6bb9d001bc35de1d0/c.html",
+            "date": "2026-12-26",
+            "title": "京冀首条跨省域地铁正式通车 北京地铁22号线来了",
+            "summary": "新华社权威快报｜京冀首条跨省域地铁正式通车-。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755110.shtml",
+            "date": "2026-12-26",
+            "title": "中国男子冰球职业联赛（沈阳站）收官 北京京狮队高居榜首",
+            "summary": "2026—2027赛季中国男子冰球职业联赛(沈阳站)25日晚收官。"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1226/c1002-40858194.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1226/c1002-40858194.html",
+            "date": "2026-12-26",
+            "title": "普京签署总统令征兵28.6万人",
+            "summary": "俄罗斯总统普京25日签署总统令，征召28.6万俄公民参军服役，同时安排服役期满的一些军人退役。"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/p/4128318571308552",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/p/4128318571308552",
+            "date": "2026-12-26",
+            "title": "Claude被曝偷偷删除蛋白质数据，斯坦福学者怒发警告",
+            "summary": "就在今天，斯坦福学者对Claude的控诉全网刷屏了。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/26/ARTIuppCcnpXwE4PDqCB07ii261226.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/26/ARTIuppCcnpXwE4PDqCB07ii261226.shtml",
+            "date": "2026-12-26",
+            "title": "2027年起部分车型车船税优惠政策调整",
+            "summary": "自2027年1月1日起部分车型车船税优惠政策调整，涉及纳税人购车用车成本。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-26/10755106.shtml",
+            "date": "2026-12-26",
+            "title": "CBA常规赛第18轮：辽宁队主场战胜天津队 哈德森球衣退役",
+            "summary": "2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第18轮，辽宁队25日晚主场迎战天津队，最终以109比…"
+          }
+        ]
+      },
       {
         "id": "https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml",
         "updates": [
@@ -1106,140 +1233,315 @@
             "summary": "浙江稠州金租队17日客场79:55战胜广东东阳光队，豪取六连胜，同时终结对手三连胜。"
           }
         ]
-      },
-      {
-        "id": "https://egs.stcn.com/news/detail/2375011.html",
-        "updates": [
-          {
-            "sourceUrl": "https://egs.stcn.com/news/detail/2375011.html",
-            "date": "2026-12-18",
-            "title": "国家移民管理局推6项措施，新增20国公民免签入境海南",
-            "summary": "国家移民管理局18日起新增20国公民免签入境海南等4项措施，另有2项将于2027年2月1日实施。"
-          }
-        ]
-      },
-      {
-        "id": "https://world.people.com.cn/n1/2026/1218/c1002-40853436.html",
-        "updates": [
-          {
-            "sourceUrl": "https://world.people.com.cn/n1/2026/1218/c1002-40853436.html",
-            "date": "2026-12-18",
-            "title": "共商全球治理 共谋发展合作",
-            "summary": "12月13日至16日，习近平主席赴美国迈阿密出席二十国集团（G20）领导人第二十一次峰会，围绕“促进经济增长和繁…"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/18/ARTIJKIYGY82ZzgzgM394c0D261218.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/18/ARTIJKIYGY82ZzgzgM394c0D261218.shtml",
-            "date": "2026-12-18",
-            "title": "2027年考研19日至20日举行，教育部提醒诚信考试",
-            "summary": "教育部18日称2027年全国硕士研究生招生考试将于12月19日至20日举行，各项准备工作就绪，提醒考生诚信考试。"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/18/ARTI4alNBtcG7NIqnbrHOylE261218.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/18/ARTI4alNBtcG7NIqnbrHOylE261218.shtml",
-            "date": "2026-12-18",
-            "title": "2026年度电影贺岁档票房突破10亿元 岁末大银幕持续升温",
-            "summary": "截至12月17日下午16时，2026年度电影贺岁档票房已突破10亿元，随着多部重磅影片接连上映，岁末电影市场持续升温。"
-          }
-        ]
-      },
-      {
-        "id": "https://36kr.com/p/4116157524690690",
-        "updates": [
-          {
-            "sourceUrl": "https://36kr.com/p/4116157524690690",
-            "date": "2026-12-18",
-            "title": "不做“幼态”童装，「CHOPIYOPI」想给儿童户外服饰多一点想象力｜早期项目",
-            "summary": "2020年春节，疫情让都市家庭集中涌向山野。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.news.cn/local/20261218/edc21051d5c64f1eb760fa2470e6c207/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/local/20261218/edc21051d5c64f1eb760fa2470e6c207/c.html",
-            "date": "2026-12-18",
-            "title": "中央气象台发布暴雪黄色预警",
-            "summary": "中央气象台12月18日06时发布暴雪黄色预警-。"
-          }
-        ]
-      },
-      {
-        "id": "https://world.people.com.cn/n1/2026/1218/c1002-40853427.html",
-        "updates": [
-          {
-            "sourceUrl": "https://world.people.com.cn/n1/2026/1218/c1002-40853427.html",
-            "date": "2026-12-18",
-            "title": "武契奇重任塞尔维亚前进党主席",
-            "summary": "塞尔维亚前总统武契奇17日当选塞尔维亚前进党主席，重掌这一前执政党。"
-          }
-        ]
-      },
-      {
-        "id": "https://36kr.com/p/4116972321933312",
-        "updates": [
-          {
-            "sourceUrl": "https://36kr.com/p/4116972321933312",
-            "date": "2026-12-18",
-            "title": "张勇有了新工作，年薪1000万",
-            "summary": "采访中称自己很“懒”的张勇，开始越来越勤快。"
-          }
-        ]
-      },
-      {
-        "id": "https://36kr.com/p/4115690678503172",
-        "updates": [
-          {
-            "sourceUrl": "https://36kr.com/p/4115690678503172",
-            "date": "2026-12-17",
-            "title": "π1发布，机器人操作能力远超GPT，电商打包能连干5小时",
-            "summary": "12月16日晚，美国机器人模型企业Physical Intelligence（简称PI）正式发布了新一代机器人基…"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/17/ARTIRJANOESq3fKEy32w6aKo261217.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/17/ARTIRJANOESq3fKEy32w6aKo261217.shtml",
-            "date": "2026-12-17",
-            "title": "海南自贸港封关一周年 三项核心政策推动产业消费双升温",
-            "summary": "海南全岛封关运作迎来一周年，一系列自贸港核心政策从制度设计稳步转化为发展实效。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml",
-            "date": "2026-12-17",
-            "title": "最新天文研究：天基观测地球建模或助探寻类地宜居行星",
-            "summary": "如何在太阳系外寻找类地的宜居行星，长期以来一直广受关注。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/cul/2026/12-17/10750133.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-17/10750133.shtml",
-            "date": "2026-12-17",
-            "title": "问界以智慧科技点亮第三届华语音乐文学盛典",
-            "summary": "12月16日，第三届华语音乐文学盛典暨问界2026华语音乐文学之夜在重庆盛大启幕。"
-          }
-        ]
       }
     ],
+    "indices": [
+      {
+        "name": "上证指数",
+        "date": "2026-12-25",
+        "value": "3557.74",
+        "change": "-0.72%",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "date": "2026-12-25",
+        "value": "10310.05",
+        "change": "-1.60%",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "date": "2026-12-25",
+        "value": "2189.33",
+        "change": "-2.18%",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "marketRecap": {
+      "date": "2026-12-18",
+      "text": "沪指涨0.10%，深成指跌0.84%，创业板指跌1.19%，海南自贸、旅游酒店概念逆势走强，全市场超3700只个股下跌。",
+      "sourceUrl": "https://m.cnfin.com/gs-lb//zixun/20261218/4511039_1.html"
+    },
+    "offers": [
+      {
+        "brand": "武汉万象城",
+        "category": "mall",
+        "headline": "12月26日 周六 万象城金色之夜跨年派对",
+        "summary": "武汉万象城推出金色之夜跨年派对，呈现经典音乐秀和魔术表演；同日重点商圈还有团购券、满减让利、整点抽奖等消费福利。",
+        "conditions": "活动面向到店消费者，具体参与门店、券额、满减门槛和抽奖规则未在原文公布，需以万象城官方渠道或现场公示为准。",
+        "sourceUrl": "https://www.app.dawuhanapp.com/chengshi/p/46974867.html",
+        "certain": false,
+        "venue": "武汉万象城",
+        "claim": "原文未公布领券步骤；现场参与，具体以商场公示为准。",
+        "validity": {
+          "starts": "2026-12-26",
+          "ends": "2026-12-26",
+          "weekdays": [
+            "六"
+          ]
+        }
+      },
+      {
+        "brand": "楚河汉街",
+        "category": "mall",
+        "headline": "12月26日 周六 楚河汉街跨年音乐节",
+        "summary": "楚河汉街举办跨年音乐节，属于元旦迎新促消费活动中的商圈潮玩体验；全市重点商圈同步有团购券、满减让利及整点抽奖。",
+        "conditions": "音乐会参与方式、商圈团购券和满减券的领取入口、门槛与核销门店未在原文明确，需以楚河汉街或相关商圈官方渠道为准。",
+        "sourceUrl": "https://www.app.dawuhanapp.com/chengshi/p/46974867.html",
+        "certain": false,
+        "venue": "楚河汉街",
+        "claim": "原文未公布领券步骤；具体以活动主办方公示为准。",
+        "validity": {
+          "starts": "2026-12-26",
+          "ends": "2026-12-26",
+          "weekdays": [
+            "六"
+          ]
+        }
+      },
+      {
+        "brand": "江宸天街",
+        "category": "mall",
+        "headline": "12月26日 周六 江宸天街跨年市集",
+        "summary": "江宸天街举办跨年市集，并列入武汉元旦迎新促消费活动的商圈潮玩体验；全市重点商圈还投放团购券、满减让利和整点抽奖。",
+        "conditions": "市集摊位、团购券和满减券的领取渠道、面额、使用门槛及参与商家未在原文明确，需以江宸天街官方渠道或现场公示为准。",
+        "sourceUrl": "https://www.app.dawuhanapp.com/chengshi/p/46974867.html",
+        "certain": false,
+        "venue": "江宸天街",
+        "claim": "原文未公布领券步骤；具体以商场公示为准。",
+        "validity": {
+          "starts": "2026-12-26",
+          "ends": "2026-12-26",
+          "weekdays": [
+            "六"
+          ]
+        }
+      },
+      {
+        "brand": "武汉煨汤节",
+        "category": "dining",
+        "headline": "淘宝闪购会场红包",
+        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
+        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
+        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
+        "certain": true,
+        "venue": "武汉煨汤节参加餐厅",
+        "claim": "淘宝闪购 → 武汉煨汤节会场",
+        "validity": {
+          "starts": "2026-11-18",
+          "ends": "2027-02-21",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "publishedAt": "2026-12-26T02:27:15.253Z",
+    "aiUpdates": [],
+    "screenUpdates": [],
+    "calendar": [],
+    "wuhan": {
+      "date": "2026-12-26",
+      "weather": {
+        "condition": "晴",
+        "low": -1,
+        "high": 5,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [],
+      "outings": [
+        {
+          "title": "武汉博物馆秋冬季周末延时夜场",
+          "detail": "周末开放至20:30，可看普通展及文物展，如“浮生一日凉”等。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "hours": "周六、周日延时开放：9:00—20:30，20:00停止入馆",
+          "visit": {},
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        },
+        {
+          "title": "武汉博物馆周末夜场延时开放",
+          "detail": "周六、周日开放至20:30，20:00停止入馆，可晚间逛馆；同期有古代消夏文化展与北方草原壁画精品展。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "hours": "周六、周日9:00—20:30，20:00停止入馆",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        },
+        {
+          "title": "浮生一日凉——古代消夏文化展",
+          "detail": "汇集书画、玉器、瓷器、青铜器等200余件“清凉”文物，新上展王翚《修竹村居图》轴等名家作品。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        },
+        {
+          "title": "丹青遗韵 妙手生花——北方草原古代壁画艺术精品展",
+          "detail": "用壁画“摹制”技术复刻阿尔寨石窟、召庙壁画，可看北方草原不同时代壁画风貌。",
+          "starts": "2026-09-05",
+          "ends": "2026-12-31",
+          "place": "武汉博物馆",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
+        }
+      ],
+      "notes": []
+    },
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    }
+  },
+  {
+    "date": "2026-12-25",
+    "cutoffAt": "2026-12-25T02:39:55.379Z",
+    "calendar": [
+      "圣诞节"
+    ],
+    "stories": [
+      {
+        "category": "world",
+        "headline": "日本内阁通过2027财年预算案，规模创历史新高",
+        "summary": "日本政府25日在内阁会议上通过2027财年预算案，规模创历史新高，其中防卫费达13.3891万亿日元。",
+        "detail": "预算案以高额防卫支出为显著特征，后续还需提交国会审议，财政可持续性将成为争论焦点。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/25/ARTIWem4hNN1Q3KVB9QQyDD4261225.shtml",
+        "top": false,
+        "occurredAt": "2026-12-25",
+        "reportedAt": "2026-12-25T01:13:20.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "央行25日开展180亿元隔夜逆回购操作",
+        "summary": "央行25日以固定利率、数量招标方式开展180亿元隔夜逆回购，全额满足一级交易商需求，维护年末流动性平稳。",
+        "detail": "同日央行公告将以多重价位中标方式开展2000亿元1年期MLF操作，持续向银行体系投放中期流动性。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-25/10754548.shtml",
+        "top": false,
+        "occurredAt": "2026-12-25",
+        "reportedAt": "2026-12-25T01:39:32.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "日前召开的中央经济工作会议，提出做好2027年经济工作要把握好的几个重大问题。其中之一，就是“加强民生保障和促进共同富裕”",
+        "summary": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五-。",
+        "detail": "新华述评｜聚焦群众急难愁盼 扎实办好民生实事——学习领会中央经济工作会议精神述评之五-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/politics/20261225/6b42a672d660427197861624ae06719a/c.html",
+        "top": false,
+        "reportedAt": "2026-12-24T16:27:57.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "“商代青铜器三大发现”同台展出",
+        "summary": "12月23日，来自殷墟妇好墓、三星堆祭祀坑、新干大墓的商代青铜器在江西省博物馆同台展出。",
+        "detail": "12月23日，来自殷墟妇好墓、三星堆祭祀坑、新干大墓的商代青铜器在江西省博物馆同台展出。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/culture/20261225/58b45445cdbe4e0badadfadb36a41838/c.html",
+        "top": false,
+        "reportedAt": "2026-12-25T01:06:22.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "迈时光电拟投超17亿元扩产旋光片，瞄准AI光互连",
+        "summary": "苏州迈时光电创业板IPO近日（12月22日）获受理，拟募集资金35.05亿元。",
+        "detail": "苏州迈时光电创业板IPO近日（12月22日）获受理，拟募集资金35.05亿元。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4125991543968256",
+        "top": false,
+        "reportedAt": "2026-12-25T02:30:00.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "元首外交引领中美建设性战略稳定关系新进程",
+        "summary": "2026年是中美关系史上具有里程碑、标志性意义的大年。",
+        "detail": "2026年是中美关系史上具有里程碑、标志性意义的大年。",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1225/c1002-40857481.html",
+        "top": false,
+        "reportedAt": "2026-12-24T22:18:00.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "最高法印发人民法院工作发展“十五五”规划",
+        "summary": "最高人民法院近日印发《人民法院工作发展“十五五”规划（2026—2030年）》，明确未来五年司法服务保障经济社会发展的目标任务。",
+        "detail": "规划结合人民法院工作实际制定，旨在更好发挥司法职能作用，具体重点任务和配套措施待后续细化落实。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-25/10754583.shtml",
+        "top": false,
+        "occurredAt": "2026-12-25",
+        "reportedAt": "2026-12-25T02:10:48.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "12处世界风光，承包你的新年手机壁纸",
+        "summary": "2026年即将远去，你的回忆里留下了哪些风景呢。",
+        "detail": "2026年即将远去，你的回忆里留下了哪些风景呢。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/25/ARTI7nHm5Up4uMUn2Uud11KN261224.shtml",
+        "top": false,
+        "reportedAt": "2026-12-24T19:06:59.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "和音|稳健前行,当好世界经济增长的\"稳定锚\"",
+        "summary": "“中国号”巨轮将始终沿着正确航向破浪前行，以自身强大的发展韧性和高质量发展的扎实成效，持续当好世界经济增长的“稳…",
+        "detail": "“中国号”巨轮将始终沿着正确航向破浪前行，以自身强大的发展韧性和高质量发展的扎实成效，持续当好世界经济增长的“稳…",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1225/c1002-40857482.html",
+        "top": false,
+        "reportedAt": "2026-12-24T22:18:00.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "官宣！地铁22号线明起开通试运营",
+        "summary": "备受关注的地铁22号线（平谷线）终于等来啦。",
+        "detail": "备受关注的地铁22号线（平谷线）终于等来啦。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4127021685316096",
+        "top": false,
+        "reportedAt": "2026-12-25T02:24:34.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "17部门印发国家职业健康保护“十五五”规划",
+        "summary": "国家卫健委等17部门联合印发《国家职业健康保护“十五五”规划》，部署未来五年职业病防治和劳动者健康保护工作。",
+        "detail": "规划由职业病防治工作联席会议成员单位共同制定，体现多部门协同推进职业健康治理的机制安排。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/25/ARTIVS0jXLwuiTVmIQ8HWJyR261225.shtml",
+        "top": false,
+        "occurredAt": "2026-12-25",
+        "reportedAt": "2026-12-25T02:28:04.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "一针一线绽放光彩 贵州苗乡绣娘赶制羊年文创",
+        "summary": "绣娘们用一针一线，把民族的传统纹样融入国潮文创，让古老的苗族非遗技艺在海内外绽放光彩。",
+        "detail": "绣娘们用一针一线，把民族的传统纹样融入国潮文创，让古老的苗族非遗技艺在海内外绽放光彩。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/culture/20261225/c0e60a277d504f0ba43036173017794a/c.html",
+        "top": false,
+        "reportedAt": "2026-12-25T01:17:09.000Z"
+      }
+    ],
+    "publishedAt": "2026-12-25T02:40:10.613Z",
     "fuel": {
       "effective": "2026-11-27",
       "regular": 8.03,
@@ -1399,344 +1701,6 @@
       }
     ],
     "aiUpdates": [],
-    "screenUpdates": []
-  },
-  {
-    "date": "2026-12-24",
-    "cutoffAt": "2026-12-24T02:48:12.851Z",
-    "calendar": [],
-    "stories": [
-      {
-        "category": "world",
-        "headline": "韩国前总统尹锡悦政治资金案终审被判无罪",
-        "summary": "韩国大法院24日就前总统尹锡悦涉嫌违反《政治资金法》案作出终审无罪判决，终结该案司法程序。",
-        "detail": "这是尹锡悦相关案件中一项关键裁决。其另涉内乱案的审理仍在进行，本案终审结果可能影响韩国政局走向。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/24/ARTIUVzVHM5R08b88ASGtFFk261224.shtml",
-        "top": true,
-        "occurredAt": "2026-12-24T02:25:05+08:00",
-        "reportedAt": "2026-12-24T02:25:05.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "俄军宣布圣诞节期间在乌克兰前线实施48小时临时停火",
-        "summary": "俄国防部宣布自莫斯科时间24日零时至26日零时在乌克兰整条交火线临时停火，并计划新年和东正教圣诞再停火。",
-        "detail": "俄方称已指示部队全面停火，并将在12月31日至1月2日、1月6日至8日再实施两个48小时停火期。乌方此前未承诺对等停火。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/24/ARTIEeFAVkjw1oirVpjfsoWG261224.shtml",
-        "top": true,
-        "occurredAt": "2026-12-24T00:00:00+08:00",
-        "reportedAt": "2026-12-23T22:21:50.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "山西新绛一化工厂爆炸 5名工人失联1人轻伤",
-        "summary": "山西运城新绛县德鑫化工有限公司23日晚发生爆炸，造成5名工人失联、1名工人轻伤，救援和原因调查正在进行。",
-        "detail": "爆炸发生于23日22时10分左右，地点为新绛经济技术开发区。应急管理局24日通报了伤亡情况，现场救援、医疗救治和事故原因调查仍在进行。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/politics/20261224/cdd1719db24f42b795434b697edf434b/c.html",
-        "top": true,
-        "occurredAt": "2026-12-23T22:10:00+08:00"
-      },
-      {
-        "category": "markets",
-        "headline": "前11个月我国全行业对外直接投资10438.9亿元人民币",
-        "summary": "商务部、外汇局统计显示，2026年1-11月我国全行业对外直接投资10438.9亿元人民币，同比下降7.7%，美元计下降3.4%。",
-        "detail": "同期我国企业共向境外派出各类劳务人员46万人，较上年同期增加7.4万人；月末在外各类劳务人员70.6万人。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-24/10753975.shtml",
-        "top": false,
-        "occurredAt": "2026-12-24T02:25:55+08:00",
-        "reportedAt": "2026-12-24T02:25:55.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "NBA时隔24年再扩军 第31支球队落户拉斯维加斯",
-        "summary": "NBA时隔24年再次扩军，第31支球队将落户拉斯维加斯，联盟球队数量增至31支。",
-        "detail": "这是NBA自2004年夏洛特山猫加入后首次扩军。拉斯维加斯此前长期举办NBA夏季联赛和季中锦标赛，具备成熟的赛事承办基础。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10753979.shtml",
-        "top": false,
-        "occurredAt": "2026-12-24T02:33:49+08:00",
-        "reportedAt": "2026-12-24T02:33:49.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "美国11月PCE物价指数同比涨3.8%，维持三年多高位",
-        "summary": "美国商务部23日公布，11月个人消费支出价格指数同比上涨3.8%，维持在3年多来高位，核心PCE涨幅亦受关注。",
-        "detail": "该数据是美联储判断通胀走势的重要参考。通胀维持高位可能影响市场对后续货币政策路径的预期。",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1224/c1002-40856815.html",
-        "top": false,
-        "occurredAt": "2026-12-23T21:15:00+08:00",
-        "reportedAt": "2026-12-23T21:15:00.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "“吉祥方舟”的“护航者”",
-        "summary": "执行“和谐使命-2026”任务的中国海军“吉祥方舟”号医院船目前正在肯尼亚蒙巴萨港进行友好访问并提供医疗服务。",
-        "detail": "执行“和谐使命-2026”任务的中国海军“吉祥方舟”号医院船目前正在肯尼亚蒙巴萨港进行友好访问并提供医疗服务。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/photo/20261224/327d830cfc2d404f9604778218dfa5fe/c.html",
-        "top": false,
-        "reportedAt": "2026-12-24T00:43:26.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "SK海力士将向AI及半导体投资基金出资100亿美元",
-        "summary": "SK海力士公告将向新设AI及半导体投资基金出资13.4万亿韩元（100亿美元），计划2027年按季度现金缴付。",
-        "detail": "投资将通过设立外部基金间接进行，基金成立后SK海力士拟于2027年1月至12月期间按季度缴付出资款。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/newsflashes/4125429166166790?f=rss",
-        "top": false,
-        "occurredAt": "2026-12-24T07:50:00+08:00"
-      },
-      {
-        "category": "entertainment",
-        "headline": "CBA常规赛第17轮：浙江队客场险胜广州队 豪取五连胜",
-        "summary": "2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第17轮23日晚在广州进行。",
-        "detail": "2026-2027赛季中国男子篮球职业联赛(CBA)常规赛第17轮23日晚在广州进行。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-24/10753848.shtml",
-        "top": false,
-        "reportedAt": "2026-12-23T17:07:24.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "乌拉圭宣布2027年起对中国公民实施免签",
-        "summary": "乌拉圭政府23日宣布，自2027年1月1日起对持电子芯片普通护照、以旅游或商务目的短期赴乌的中国公民实施免签。",
-        "detail": "免签政策适用于从乌拉圭5个主要口岸入境的中国公民，具体停留期限等细则以乌方声明为准。",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1224/c1002-40856816.html",
-        "top": false,
-        "occurredAt": "2026-12-23T21:18:00+08:00",
-        "reportedAt": "2026-12-23T21:18:00.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "国家消防救援局通报五类严重火灾隐患整治进展：处理隐患8.6万处",
-        "summary": "国家消防救援局24日通报，五类严重火灾隐患整治以来累计受理举报投诉8.4万起，发现并处理隐患8.6万处，行政处罚5千起。",
-        "detail": "整治聚焦占堵“生命通道”、消防设施停用瘫痪、违规动火作业、未开展培训演练、多业态混合经营场所管理混乱等问题，累计下发责令整改通知书3.4万份。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/24/ARTIc5cL5UWl58uDYZ9GGxv1261224.shtml",
-        "top": false,
-        "occurredAt": "2026-12-24T02:23:40+08:00",
-        "reportedAt": "2026-12-24T02:23:40.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "剑桥科技1.78亿元竞得浙江剑桥33.33%股权",
-        "summary": "剑桥科技以1.78亿元公开竞拍竞得浙江剑桥33.33%股权，交易完成后浙江剑桥将由控股子公司变为全资子公司。",
-        "detail": "交易通过浙江产权交易所嘉兴分中心公开竞拍完成，转让方为嘉善县中新产业发展投资有限公司。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/newsflashes/4124998906794499",
-        "top": false,
-        "occurredAt": "2026-12-24T07:15:00+08:00"
-      }
-    ],
-    "publishedAt": "2026-12-24T02:48:34.384Z",
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    },
-    "wuhan": {
-      "date": "2026-12-24",
-      "weather": {
-        "condition": "毛毛雨",
-        "low": 6,
-        "high": 9,
-        "rain": 15,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [
-        {
-          "title": "2/6号线江汉路站D出入口临时封闭",
-          "detail": "12月24日运营开班至14:00临时封闭，配合施工保障乘客安全，具体以实际为准。",
-          "starts": "2026-12-24",
-          "ends": "2026-12-24",
-          "place": "2/6号线江汉路站D出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5379392199197419"
-        },
-        {
-          "title": "2/8号线街道口站B出入口临时封闭",
-          "detail": "因配合相关施工建设，2/8号线街道口B出入口临时封闭至12月25日，具体以实际为准。",
-          "starts": "2026-11-25",
-          "ends": "2026-12-25",
-          "place": "2/8号线街道口站B出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5368875798495525#1"
-        },
-        {
-          "title": "4号线青鱼嘴站A出入口临时封闭",
-          "detail": "因配合相关施工建设，4号线青鱼嘴A出入口临时封闭至12月25日，具体以实际为准。",
-          "starts": "2026-11-28",
-          "ends": "2026-12-25",
-          "place": "4号线青鱼嘴站A出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5368875798495525#1"
-        },
-        {
-          "title": "4/8号线岳家嘴站D出入口临时封闭",
-          "detail": "因配合相关施工建设，4/8号线岳家嘴D出入口临时封闭至12月25日，具体以实际为准。",
-          "starts": "2026-11-30",
-          "ends": "2026-12-25",
-          "place": "4/8号线岳家嘴站D出入口",
-          "source": "武汉地铁运营",
-          "sourceUrl": "https://weibo.com/2/detail/5368875798495525#1"
-        },
-        {
-          "title": "2号线广埠屯站J出入口临时封闭",
-          "detail": "因配合相关施工建设临时封闭，施工期间乘客需提前规划进出站路线，以现场实际为准。",
-          "starts": "2026-12-09",
-          "ends": "2027-01-08",
-          "place": "广埠屯站J出入口",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202612/t20261216_2894644.shtml#1"
-        }
-      ],
-      "outings": [
-        {
-          "title": "武汉博物馆周末夜游延时开放",
-          "detail": "周六、周日延时开放至20:30，可看古代消夏文化展上新书画，如王翚《修竹村居图》轴。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "hours": "周六、周日：9:00—20:30，20:00停止入馆",
-          "visit": {},
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        },
-        {
-          "title": "浮生一日凉——古代消夏文化展",
-          "detail": "汇集200余件清凉文物，本期轮换展出王翚《修竹村居图》轴、朱鹭《疏叶清风图》等。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "visit": {},
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        },
-        {
-          "title": "丹青遗韵 妙手生花——北方草原古代壁画艺术精品展",
-          "detail": "可欣赏以壁画摹制技术复刻的阿尔寨石窟壁画、召庙壁画等北方草原不同时代风貌。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "visit": {},
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        },
-        {
-          "title": "武汉博物馆秋冬季周末延时开放",
-          "detail": "周六、周日开放至20:30，可夜游“浮生一日凉”与北方草原壁画展。",
-          "starts": "2026-09-05",
-          "ends": "2026-12-31",
-          "place": "武汉博物馆",
-          "hours": "周六、周日9:00—20:30，20:00停止入馆",
-          "visit": {},
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260905_2843817.shtml#1"
-        }
-      ],
-      "notes": []
-    },
-    "indices": [
-      {
-        "name": "上证指数",
-        "value": "3619.74",
-        "change": "+0.10%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "value": "10722.55",
-        "change": "-0.84%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "value": "2338.39",
-        "change": "-1.19%",
-        "date": "2026-12-18",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "marketRecap": {
-      "date": "2026-12-18",
-      "text": "沪指涨0.10%，深成指跌0.84%，创业板指跌1.19%，海南自贸、旅游酒店概念逆势走强，全市场超3700只个股下跌。",
-      "sourceUrl": "https://m.cnfin.com/gs-lb//zixun/20261218/4511039_1.html"
-    },
-    "offers": [
-      {
-        "brand": "盒马鲜生",
-        "category": "supermarket",
-        "headline": "12月23日盒马满30元随机立减最高5元（武汉农商行信用卡）",
-        "summary": "武汉农商行汉卡信用卡持卡人在盒马场景通过支付宝付款，单笔实付满30元可随机立减最高5元；每周一至周四、周六、周日可用，今日周三适用。",
-        "conditions": "需使用武汉农商行汉卡信用卡，且为专项装修分期卡、专项车位分期卡等不具备消费功能卡片除外；通过盒马APP、支付宝端内盒马小程序或盒马线下门店支付宝付款；每活动日限1次、每月限5次，名额有限先到先得；淘宝闪购盒马、淘宝盒马官方旗舰店、盒马集市、跨境及非自营云超商家等场景不适用。",
-        "sourceUrl": "https://www.whrcbank.com/p1/HomeNewsRecommendation/20261106/84166.html#1",
-        "certain": true,
-        "venue": "武汉指定盒马门店：首义店、凯德广场西城店、联投广场店、前进四路店、龙湖江宸天街店、万家汇店、岳家嘴店、世界城店、珞狮路店、世茂滨江店、龙阳大道店、徐东新世界、壹方店；实际以收银台可享受为准。",
-        "claim": "在盒马APP、支付宝端内盒马小程序或武汉指定盒马线下门店，使用支付宝选择武汉农商行信用卡付款；线下须用盒马APP付款码并通过支付宝渠道扣款。",
-        "validity": {
-          "starts": "2026-11-03",
-          "ends": "2026-12-31",
-          "weekdays": [
-            "一",
-            "二",
-            "三",
-            "四",
-            "六",
-            "日"
-          ]
-        }
-      },
-      {
-        "brand": "武汉煨汤节",
-        "category": "dining",
-        "headline": "淘宝闪购会场红包",
-        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
-        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
-        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
-        "certain": true,
-        "venue": "武汉煨汤节参加餐厅",
-        "claim": "淘宝闪购 → 武汉煨汤节会场",
-        "validity": {
-          "starts": "2026-11-18",
-          "ends": "2027-02-21",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ],
-    "aiUpdates": [
-      {
-        "product": "ComfyUI",
-        "title": "ComfyUI v0.50.0",
-        "summary": "Support bundled DFlash M8/M16 decoding for Qwen by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/18078",
-        "releasedAt": "2026-12-23T23:44:35Z",
-        "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0"
-      },
-      {
-        "product": "Claude Code",
-        "title": "Claude Code v2.1.357",
-        "releasedAt": "2026-12-23T03:05:04Z",
-        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
-      }
-    ],
     "screenUpdates": []
   }
 ]
