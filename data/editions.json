@@ -2,6 +2,7 @@
   {
     "date": "2026-12-29",
     "cutoffAt": "2026-12-29T04:16:51.704Z",
+    "calendar": [],
     "stories": [
       {
         "category": "domestic",
@@ -132,6 +133,7 @@
         "reportedAt": "2026-12-29T01:42:22.000Z"
       }
     ],
+    "publishedAt": "2026-12-29T04:17:12.174Z",
     "storyThreads": [
       {
         "id": "https://news.cctv.com/2026/12/23/ARTIh67GwQuTuTZbR8FwZoUR261223.shtml",
@@ -1246,59 +1248,13 @@
         ]
       }
     ],
-    "indices": [
-      {
-        "name": "上证指数",
-        "value": "3553.67",
-        "change": "-0.11%",
-        "date": "2026-12-28",
-        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
-      },
-      {
-        "name": "深证成指",
-        "value": "10274.88",
-        "change": "-0.34%",
-        "date": "2026-12-28",
-        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
-      },
-      {
-        "name": "创业板指",
-        "value": "2194.40",
-        "change": "+0.23%",
-        "date": "2026-12-28",
-        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
-      }
-    ],
-    "offers": [
-      {
-        "brand": "武汉煨汤节",
-        "category": "dining",
-        "headline": "淘宝闪购会场红包",
-        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
-        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
-        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
-        "certain": true,
-        "venue": "武汉煨汤节参加餐厅",
-        "claim": "淘宝闪购 → 武汉煨汤节会场",
-        "validity": {
-          "starts": "2026-11-18",
-          "ends": "2027-02-21",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ],
-    "publishedAt": "2026-12-29T04:17:12.174Z",
-    "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
     "wuhan": {
       "date": "2026-12-29",
       "weather": {
@@ -1355,13 +1311,57 @@
       ],
       "notes": []
     },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "indices": [
+      {
+        "name": "上证指数",
+        "value": "3553.67",
+        "change": "-0.11%",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
+      },
+      {
+        "name": "深证成指",
+        "value": "10274.88",
+        "change": "-0.34%",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
+      },
+      {
+        "name": "创业板指",
+        "value": "2194.40",
+        "change": "+0.23%",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
+      }
+    ],
+    "offers": [
+      {
+        "brand": "武汉煨汤节",
+        "category": "dining",
+        "headline": "淘宝闪购会场红包",
+        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
+        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
+        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
+        "certain": true,
+        "venue": "武汉煨汤节参加餐厅",
+        "claim": "淘宝闪购 → 武汉煨汤节会场",
+        "validity": {
+          "starts": "2026-11-18",
+          "ends": "2027-02-21",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "aiUpdates": [],
+    "screenUpdates": []
   },
   {
     "date": "2026-12-28",
