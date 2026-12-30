@@ -1,140 +1,265 @@
 [
   {
-    "date": "2026-12-29",
-    "cutoffAt": "2026-12-29T04:16:51.704Z",
-    "calendar": [],
+    "date": "2026-12-30",
+    "cutoffAt": "2026-12-30T02:49:47.807Z",
     "stories": [
       {
         "category": "domestic",
-        "headline": "全国单抗类药物联盟集采开标",
-        "summary": "单抗类药物首次全国联盟集采在合肥开标，涉及8个品种，覆盖肿瘤、自身免疫与骨代谢领域，将重塑超300亿元市场格局。",
-        "detail": "本次集采品种包括阿达木单抗、贝伐珠单抗、地舒单抗（120mg/60mg）、利妥昔单抗、曲妥珠单抗、托珠单抗及英夫利西单抗注射剂。据摩熵药筛，这8个品种2025年医疗机构与实体药店销售额合计350.55亿元。中选规则分两步核算采购量，市场普遍判断降幅或较化药集采温和。（据36氪快讯转引一财报道）",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/29/ARTIIYESEQuMKMQ4ILbrDIs6261229.shtml",
-        "top": true,
-        "occurredAt": "2026-12-29T09:30:00+08:00",
-        "reportedAt": "2026-12-29T03:23:30.000Z"
+        "headline": "贵州大数据产业集团副总经理邓龙江接受审查调查",
+        "summary": "贵州大数据产业集团有限公司党委委员、副总经理邓龙江涉嫌严重违纪违法，正接受省纪委监委审查调查，涉事人已被纳入案件程序。",
+        "detail": "贵州省纪委监委12月30日发布消息，案件系纪律审查和监察调查，目前尚无进一步处理结果；该集团为贵州地方大数据产业平台企业。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-30/10757042.shtml",
+        "top": false,
+        "occurredAt": "2026-12-30",
+        "reportedAt": "2026-12-30T02:28:02.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "月之暗面发布Kimi生命科学套件，开放模型权重对接科研场景",
+        "summary": "月之暗面推出Kimi生命科学套件，集成20项科研技能和10余个生物医学数据库，面向药物靶点评估、组学分析等任务。",
+        "detail": "该套件旨在让科研人员无需自行训练模型即可使用，覆盖蛋白质设计、科研绘图、论文撰写等功能；公司同时表示持续开放模型权重，面向科研创新场景。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/newsflashes/4134109992953350",
+        "top": false,
+        "occurredAt": "2026-12-30"
       },
       {
         "category": "world",
-        "headline": "巴加墨三国外长就古巴局势发表联合声明",
-        "summary": "巴西、加拿大、墨西哥三国外长28日联合声明，对美国当天军事打击古巴后的局势深表关切，呼吁各方克制并通过外交途径解决危机。",
-        "detail": "声明呼吁缓和局势、通过外交途径解决危机。此前，联合国秘书长古特雷斯28日谴责美国对古巴的军事打击并呼吁各方最大限度克制。应中俄要求，联合国安理会定于29日就古巴局势举行紧急会议。",
+        "headline": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
+        "summary": "据日本时事通讯社报道，日本数字厅28日表示，由于日本政府信息系统遭非法访问，约6.1万条个人信息可能泄露。",
+        "detail": "据日本时事通讯社报道，日本数字厅28日表示，由于日本政府信息系统遭非法访问，约6.1万条个人信息可能泄露。",
         "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/29/ARTIRjix4pT0d1K5lGF40yNx261229.shtml",
-        "top": true,
-        "occurredAt": "2026-12-28T12:00:00-05:00",
-        "reportedAt": "2026-12-29T02:33:50.000Z"
+        "sourceUrl": "https://news.cctv.com/2026/12/30/ARTIhKJrYuvfnDPFQO4zV8Di261230.shtml",
+        "top": false,
+        "reportedAt": "2026-12-30T02:20:52.000Z"
       },
       {
-        "category": "markets",
-        "headline": "以旧换新全年带动销售超2.4万亿元",
-        "summary": "商务部披露，今年消费品以旧换新政策带动相关商品销售超2.4万亿元，惠及超3亿人次，较前期披露的2.2万亿元进一步扩大。",
-        "detail": "此前商务部在12月23日发布的数据显示，前11个月以旧换新带动相关销售超2.2万亿元。全年口径进一步增至超2.4万亿元，惠及超3亿人次，显示政策对消费的拉动持续显现。",
+        "category": "entertainment",
+        "headline": "千年诗韵，四海知音｜总台大型跨文化交流节目《中国诗词大会· 国际专场》即将开播",
+        "summary": "中央广播电视总台依托走过十季的《中国诗词大会》品牌，联合教育部、国家语言文字工作委员会，推出大型跨文化交流节目《…",
+        "detail": "中央广播电视总台依托走过十季的《中国诗词大会》品牌，联合教育部、国家语言文字工作委员会，推出大型跨文化交流节目《…",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/30/ARTITskGPR2lFSO6KLfo9ZuU261230.shtml",
+        "top": false,
+        "reportedAt": "2026-12-30T02:31:57.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "安理会讨论古巴局势 古代表呼吁阻止美进一步侵犯",
+        "summary": "联合国安理会29日就古巴局势举行紧急会议，联合国秘书长古特雷斯在讲话中再次谴责美国对古巴的军事打击，古巴代表呼吁…",
+        "detail": "联合国安理会29日就古巴局势举行紧急会议，联合国秘书长古特雷斯在讲话中再次谴责美国对古巴的军事打击，古巴代表呼吁…",
         "source": "人民网",
-        "sourceUrl": "https://finance.people.com.cn/n1/2026/1229/c1004-40859473.html",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1230/c1002-40860217.html",
         "top": false,
-        "occurredAt": "2026-12-28T20:13:00+08:00",
-        "reportedAt": "2026-12-28T22:13:00.000Z",
-        "thread": "https://news.cctv.com/2026/12/23/ARTIh67GwQuTuTZbR8FwZoUR261223.shtml"
-      },
-      {
-        "category": "entertainment",
-        "headline": "CBA山西队主场31分大胜福建，收获三连胜",
-        "summary": "12月28日CBA常规赛第19轮，山西汾酒队主场99比68大胜福建晋江文旅队，收获三连胜，战绩升至14胜5负。",
-        "detail": "本场比赛在山西太原进行，山西队以31分优势取胜，续写连胜势头，战绩提升至14胜5负，继续在联赛中保持竞争力。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756382.shtml",
-        "top": false,
-        "occurredAt": "2026-12-28T21:00:00+08:00",
-        "reportedAt": "2026-12-29T01:28:13.000Z"
+        "reportedAt": "2026-12-29T22:13:00.000Z"
       },
       {
         "category": "markets",
-        "headline": "高盛预计2027年美股大幅震荡、至少一次重挫",
-        "summary": "高盛全球对冲基金业务主管预计2027年美股将“跷跷板”式震荡，至少经历一次显著回调，盈利增速与GDP增速双双放缓。",
-        "detail": "Pasquariello预计2027年美国GDP增速从2.8%降至2.0%，标普500每股盈利增速从30%降至18%，并指出政府支出与基础设施建设增长脉冲见顶、信用风险积聚和网络安全等新风险。他提示信用债、地缘政治与财政是主要担忧。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/p/4132761967634178",
-        "top": false,
-        "occurredAt": "2026-12-29T12:06:00+08:00",
-        "reportedAt": "2026-12-29T04:06:31.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "甘肃敦煌：打造灯会迎新年",
-        "summary": "连日来，在甘肃敦煌夜市，工人正加紧布置2027敦煌灯会的特色彩灯。",
-        "detail": "连日来，在甘肃敦煌夜市，工人正加紧布置2027敦煌灯会的特色彩灯。",
+        "headline": "4项贷款贴息政策延续实施",
+        "summary": "新华鲜报｜持续发力促内需 财金协同政策再优化-。",
+        "detail": "新华鲜报｜持续发力促内需 财金协同政策再优化-。",
         "source": "新华网",
-        "sourceUrl": "https://www.news.cn/culture/20261229/064b4a1a611949a3a16752f3203795b5/c.html",
+        "sourceUrl": "https://www.news.cn/fortune/20261230/aab9b5b30da64b21bdf2652d8cc90fff/c.html",
         "top": false,
-        "reportedAt": "2026-12-29T01:24:50.000Z"
+        "reportedAt": "2026-12-29T16:00:04.000Z"
       },
       {
         "category": "domestic",
-        "headline": "中国电信集团许洪接受审查调查",
-        "summary": "中国电信集团云网运营部原副总经理许洪涉嫌严重违纪违法，正接受驻中国电信纪检监察组纪律审查和呼伦贝尔市监委监察调查。",
-        "detail": "据中央纪委国家监委驻中国电信纪检监察组、内蒙古自治区纪委监委消息，许洪涉嫌严重违纪违法，目前正接受纪律审查和监察调查。",
+        "headline": "我国平台经济首个强制性国家标准发布，压实平台资质审核公示责任",
+        "summary": "市场监管总局批准发布网络交易平台履行主体资质审核公示义务强制性国家标准，明确入驻核验、动态监测和异常处置要求。",
+        "detail": "标准由全国平台经济治理标准化技术委员会研制，是对《电子商务法》《网络交易监督管理办法》等规定的细化，将法定义务转化为可操作、可核验、可追责的技术要求，平台需强化对“幽灵店铺”等虚假资质问题的治理。",
         "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-29/10756451.shtml",
+        "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
         "top": false,
-        "occurredAt": "2026-12-29T10:45:00+08:00",
-        "reportedAt": "2026-12-29T02:45:58.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "巴西总统呼吁安理会立即召开会议",
-        "summary": "巴西总统卢拉呼吁安理会立即召开会议-。",
-        "detail": "巴西总统卢拉呼吁安理会立即召开会议-。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/world/20261229/70c3cd8aa44641d09840884e26dbfab1/c.html",
-        "top": false,
-        "reportedAt": "2026-12-29T02:28:25.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "方源资本收购精品咖啡品牌M Stand，估值约25亿元",
-        "summary": "方源资本收购精品咖啡品牌M Stand，估值约25亿元，2026年营收约20亿元、净利润接近2亿元，这是又一起咖啡品牌并购。",
-        "detail": "据36氪从多个独立信源获悉，交易估值约25亿元，易凯资本担任独家财务顾问，对应市盈率近15倍。这是继博裕资本收购星巴克中国控股权、大钲资本收购蓝瓶咖啡之后又一起咖啡品牌并购案例。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/newsflashes/4132689679099394",
-        "top": false,
-        "occurredAt": "2026-12-29T10:29:00+08:00"
-      },
-      {
-        "category": "world",
-        "headline": "巴西、加拿大、墨西哥就古巴局势发表联合声明",
-        "summary": "巴西、加拿大、墨西哥三国外交部长28日就古巴局势发表联合声明，对美国当天对古巴实施军事打击后的局势深表关切，呼吁…",
-        "detail": "巴西、加拿大、墨西哥三国外交部长28日就古巴局势发表联合声明，对美国当天对古巴实施军事打击后的局势深表关切，呼吁…",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1229/c1002-40859855.html",
-        "top": false,
-        "reportedAt": "2026-12-29T02:08:00.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "天津发布积分落户新规，2027年1月1日起施行",
-        "summary": "天津市人民政府印发《天津市积分落户管理办法》，明确申请条件与办理流程，自2027年1月1日起施行，有效期5年。",
-        "detail": "新规对积分落户的申请条件、办理流程等事项作出明确安排，自2027年1月1日起施行，有效期5年，将影响在津人员的落户路径。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-29/10756485.shtml",
-        "top": false,
-        "occurredAt": "2026-12-29T11:50:00+08:00",
-        "reportedAt": "2026-12-29T03:50:04.000Z"
+        "occurredAt": "2026-12-30",
+        "reportedAt": "2026-12-30T02:28:12.000Z"
       },
       {
         "category": "entertainment",
-        "headline": "圆明园第六届文创设计大赛成果展举行",
-        "summary": "12月27日，圆明园第六届文创设计大赛成果展在北京圆明园博物馆正觉寺内举行。",
-        "detail": "12月27日，圆明园第六届文创设计大赛成果展在北京圆明园博物馆正觉寺内举行。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/culture/20261229/9e511ef61c8e4701b10f182b15fee5d5/c.html",
+        "headline": "距今约2700年 我国最早古琴实物修复后首次亮相",
+        "summary": "12月29日，我国考古发现年代最早的古琴实物——旁晨琴完成保护修复，正式亮相湖北省博物馆“大音希声——湖北出土周…",
+        "detail": "12月29日，我国考古发现年代最早的古琴实物——旁晨琴完成保护修复，正式亮相湖北省博物馆“大音希声——湖北出土周…",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10756951.shtml",
         "top": false,
-        "reportedAt": "2026-12-29T01:42:22.000Z"
+        "reportedAt": "2026-12-29T16:41:05.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "按摩理疗机器人公司风暴智能完成近亿元两轮融资",
+        "summary": "风暴智能连续完成Pre-A及Pre-A+轮融资，累计近亿元，资金将用于人体交互模型和按摩机器人商业化。",
+        "detail": "Pre-A轮由启赋资本、金沙江创投领投，Pre-A+轮由清智资本领投；公司表示已累计部署约400台设备，计划在2027年1月美国CES发布面向酒店、健身房和家庭的产品。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4134121137939972",
+        "top": false,
+        "occurredAt": "2026-12-30",
+        "reportedAt": "2026-12-30T02:47:13.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "美国联邦航空局解除对古巴部分空域的禁飞令",
+        "summary": "美国联邦航空局29日发布最新航行通告，不再限制美国民航航班进入包括古巴首都哈瓦那上空在内的部分空域，但对古巴东部…",
+        "detail": "美国联邦航空局29日发布最新航行通告，不再限制美国民航航班进入包括古巴首都哈瓦那上空在内的部分空域，但对古巴东部…",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1230/c1002-40860215.html",
+        "top": false,
+        "reportedAt": "2026-12-29T22:11:00.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "1.77万亿元、9.56亿元……透过2025年度审计整改报告看“整改成效”",
+        "summary": "29日，审计署向十四届全国人大常委会第二十六次会议，报告了2025年度中央预算执行和其他财政收支审计查出问题整改情况。",
+        "detail": "29日，审计署向十四届全国人大常委会第二十六次会议，报告了2025年度中央预算执行和其他财政收支审计查出问题整改情况。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/30/ARTIbtKO78V8Lw3wf3nArTQH261230.shtml",
+        "top": false,
+        "reportedAt": "2026-12-30T02:38:48.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "明年起我国调整部分商品关税 如何惠及产业和居民",
+        "summary": "2027年1月1日起我国调整部分商品关税税率税目——关税调整从哪些方面惠及产业和居民-。",
+        "detail": "2027年1月1日起我国调整部分商品关税税率税目——关税调整从哪些方面惠及产业和居民-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/fortune/20261230/739e590ab4fc4a42b0db521391dbdd39/c.html",
+        "top": false,
+        "reportedAt": "2026-12-29T23:24:21.000Z"
       }
     ],
-    "publishedAt": "2026-12-29T04:17:12.174Z",
     "storyThreads": [
+      {
+        "id": "https://www.chinanews.com.cn/gn/2026/12-30/10757042.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-30/10757042.shtml",
+            "date": "2026-12-30",
+            "title": "贵州大数据产业集团副总经理邓龙江接受审查调查",
+            "summary": "贵州大数据产业集团有限公司党委委员、副总经理邓龙江涉嫌严重违纪违法，正接受省纪委监委审查调查，涉事人已被纳入案件程序。"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/newsflashes/4134109992953350",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/newsflashes/4134109992953350",
+            "date": "2026-12-30",
+            "title": "月之暗面发布Kimi生命科学套件，开放模型权重对接科研场景",
+            "summary": "月之暗面推出Kimi生命科学套件，集成20项科研技能和10余个生物医学数据库，面向药物靶点评估、组学分析等任务。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/30/ARTIhKJrYuvfnDPFQO4zV8Di261230.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/30/ARTIhKJrYuvfnDPFQO4zV8Di261230.shtml",
+            "date": "2026-12-30",
+            "title": "日本政府信息系统遭非法访问 约6.1万条个人信息疑泄露",
+            "summary": "据日本时事通讯社报道，日本数字厅28日表示，由于日本政府信息系统遭非法访问，约6.1万条个人信息可能泄露。"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/30/ARTITskGPR2lFSO6KLfo9ZuU261230.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/30/ARTITskGPR2lFSO6KLfo9ZuU261230.shtml",
+            "date": "2026-12-30",
+            "title": "千年诗韵，四海知音｜总台大型跨文化交流节目《中国诗词大会· 国际专场》即将开播",
+            "summary": "中央广播电视总台依托走过十季的《中国诗词大会》品牌，联合教育部、国家语言文字工作委员会，推出大型跨文化交流节目《…"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1230/c1002-40860217.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1230/c1002-40860217.html",
+            "date": "2026-12-30",
+            "title": "安理会讨论古巴局势 古代表呼吁阻止美进一步侵犯",
+            "summary": "联合国安理会29日就古巴局势举行紧急会议，联合国秘书长古特雷斯在讲话中再次谴责美国对古巴的军事打击，古巴代表呼吁…"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/fortune/20261230/aab9b5b30da64b21bdf2652d8cc90fff/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/fortune/20261230/aab9b5b30da64b21bdf2652d8cc90fff/c.html",
+            "date": "2026-12-30",
+            "title": "4项贷款贴息政策延续实施",
+            "summary": "新华鲜报｜持续发力促内需 财金协同政策再优化-。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-30/10757038.shtml",
+            "date": "2026-12-30",
+            "title": "我国平台经济首个强制性国家标准发布，压实平台资质审核公示责任",
+            "summary": "市场监管总局批准发布网络交易平台履行主体资质审核公示义务强制性国家标准，明确入驻核验、动态监测和异常处置要求。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.chinanews.com.cn/cul/2026/12-30/10756951.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://www.chinanews.com.cn/cul/2026/12-30/10756951.shtml",
+            "date": "2026-12-30",
+            "title": "距今约2700年 我国最早古琴实物修复后首次亮相",
+            "summary": "12月29日，我国考古发现年代最早的古琴实物——旁晨琴完成保护修复，正式亮相湖北省博物馆“大音希声——湖北出土周…"
+          }
+        ]
+      },
+      {
+        "id": "https://36kr.com/p/4134121137939972",
+        "updates": [
+          {
+            "sourceUrl": "https://36kr.com/p/4134121137939972",
+            "date": "2026-12-30",
+            "title": "按摩理疗机器人公司风暴智能完成近亿元两轮融资",
+            "summary": "风暴智能连续完成Pre-A及Pre-A+轮融资，累计近亿元，资金将用于人体交互模型和按摩机器人商业化。"
+          }
+        ]
+      },
+      {
+        "id": "https://world.people.com.cn/n1/2026/1230/c1002-40860215.html",
+        "updates": [
+          {
+            "sourceUrl": "https://world.people.com.cn/n1/2026/1230/c1002-40860215.html",
+            "date": "2026-12-30",
+            "title": "美国联邦航空局解除对古巴部分空域的禁飞令",
+            "summary": "美国联邦航空局29日发布最新航行通告，不再限制美国民航航班进入包括古巴首都哈瓦那上空在内的部分空域，但对古巴东部…"
+          }
+        ]
+      },
+      {
+        "id": "https://news.cctv.com/2026/12/30/ARTIbtKO78V8Lw3wf3nArTQH261230.shtml",
+        "updates": [
+          {
+            "sourceUrl": "https://news.cctv.com/2026/12/30/ARTIbtKO78V8Lw3wf3nArTQH261230.shtml",
+            "date": "2026-12-30",
+            "title": "1.77万亿元、9.56亿元……透过2025年度审计整改报告看“整改成效”",
+            "summary": "29日，审计署向十四届全国人大常委会第二十六次会议，报告了2025年度中央预算执行和其他财政收支审计查出问题整改情况。"
+          }
+        ]
+      },
+      {
+        "id": "https://www.news.cn/fortune/20261230/739e590ab4fc4a42b0db521391dbdd39/c.html",
+        "updates": [
+          {
+            "sourceUrl": "https://www.news.cn/fortune/20261230/739e590ab4fc4a42b0db521391dbdd39/c.html",
+            "date": "2026-12-30",
+            "title": "明年起我国调整部分商品关税 如何惠及产业和居民",
+            "summary": "2027年1月1日起我国调整部分商品关税税率税目——关税调整从哪些方面惠及产业和居民-。"
+          }
+        ]
+      },
       {
         "id": "https://news.cctv.com/2026/12/23/ARTIh67GwQuTuTZbR8FwZoUR261223.shtml",
         "updates": [
@@ -1108,146 +1233,260 @@
             "summary": "中央网信办专项行动集中整治五类虚假人设问题，累计清理违法违规短视频30.1万余条，处置账号6.4万余个。"
           }
         ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/gj/2026/12-22/10752698.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-22/10752698.shtml",
-            "date": "2026-12-22",
-            "title": "黄仁勋年终信再致歉，承诺重赢员工信任",
-            "summary": "英伟达CEO黄仁勋在年终内部信中就公司接连风波向员工道歉，承诺竭尽全力重新赢得信任。"
-          }
-        ]
-      },
-      {
-        "id": "https://36kr.com/p/4122827504259072",
-        "updates": [
-          {
-            "sourceUrl": "https://36kr.com/p/4122827504259072",
-            "date": "2026-12-22",
-            "title": "长实32.8亿港元竞得香港沙田石门宅地，四年来首投官地",
-            "summary": "长实以32.8亿港元中标香港沙田石门住宅地，楼面呎价约6000港元，为四年来首次投得香港官地。"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/22/ARTIZGB6du2wAAjt5waZ8bev261222.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/22/ARTIZGB6du2wAAjt5waZ8bev261222.shtml",
-            "date": "2026-12-22",
-            "title": "万芾“花鸟世界”中的二十四节气：冬至",
-            "summary": "冬至，标志着“数九寒天”的开始，起源于周朝，曾作为新年岁首；汉代起成为节日，有“冬至大如年”之说。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.news.cn/world/20261222/1952adc615e84b958f92adb275939003/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/world/20261222/1952adc615e84b958f92adb275939003/c.html",
-            "date": "2026-12-22",
-            "title": "伊朗称对科威特境内美军基地发动导弹打击",
-            "summary": "伊朗革命卫队称22日对科威特境内美军基地“爱国者”系统发动导弹打击，科威特军方称正应对导弹和无人机袭击。"
-          }
-        ]
-      },
-      {
-        "id": "https://finance.people.com.cn/n1/2026/1222/c1004-40855315.html",
-        "updates": [
-          {
-            "sourceUrl": "https://finance.people.com.cn/n1/2026/1222/c1004-40855315.html",
-            "date": "2026-12-22",
-            "title": "\"十五五\"开好局起好步|深圳,打造AI\"雁阵\"",
-            "summary": "走进深圳湾畔的深圳人才公园，一家由人形机器人运营的咖啡店前排起了长队。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.news.cn/photo/20261222/7cb2d99727b04fad8a4abcf43d25e136/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/photo/20261222/7cb2d99727b04fad8a4abcf43d25e136/c.html",
-            "date": "2026-12-22",
-            "title": "湖北鹤峰国道岩壁安装防护网消除落石隐患",
-            "summary": "湖北鹤峰县工人在国道和省道悬崖岩壁安装防护网，消除落石隐患，保障冬季山区道路通行安全。"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/22/ARTIwCXIwlwpoqXyNpYIb3nT261221.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/22/ARTIwCXIwlwpoqXyNpYIb3nT261221.shtml",
-            "date": "2026-12-22",
-            "title": "三部门推动高雅艺术进校园活动 累计覆盖学校1.35万所",
-            "summary": "记者从教育部获悉，高雅艺术进校园活动自开展以来，国家层面组织美育实践活动累计达5500余场，覆盖全国31个省（区…"
-          }
-        ]
-      },
-      {
-        "id": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIOg23fDvYtLbNEiHy3DJI261221.shtml",
-            "date": "2026-12-21",
-            "title": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
-            "summary": "伊朗海军21日凌晨称，一艘油轮擅自进入霍尔木兹海峡以东限制区域后触雷起火。"
-          },
-          {
-            "sourceUrl": "https://world.people.com.cn/n1/2026/1214/c1002-40850920.html",
-            "date": "2026-12-14",
-            "title": "一艘正驶出霍尔木兹海峡的油轮遭袭",
-            "summary": "英国海上贸易行动办公室14日称，一艘正驶出霍尔木兹海峡的油轮被一枚不明发射物击中，导致船上起火。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml",
-            "date": "2026-12-21",
-            "title": "12月LPR报价出炉：1年期3.0%、5年期以上3.5%",
-            "summary": "央行授权全国银行间同业拆借中心公布12月LPR报价，1年期3.0%、5年期以上3.5%，延续前期水平。"
-          }
-        ]
-      },
-      {
-        "id": "https://www.news.cn/sports/20261221/e5ecc687a1894f9f9bf057bc52512c2b/c.html",
-        "updates": [
-          {
-            "sourceUrl": "https://www.news.cn/sports/20261221/e5ecc687a1894f9f9bf057bc52512c2b/c.html",
-            "date": "2026-12-21",
-            "title": "维塔尔·海宁不再担任中国男排主教练",
-            "summary": "海宁不再担任中国男排主教练-。"
-          }
-        ]
-      },
-      {
-        "id": "https://news.cctv.com/2026/12/21/ARTIWLyoiAcseh2qGrIkOFs9261221.shtml",
-        "updates": [
-          {
-            "sourceUrl": "https://news.cctv.com/2026/12/21/ARTIWLyoiAcseh2qGrIkOFs9261221.shtml",
-            "date": "2026-12-21",
-            "title": "大国元首外交，跨山越海再谱新篇",
-            "summary": "时值岁末，二十国集团领导人第二十一次峰会在美国海滨城市迈阿密举行。"
-          }
-        ]
-      },
-      {
-        "id": "https://36kr.com/newsflashes/4121292725211144",
-        "updates": [
-          {
-            "sourceUrl": "https://36kr.com/newsflashes/4121292725211144",
-            "date": "2026-12-21",
-            "title": "华翊量子完成数亿元B轮股权增资",
-            "summary": "离子阱量子计算企业华翊量子21日宣布完成数亿元B轮增资，深创投、华控基金联合领投。"
-          }
-        ]
       }
     ],
+    "indices": [
+      {
+        "name": "上证指数",
+        "value": "3553.67",
+        "change": "-0.11%",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
+      },
+      {
+        "name": "深证成指",
+        "value": "10274.88",
+        "change": "-0.34%",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
+      },
+      {
+        "name": "创业板指",
+        "value": "2194.40",
+        "change": "+0.23%",
+        "date": "2026-12-28",
+        "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
+      }
+    ],
+    "offers": [
+      {
+        "brand": "武汉煨汤节",
+        "category": "dining",
+        "headline": "淘宝闪购会场红包",
+        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
+        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
+        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
+        "certain": true,
+        "venue": "武汉煨汤节参加餐厅",
+        "claim": "淘宝闪购 → 武汉煨汤节会场",
+        "validity": {
+          "starts": "2026-11-18",
+          "ends": "2027-02-21",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "publishedAt": "2026-12-30T02:50:08.054Z",
+    "aiUpdates": [],
+    "screenUpdates": [],
+    "calendar": [],
+    "wuhan": {
+      "date": "2026-12-30",
+      "weather": {
+        "condition": "阴",
+        "low": 7,
+        "high": 14,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [],
+      "outings": [
+        {
+          "title": "楚火映新岁 千灯照江城国风灯会",
+          "detail": "融入荆楚传统文化的国风灯会，可游园赏灯、听古乐、逛市集。",
+          "starts": "2026-12-25",
+          "ends": "2027-01-17",
+          "place": "武汉市江岸区",
+          "admission": "全程免费对外开放",
+          "visit": {
+            "district": "江岸区",
+            "free": true
+          },
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/sy/kwh/202612/t20261225_2903478.shtml"
+        },
+        {
+          "title": "第十八届CGF动漫游戏节",
+          "detail": "华中地区元旦档规模较大的动漫游戏展会之一，可逛展、看COS与周边。",
+          "starts": "2027-01-01",
+          "ends": "2027-01-02",
+          "place": "中国光谷科技会展中心",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
+        },
+        {
+          "title": "Redpower说唱派对",
+          "detail": "由沙滩排球中心改造、距长江仅38米的江畔舞台，演出票根可联动周边优惠。",
+          "starts": "2027-01-02",
+          "ends": "2027-01-02",
+          "place": "青山江滩沙丁音乐秀场",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
+        },
+        {
+          "title": "湖北人形机器人创新中心元旦开放",
+          "detail": "1.2万平方米空间、30多个高仿真场景，集中展示湖北自主研发人形机器人，适合亲子与科技爱好者。",
+          "starts": "2027-01-01",
+          "ends": "2027-01-02",
+          "place": "湖北人形机器人创新中心",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
+        }
+      ],
+      "notes": []
+    },
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    }
+  },
+  {
+    "date": "2026-12-29",
+    "cutoffAt": "2026-12-29T04:16:51.704Z",
+    "calendar": [],
+    "stories": [
+      {
+        "category": "domestic",
+        "headline": "全国单抗类药物联盟集采开标",
+        "summary": "单抗类药物首次全国联盟集采在合肥开标，涉及8个品种，覆盖肿瘤、自身免疫与骨代谢领域，将重塑超300亿元市场格局。",
+        "detail": "本次集采品种包括阿达木单抗、贝伐珠单抗、地舒单抗（120mg/60mg）、利妥昔单抗、曲妥珠单抗、托珠单抗及英夫利西单抗注射剂。据摩熵药筛，这8个品种2025年医疗机构与实体药店销售额合计350.55亿元。中选规则分两步核算采购量，市场普遍判断降幅或较化药集采温和。（据36氪快讯转引一财报道）",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/29/ARTIIYESEQuMKMQ4ILbrDIs6261229.shtml",
+        "top": true,
+        "occurredAt": "2026-12-29T09:30:00+08:00",
+        "reportedAt": "2026-12-29T03:23:30.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "巴加墨三国外长就古巴局势发表联合声明",
+        "summary": "巴西、加拿大、墨西哥三国外长28日联合声明，对美国当天军事打击古巴后的局势深表关切，呼吁各方克制并通过外交途径解决危机。",
+        "detail": "声明呼吁缓和局势、通过外交途径解决危机。此前，联合国秘书长古特雷斯28日谴责美国对古巴的军事打击并呼吁各方最大限度克制。应中俄要求，联合国安理会定于29日就古巴局势举行紧急会议。",
+        "source": "央视新闻",
+        "sourceUrl": "https://news.cctv.com/2026/12/29/ARTIRjix4pT0d1K5lGF40yNx261229.shtml",
+        "top": true,
+        "occurredAt": "2026-12-28T12:00:00-05:00",
+        "reportedAt": "2026-12-29T02:33:50.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "以旧换新全年带动销售超2.4万亿元",
+        "summary": "商务部披露，今年消费品以旧换新政策带动相关商品销售超2.4万亿元，惠及超3亿人次，较前期披露的2.2万亿元进一步扩大。",
+        "detail": "此前商务部在12月23日发布的数据显示，前11个月以旧换新带动相关销售超2.2万亿元。全年口径进一步增至超2.4万亿元，惠及超3亿人次，显示政策对消费的拉动持续显现。",
+        "source": "人民网",
+        "sourceUrl": "https://finance.people.com.cn/n1/2026/1229/c1004-40859473.html",
+        "top": false,
+        "occurredAt": "2026-12-28T20:13:00+08:00",
+        "reportedAt": "2026-12-28T22:13:00.000Z",
+        "thread": "https://news.cctv.com/2026/12/23/ARTIh67GwQuTuTZbR8FwZoUR261223.shtml"
+      },
+      {
+        "category": "entertainment",
+        "headline": "CBA山西队主场31分大胜福建，收获三连胜",
+        "summary": "12月28日CBA常规赛第19轮，山西汾酒队主场99比68大胜福建晋江文旅队，收获三连胜，战绩升至14胜5负。",
+        "detail": "本场比赛在山西太原进行，山西队以31分优势取胜，续写连胜势头，战绩提升至14胜5负，继续在联赛中保持竞争力。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-29/10756382.shtml",
+        "top": false,
+        "occurredAt": "2026-12-28T21:00:00+08:00",
+        "reportedAt": "2026-12-29T01:28:13.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "高盛预计2027年美股大幅震荡、至少一次重挫",
+        "summary": "高盛全球对冲基金业务主管预计2027年美股将“跷跷板”式震荡，至少经历一次显著回调，盈利增速与GDP增速双双放缓。",
+        "detail": "Pasquariello预计2027年美国GDP增速从2.8%降至2.0%，标普500每股盈利增速从30%降至18%，并指出政府支出与基础设施建设增长脉冲见顶、信用风险积聚和网络安全等新风险。他提示信用债、地缘政治与财政是主要担忧。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/p/4132761967634178",
+        "top": false,
+        "occurredAt": "2026-12-29T12:06:00+08:00",
+        "reportedAt": "2026-12-29T04:06:31.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "甘肃敦煌：打造灯会迎新年",
+        "summary": "连日来，在甘肃敦煌夜市，工人正加紧布置2027敦煌灯会的特色彩灯。",
+        "detail": "连日来，在甘肃敦煌夜市，工人正加紧布置2027敦煌灯会的特色彩灯。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/culture/20261229/064b4a1a611949a3a16752f3203795b5/c.html",
+        "top": false,
+        "reportedAt": "2026-12-29T01:24:50.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "中国电信集团许洪接受审查调查",
+        "summary": "中国电信集团云网运营部原副总经理许洪涉嫌严重违纪违法，正接受驻中国电信纪检监察组纪律审查和呼伦贝尔市监委监察调查。",
+        "detail": "据中央纪委国家监委驻中国电信纪检监察组、内蒙古自治区纪委监委消息，许洪涉嫌严重违纪违法，目前正接受纪律审查和监察调查。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-29/10756451.shtml",
+        "top": false,
+        "occurredAt": "2026-12-29T10:45:00+08:00",
+        "reportedAt": "2026-12-29T02:45:58.000Z"
+      },
+      {
+        "category": "world",
+        "headline": "巴西总统呼吁安理会立即召开会议",
+        "summary": "巴西总统卢拉呼吁安理会立即召开会议-。",
+        "detail": "巴西总统卢拉呼吁安理会立即召开会议-。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/world/20261229/70c3cd8aa44641d09840884e26dbfab1/c.html",
+        "top": false,
+        "reportedAt": "2026-12-29T02:28:25.000Z"
+      },
+      {
+        "category": "markets",
+        "headline": "方源资本收购精品咖啡品牌M Stand，估值约25亿元",
+        "summary": "方源资本收购精品咖啡品牌M Stand，估值约25亿元，2026年营收约20亿元、净利润接近2亿元，这是又一起咖啡品牌并购。",
+        "detail": "据36氪从多个独立信源获悉，交易估值约25亿元，易凯资本担任独家财务顾问，对应市盈率近15倍。这是继博裕资本收购星巴克中国控股权、大钲资本收购蓝瓶咖啡之后又一起咖啡品牌并购案例。",
+        "source": "36氪",
+        "sourceUrl": "https://36kr.com/newsflashes/4132689679099394",
+        "top": false,
+        "occurredAt": "2026-12-29T10:29:00+08:00"
+      },
+      {
+        "category": "world",
+        "headline": "巴西、加拿大、墨西哥就古巴局势发表联合声明",
+        "summary": "巴西、加拿大、墨西哥三国外交部长28日就古巴局势发表联合声明，对美国当天对古巴实施军事打击后的局势深表关切，呼吁…",
+        "detail": "巴西、加拿大、墨西哥三国外交部长28日就古巴局势发表联合声明，对美国当天对古巴实施军事打击后的局势深表关切，呼吁…",
+        "source": "人民网",
+        "sourceUrl": "https://world.people.com.cn/n1/2026/1229/c1002-40859855.html",
+        "top": false,
+        "reportedAt": "2026-12-29T02:08:00.000Z"
+      },
+      {
+        "category": "domestic",
+        "headline": "天津发布积分落户新规，2027年1月1日起施行",
+        "summary": "天津市人民政府印发《天津市积分落户管理办法》，明确申请条件与办理流程，自2027年1月1日起施行，有效期5年。",
+        "detail": "新规对积分落户的申请条件、办理流程等事项作出明确安排，自2027年1月1日起施行，有效期5年，将影响在津人员的落户路径。",
+        "source": "中国新闻网",
+        "sourceUrl": "https://www.chinanews.com.cn/gn/2026/12-29/10756485.shtml",
+        "top": false,
+        "occurredAt": "2026-12-29T11:50:00+08:00",
+        "reportedAt": "2026-12-29T03:50:04.000Z"
+      },
+      {
+        "category": "entertainment",
+        "headline": "圆明园第六届文创设计大赛成果展举行",
+        "summary": "12月27日，圆明园第六届文创设计大赛成果展在北京圆明园博物馆正觉寺内举行。",
+        "detail": "12月27日，圆明园第六届文创设计大赛成果展在北京圆明园博物馆正觉寺内举行。",
+        "source": "新华网",
+        "sourceUrl": "https://www.news.cn/culture/20261229/9e511ef61c8e4701b10f182b15fee5d5/c.html",
+        "top": false,
+        "reportedAt": "2026-12-29T01:42:22.000Z"
+      }
+    ],
+    "publishedAt": "2026-12-29T04:17:12.174Z",
     "fuel": {
       "effective": "2026-11-27",
       "regular": 8.03,
@@ -1334,259 +1573,6 @@
         "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261228/4514663_1.html"
       }
     ],
-    "offers": [
-      {
-        "brand": "武汉煨汤节",
-        "category": "dining",
-        "headline": "淘宝闪购会场红包",
-        "summary": "第五届武汉煨汤滋补美食节设有淘宝闪购武汉专场。参加活动的餐厅包括三五醇、湖锦酒楼和小蓝鲸。",
-        "conditions": "2026 年 11 月 18 日至 2027 年 2 月 21 日。红包以淘宝闪购会场展示为准，门店优惠见各餐厅公告。",
-        "sourceUrl": "https://news.ifeng.com/c/8y9iemRnJa0",
-        "certain": true,
-        "venue": "武汉煨汤节参加餐厅",
-        "claim": "淘宝闪购 → 武汉煨汤节会场",
-        "validity": {
-          "starts": "2026-11-18",
-          "ends": "2027-02-21",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ],
-    "aiUpdates": [],
-    "screenUpdates": []
-  },
-  {
-    "date": "2026-12-28",
-    "cutoffAt": "2026-12-28T02:14:30.210Z",
-    "calendar": [],
-    "stories": [
-      {
-        "category": "world",
-        "headline": "塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举",
-        "summary": "塞尔维亚公民团体“学生再次获胜”宣布其候选人萨伊契奇首轮得票率大幅超过50%，无需第二轮投票。",
-        "detail": "萨伊契奇是贝尔格莱德大学有机化学教授、塞尔维亚科学与艺术院院士。截至当地时间27日22时10分，8307个投票站中2840个完成计票，萨伊契奇以82.07%得票率领先。选委会须在收到全部汇总报告后96小时内公布最终结果。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/20261228/69b2863ca4454f50acea38c52c24095b/c.html",
-        "top": true,
-        "occurredAt": "2026-12-27T21:30:00+08:00"
-      },
-      {
-        "category": "domestic",
-        "headline": "人工智能法草案提请全国人大常委会初次审议",
-        "summary": "人工智能法草案28日提请全国人大常委会会议初次审议，标志我国人工智能领域基础性立法进入正式审议程序。",
-        "detail": "同日，十四届全国人大常委会第二十六次会议还审议了教师法修订草案、刑事诉讼法修正草案二审稿等多项法律案。草案具体条文及审议意见尚待全国人大方面进一步公布。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
-        "top": true,
-        "occurredAt": "2026-12-28",
-        "reportedAt": "2026-12-28T02:09:09.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "零跑汽车2026年全球交付超100万台，提前达成年度目标",
-        "summary": "零跑汽车28日宣布2026年全球交付超100万台，提前完成年度目标，成为新势力首个年销破百万品牌。",
-        "detail": "零跑称其为中国新势力首个年销破百万品牌。在全球交付规模上达成里程碑，体现其在国内及海外市场的放量。",
-        "source": "证券时报",
-        "sourceUrl": "https://www.stcn.com/article/detail/4397730.html",
-        "top": false,
-        "occurredAt": "2026-12-28T09:17:00+08:00"
-      },
-      {
-        "category": "entertainment",
-        "headline": "CBA一周综述：北京领跑、浙江11连胜、上海主场首败",
-        "summary": "CBA第16至19轮，北京继续领跑并刷新区队史纪录，浙江11连胜升至次席，上海主场不敌山东遭遇赛季主场首败。",
-        "detail": "本周北京队继续领跑积分榜；浙江队豪取11连胜升至第二；卫冕冠军上海队主场负于山东队，为赛季主场首败。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/ty/2026/12-28/10755721.shtml",
-        "top": false,
-        "occurredAt": "2026-12-27T23:25:04+08:00",
-        "reportedAt": "2026-12-27T23:25:04.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "微型人形机器人企业“灵童机器人”完成近亿元Pre-A轮融资",
-        "summary": "微型人形机器人企业灵童机器人完成近亿元Pre-A轮融资，由西湖科创投和清智资本投资，资金用于交付与建厂。",
-        "detail": "本轮融资将主要用于产品交付、生产工厂建设、用户体验相关研发，以及新产品和外部IP合作产品的开发。",
-        "source": "36氪",
-        "sourceUrl": "https://36kr.com/newsflashes/4131165482608130?f=rss",
-        "top": false,
-        "occurredAt": "2026-12-28T09:04:00+08:00"
-      },
-      {
-        "category": "domestic",
-        "headline": "国家移民管理局扩大出入境证件“全程网办”实施范围",
-        "summary": "国家移民管理局宣布自2027年1月1日起扩大公民出入境证件“全程网办”政策实施范围，便利群众线上办证。",
-        "detail": "该政策旨在提升移民管理“互联网+政务服务”水平，服务促进高水平对外开放。扩大后的具体城市和证件范围以国家移民管理局配套公告为准。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/28/ARTIb1pDo6u9Lnd3pSmpeuhk261228.shtml",
-        "top": false,
-        "occurredAt": "2026-12-28",
-        "reportedAt": "2026-12-28T02:08:43.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "古巴国家主席：不希望但也不惧怕发生战争",
-        "summary": "古巴国家主席迪亚斯-卡内尔27日表示古巴不希望但也不惧怕战争，将不惜一切代价捍卫主权。",
-        "detail": "他在社交媒体发文并表示古巴感谢包括美国在内的国际社会反对军事威胁的声援。此前公开飞行数据显示26日有多架美军机抵达佛罗里达州。",
-        "source": "人民网",
-        "sourceUrl": "https://world.people.com.cn/n1/2026/1228/c1002-40858749.html",
-        "top": false,
-        "occurredAt": "2026-12-27T22:42:00+08:00",
-        "reportedAt": "2026-12-27T22:42:00.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "大看台丨“城超”：“成”在何处，“超”向何方",
-        "summary": "2026年，一场名为“城超”的热潮席卷全国。",
-        "detail": "2026年，一场名为“城超”的热潮席卷全国。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/28/ARTI9AszzyV35U5h8Br8ON4h261227.shtml",
-        "top": false,
-        "reportedAt": "2026-12-27T19:35:13.000Z"
-      },
-      {
-        "category": "world",
-        "headline": "普京称希望乌克兰实现和平，俄方愿恢复与欧洲全面关系",
-        "summary": "普京27日表示希望乌克兰实现和平且越快越好，称俄方愿恢复与欧洲全面关系，并称信任特朗普。",
-        "detail": "上述表态出自普京接受记者采访时的电视节目。俄乌冲突仍在持续，其表态的具体推进安排未进一步披露。",
-        "source": "中国新闻网",
-        "sourceUrl": "https://www.chinanews.com.cn/gj/2026/12-28/10755729.shtml",
-        "top": false,
-        "occurredAt": "2026-12-27T23:44:46+08:00",
-        "reportedAt": "2026-12-27T23:44:46.000Z"
-      },
-      {
-        "category": "markets",
-        "headline": "一辆\"三蹦子\",何以在欧洲扎根",
-        "summary": "马耳他邮政工作人员坐在睿璞生产的电动三轮车上。",
-        "detail": "马耳他邮政工作人员坐在睿璞生产的电动三轮车上。",
-        "source": "人民网",
-        "sourceUrl": "https://finance.people.com.cn/n1/2026/1228/c1004-40858699.html",
-        "top": false,
-        "reportedAt": "2026-12-27T22:04:00.000Z"
-      },
-      {
-        "category": "domestic",
-        "headline": "河北衡水至沧州黄骅港衡港高铁正式开通运营",
-        "summary": "衡港高铁28日正式开通运营，最高运营时速250公里，河北衡水与沧州黄骅港间新增铁路客运通道。",
-        "detail": "首班列车K6602次于5时51分从沧州西站驶出。该线路开通将完善冀东南地区铁路网，便利沿线群众出行。",
-        "source": "央视新闻",
-        "sourceUrl": "https://news.cctv.com/2026/12/28/ARTI8mj1MkvcQxbgVVfl2gAa261228.shtml",
-        "top": false,
-        "occurredAt": "2026-12-28T05:51:00+08:00",
-        "reportedAt": "2026-12-28T01:16:15.000Z"
-      },
-      {
-        "category": "entertainment",
-        "headline": "中芭《寻梦三叠》首演",
-        "summary": "12月24日，中央芭蕾舞团倾力创排的芭蕾精品晚会《寻梦三叠》在北京天桥剧场首演。",
-        "detail": "12月24日，中央芭蕾舞团倾力创排的芭蕾精品晚会《寻梦三叠》在北京天桥剧场首演。",
-        "source": "新华网",
-        "sourceUrl": "https://www.news.cn/culture/20261228/b7d9b6bd3bfa49c78b888ce2f60e9fac/c.html",
-        "top": false,
-        "reportedAt": "2026-12-28T01:31:30.000Z"
-      }
-    ],
-    "publishedAt": "2026-12-28T02:14:44.592Z",
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    },
-    "wuhan": {
-      "date": "2026-12-28",
-      "weather": {
-        "condition": "大致晴朗",
-        "low": 0,
-        "high": 11,
-        "rain": 0,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [],
-      "outings": [
-        {
-          "title": "楚火映新岁 千灯照江城国风灯会",
-          "detail": "融入荆楚传统文化的国风灯会，可游园赏灯、听古乐、逛市集。",
-          "starts": "2026-12-25",
-          "ends": "2027-01-17",
-          "place": "武汉市江岸区",
-          "admission": "全程免费对外开放",
-          "visit": {
-            "district": "江岸区",
-            "free": true
-          },
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/sy/kwh/202612/t20261225_2903478.shtml"
-        },
-        {
-          "title": "湖北人形机器人创新中心元旦开放",
-          "detail": "1.2万平方米空间、30多个高仿真场景，集中展示湖北自主研发人形机器人，适合亲子与科技爱好者。",
-          "starts": "2027-01-01",
-          "ends": "2027-01-02",
-          "place": "湖北人形机器人创新中心",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
-        },
-        {
-          "title": "第十八届CGF动漫游戏节",
-          "detail": "华中地区元旦档期规模较大的动漫游戏展会之一，聚集动漫游戏同好。",
-          "starts": "2027-01-01",
-          "ends": "2027-01-02",
-          "place": "中国光谷科技会展中心",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
-        },
-        {
-          "title": "Redpower说唱派对",
-          "detail": "在由沙滩排球中心改造、距长江仅38米的“能看见江的舞台”上举办说唱派对。",
-          "starts": "2027-01-02",
-          "ends": "2027-01-02",
-          "place": "青山江滩沙丁音乐秀场",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
-        }
-      ],
-      "notes": []
-    },
-    "indices": [
-      {
-        "name": "上证指数",
-        "value": "3557.74",
-        "change": "-0.72%",
-        "date": "2026-12-25",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "value": "10310.05",
-        "change": "-1.60%",
-        "date": "2026-12-25",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "value": "2189.33",
-        "change": "-2.18%",
-        "date": "2026-12-25",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "marketRecap": {
-      "date": "2026-12-25",
-      "text": "12月25日A股三大指数集体收跌，创业板指跌超2%；保险、银行、稀土板块逆势走强，CPO概念及通信设备板块重挫。",
-      "sourceUrl": "https://news.qq.com/rain/a/20261225A0CNU400?adChannelId=finance"
-    },
     "offers": [
       {
         "brand": "武汉煨汤节",
