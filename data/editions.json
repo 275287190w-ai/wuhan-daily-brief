@@ -2,6 +2,9 @@
   {
     "date": "2027-01-01",
     "cutoffAt": "2027-01-01T02:55:32.766Z",
+    "calendar": [
+      "元旦"
+    ],
     "stories": [
       {
         "category": "domestic",
@@ -127,6 +130,7 @@
         "reportedAt": "2027-01-01T01:18:18.000Z"
       }
     ],
+    "publishedAt": "2027-01-01T02:55:48.557Z",
     "storyThreads": [
       {
         "id": "https://news.cctv.com/2027/01/01/ARTIxfNacOtSQiCHUqKZT4QJ270101.shtml",
@@ -1235,26 +1239,89 @@
         ]
       }
     ],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
+    "wuhan": {
+      "date": "2027-01-01",
+      "weather": {
+        "condition": "阴",
+        "low": 1,
+        "high": 7,
+        "rain": 0,
+        "source": "Open-Meteo",
+        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
+      },
+      "transit": [],
+      "outings": [
+        {
+          "title": "楚火映新岁 千灯照江城国风灯会",
+          "detail": "融入荆楚传统文化的国风灯会，可游园赏灯、听古乐、逛市集。",
+          "starts": "2026-12-25",
+          "ends": "2027-01-17",
+          "place": "武汉市江岸区",
+          "admission": "全程免费对外开放",
+          "visit": {
+            "district": "江岸区",
+            "free": true
+          },
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/sy/kwh/202612/t20261225_2903478.shtml"
+        },
+        {
+          "title": "第十八届CGF动漫游戏节",
+          "detail": "华中地区元旦档规模较大的动漫游戏展会之一，可逛展、看COS与周边。",
+          "starts": "2027-01-01",
+          "ends": "2027-01-02",
+          "place": "中国光谷科技会展中心",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
+        },
+        {
+          "title": "Redpower说唱派对",
+          "detail": "由沙滩排球中心改造、距长江仅38米的江畔舞台，演出票根可联动周边优惠。",
+          "starts": "2027-01-02",
+          "ends": "2027-01-02",
+          "place": "青山江滩沙丁音乐秀场",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
+        },
+        {
+          "title": "湖北人形机器人创新中心元旦开放",
+          "detail": "1.2万平方米空间、30多个高仿真场景，集中展示湖北自主研发人形机器人，适合亲子与科技爱好者。",
+          "starts": "2027-01-01",
+          "ends": "2027-01-02",
+          "place": "湖北人形机器人创新中心",
+          "source": "武汉市人民政府",
+          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
+        }
+      ],
+      "notes": []
+    },
     "indices": [
       {
         "name": "上证指数",
-        "date": "2026-12-31",
         "value": "3610.97",
         "change": "+0.76%",
+        "date": "2026-12-31",
         "sourceUrl": "https://gu.qq.com/sh000001/zs"
       },
       {
         "name": "深证成指",
-        "date": "2026-12-31",
         "value": "10497.77",
         "change": "+1.68%",
+        "date": "2026-12-31",
         "sourceUrl": "https://gu.qq.com/sz399001/zs"
       },
       {
         "name": "创业板指",
-        "date": "2026-12-31",
         "value": "2227.20",
         "change": "+1.45%",
+        "date": "2026-12-31",
         "sourceUrl": "https://gu.qq.com/sz399006/zs"
       }
     ],
@@ -1324,75 +1391,8 @@
         }
       }
     ],
-    "publishedAt": "2027-01-01T02:55:48.557Z",
     "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [
-      "元旦"
-    ],
-    "wuhan": {
-      "date": "2027-01-01",
-      "weather": {
-        "condition": "阴",
-        "low": 1,
-        "high": 7,
-        "rain": 0,
-        "source": "Open-Meteo",
-        "sourceUrl": "https://api.open-meteo.com/v1/forecast?latitude=30.59&longitude=114.31&daily=weather_code,temperature_2m_min,temperature_2m_max,precipitation_probability_max&timezone=Asia%2FShanghai&forecast_days=1"
-      },
-      "transit": [],
-      "outings": [
-        {
-          "title": "楚火映新岁 千灯照江城国风灯会",
-          "detail": "融入荆楚传统文化的国风灯会，可游园赏灯、听古乐、逛市集。",
-          "starts": "2026-12-25",
-          "ends": "2027-01-17",
-          "place": "武汉市江岸区",
-          "admission": "全程免费对外开放",
-          "visit": {
-            "district": "江岸区",
-            "free": true
-          },
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/sy/kwh/202612/t20261225_2903478.shtml"
-        },
-        {
-          "title": "第十八届CGF动漫游戏节",
-          "detail": "华中地区元旦档规模较大的动漫游戏展会之一，可逛展、看COS与周边。",
-          "starts": "2027-01-01",
-          "ends": "2027-01-02",
-          "place": "中国光谷科技会展中心",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
-        },
-        {
-          "title": "Redpower说唱派对",
-          "detail": "由沙滩排球中心改造、距长江仅38米的江畔舞台，演出票根可联动周边优惠。",
-          "starts": "2027-01-02",
-          "ends": "2027-01-02",
-          "place": "青山江滩沙丁音乐秀场",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
-        },
-        {
-          "title": "湖北人形机器人创新中心元旦开放",
-          "detail": "1.2万平方米空间、30多个高仿真场景，集中展示湖北自主研发人形机器人，适合亲子与科技爱好者。",
-          "starts": "2027-01-01",
-          "ends": "2027-01-02",
-          "place": "湖北人形机器人创新中心",
-          "source": "武汉市人民政府",
-          "sourceUrl": "https://www.wuhan.gov.cn/whyw/gqdt/202612/t20261224_2902451.shtml#1"
-        }
-      ],
-      "notes": []
-    },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "screenUpdates": []
   },
   {
     "date": "2026-12-31",
