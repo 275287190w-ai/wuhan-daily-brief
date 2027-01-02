@@ -2,6 +2,7 @@
   {
     "date": "2027-01-02",
     "cutoffAt": "2027-01-02T02:46:17.460Z",
+    "calendar": [],
     "stories": [
       {
         "category": "world",
@@ -128,6 +129,7 @@
         "reportedAt": "2027-01-02T01:48:03.000Z"
       }
     ],
+    "publishedAt": "2027-01-02T02:46:34.331Z",
     "storyThreads": [
       {
         "id": "https://www.news.cn/world/20270102/29c355f3378746e4852561ae4a5a47c5/c.html",
@@ -1236,83 +1238,13 @@
         ]
       }
     ],
-    "indices": [
-      {
-        "name": "上证指数",
-        "date": "2026-12-31",
-        "value": "3610.97",
-        "change": "+0.76%",
-        "sourceUrl": "https://gu.qq.com/sh000001/zs"
-      },
-      {
-        "name": "深证成指",
-        "date": "2026-12-31",
-        "value": "10497.77",
-        "change": "+1.68%",
-        "sourceUrl": "https://gu.qq.com/sz399001/zs"
-      },
-      {
-        "name": "创业板指",
-        "date": "2026-12-31",
-        "value": "2227.20",
-        "change": "+1.45%",
-        "sourceUrl": "https://gu.qq.com/sz399006/zs"
-      }
-    ],
-    "offers": [
-      {
-        "brand": "武汉新天地",
-        "category": "mall",
-        "headline": "1月2日—3日 武汉新天地储值卡950元团1000元",
-        "summary": "iTiandi会员尊享储值卡950元团1000元，活动期间同步有消费满额赠零售券。",
-        "conditions": "iTiandi会员；储值卡团购及满额赠礼以商场活动规则为准。",
-        "sourceUrl": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/t20261231_2905588.shtml",
-        "certain": true,
-        "venue": "武汉新天地",
-        "claim": "iTiandi会员尊享储值卡950元团1000元",
-        "validity": {
-          "starts": "2026-12-31",
-          "ends": "2027-01-03",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      },
-      {
-        "brand": "武商梦时代",
-        "category": "mall",
-        "headline": "1月2日—3日 武商梦时代全馆零售至高10倍积分、1000元抵1300元",
-        "summary": "全馆零售至高10倍积分、1000元至高抵1300元，国际美妆8.2—8.5折，零售每满666元赠中国体彩，餐饮5折起。",
-        "conditions": "各业态活动细则及适用门店以商场公示为准。",
-        "sourceUrl": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/t20261231_2905588.shtml",
-        "certain": true,
-        "venue": "武商梦时代",
-        "claim": "全馆零售至高10倍积分、1000元至高抵1300元，国际美妆8.2—8.5折，零售每满666元赠中国体彩，还有餐饮5折起",
-        "validity": {
-          "starts": "2026-12-31",
-          "ends": "2027-01-03",
-          "weekdays": [
-            "日",
-            "一",
-            "二",
-            "三",
-            "四",
-            "五",
-            "六"
-          ]
-        }
-      }
-    ],
-    "publishedAt": "2027-01-02T02:46:34.331Z",
-    "aiUpdates": [],
-    "screenUpdates": [],
-    "calendar": [],
+    "fuel": {
+      "effective": "2026-11-27",
+      "regular": 8.03,
+      "premium": 8.59,
+      "diesel": 7.68,
+      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
+    },
     "wuhan": {
       "date": "2027-01-02",
       "weather": {
@@ -1369,13 +1301,81 @@
       ],
       "notes": []
     },
-    "fuel": {
-      "effective": "2026-11-27",
-      "regular": 8.03,
-      "premium": 8.59,
-      "diesel": 7.68,
-      "sourceUrl": "https://www.wuhan.gov.cn/zwgk/tzgg/202611/t20261127_2885719.shtml"
-    }
+    "indices": [
+      {
+        "name": "上证指数",
+        "value": "3610.97",
+        "change": "+0.76%",
+        "date": "2026-12-31",
+        "sourceUrl": "https://gu.qq.com/sh000001/zs"
+      },
+      {
+        "name": "深证成指",
+        "value": "10497.77",
+        "change": "+1.68%",
+        "date": "2026-12-31",
+        "sourceUrl": "https://gu.qq.com/sz399001/zs"
+      },
+      {
+        "name": "创业板指",
+        "value": "2227.20",
+        "change": "+1.45%",
+        "date": "2026-12-31",
+        "sourceUrl": "https://gu.qq.com/sz399006/zs"
+      }
+    ],
+    "offers": [
+      {
+        "brand": "武汉新天地",
+        "category": "mall",
+        "headline": "1月2日—3日 武汉新天地储值卡950元团1000元",
+        "summary": "iTiandi会员尊享储值卡950元团1000元，活动期间同步有消费满额赠零售券。",
+        "conditions": "iTiandi会员；储值卡团购及满额赠礼以商场活动规则为准。",
+        "sourceUrl": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/t20261231_2905588.shtml",
+        "certain": true,
+        "venue": "武汉新天地",
+        "claim": "iTiandi会员尊享储值卡950元团1000元",
+        "validity": {
+          "starts": "2026-12-31",
+          "ends": "2027-01-03",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      },
+      {
+        "brand": "武商梦时代",
+        "category": "mall",
+        "headline": "1月2日—3日 武商梦时代全馆零售至高10倍积分、1000元抵1300元",
+        "summary": "全馆零售至高10倍积分、1000元至高抵1300元，国际美妆8.2—8.5折，零售每满666元赠中国体彩，餐饮5折起。",
+        "conditions": "各业态活动细则及适用门店以商场公示为准。",
+        "sourceUrl": "https://sw.wuhan.gov.cn/xwdt/gzdt/202612/t20261231_2905588.shtml",
+        "certain": true,
+        "venue": "武商梦时代",
+        "claim": "全馆零售至高10倍积分、1000元至高抵1300元，国际美妆8.2—8.5折，零售每满666元赠中国体彩，还有餐饮5折起",
+        "validity": {
+          "starts": "2026-12-31",
+          "ends": "2027-01-03",
+          "weekdays": [
+            "日",
+            "一",
+            "二",
+            "三",
+            "四",
+            "五",
+            "六"
+          ]
+        }
+      }
+    ],
+    "aiUpdates": [],
+    "screenUpdates": []
   },
   {
     "date": "2027-01-01",
